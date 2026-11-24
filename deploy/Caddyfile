@@ -1,0 +1,22 @@
+{$API_DOMAIN} {
+	encode gzip
+
+	# Imagens das cartas (gravadas pelo serviço de upload)
+	handle_path /img/* {
+		root * /srv/img
+		header Cache-Control "public, max-age=31536000, immutable"
+		file_server
+	}
+
+	handle /upload {
+		request_body {
+			max_size 10MB
+		}
+		reverse_proxy upload:8000
+	}
+
+	# Tudo o mais é a API REST
+	handle {
+		reverse_proxy postgrest:3000
+	}
+}

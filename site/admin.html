@@ -86,11 +86,11 @@
                             <div class="row mb-3">
                                 <div class="col-md-6">
                                     <label class="form-label" for="imageFront">Foto Frente</label>
-                                    <input class="form-control" type="file" id="imageFront" accept="image/*" required>
+                                    <input class="form-control" type="file" id="imageFront" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" required>
                                 </div>
                                 <div class="col-md-6">
                                     <label class="form-label" for="imageBack">Foto Verso</label>
-                                    <input class="form-control" type="file" id="imageBack" accept="image/*" required>
+                                    <input class="form-control" type="file" id="imageBack" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" required>
                                 </div>
                             </div>
 
@@ -343,7 +343,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script type="module">
-        import { supabase, getSession, IMAGE_BUCKET } from './js/supabase.js';
+        import { db, getSession, signOut, uploadImage } from './js/api.js';
         import { escapeHtml as e, safeUrl, gradeBadgeColor, todayLocal, errorMessage, PLACEHOLDER_IMG } from './js/common.js';
 
         const session = await getSession();
@@ -368,13 +368,13 @@
 
         $('logoutLink').addEventListener('click', async (ev) => {
             ev.preventDefault();
-            await supabase.auth.signOut();
+            await signOut();
             window.location.href = './';
         });
 
         // Graduadoras ---------------------------------------------------------
         async function loadGraders() {
-            const { data, error } = await supabase.from('graders').select('id, name').order('created_at');
+            const { data, error } = await db.from('graders').select('id, name').order('created_at');
             if (error) throw error;
             const list = $('gradersList');
             list.innerHTML = data.length ? data.map(g => `
@@ -393,7 +393,7 @@
         $('graderForm').addEventListener('submit', async (ev) => {
             ev.preventDefault();
             const name = $('newGraderName').value.trim();
-            const { error } = await supabase.from('graders').insert({ name });
+            const { error } = await db.from('graders').insert({ name });
             if (error) return showAlert('danger', e(errorMessage(error)));
             $('newGraderName').value = '';
             await loadGraders();
@@ -402,14 +402,14 @@
         $('gradersList').addEventListener('click', async (ev) => {
             const id = ev.target.dataset.deleteGrader;
             if (!id || !confirm('Tem certeza que deseja excluir?')) return;
-            const { error } = await supabase.from('graders').delete().eq('id', id);
+            const { error } = await db.from('graders').delete().eq('id', id);
             if (error) return showAlert('danger', e(errorMessage(error)));
             await loadGraders();
         });
 
         // Cartas --------------------------------------------------------------
         async function loadCards() {
-            const { data, error } = await supabase.from('cards')
+            const { data, error } = await db.from('cards')
                 .select('id, name, full_name, set_name, number, grading_company, grade, image_front_url')
                 .order('created_at');
             if (error) throw error;
@@ -441,19 +441,10 @@
         $('cardsTable').addEventListener('click', async (ev) => {
             const id = ev.target.closest('[data-delete-card]')?.dataset.deleteCard;
             if (!id || !confirm('Tem certeza que deseja excluir esta carta definitivamente?')) return;
-            const { data, error } = await supabase.from('cards').delete().eq('id', id).select('id');
+            const { data, error } = await db.from('cards').delete().eq('id', id).select('id');
             if (error || !data.length) return alert('Erro ao excluir: ' + errorMessage(error || { message: 'Carta não encontrada' }));
             window.location.href = 'admin.html';
         });
-
-        async function uploadImage(file) {
-            const ext = (file.name.split('.').pop() || 'jpg').toLowerCase();
-            const path = `${crypto.randomUUID().replaceAll('-', '')}.${ext}`;
-            const { error } = await supabase.storage.from(IMAGE_BUCKET)
-                .upload(path, file, { contentType: file.type, cacheControl: '31536000' });
-            if (error) throw new Error('Erro no upload da imagem: ' + errorMessage(error));
-            return supabase.storage.from(IMAGE_BUCKET).getPublicUrl(path).data.publicUrl;
-        }
 
         function fillForm(card) {
             const set = (id, value) => { $(id).value = value ?? ''; };
@@ -534,13 +525,13 @@
 
                 if (editId) {
                     // added_date e available_for_trade ficam de fora: não são editados por este formulário.
-                    const { data, error } = await supabase.from('cards').update(payload).eq('id', editId).select('id');
+                    const { data, error } = await db.from('cards').update(payload).eq('id', editId).select('id');
                     if (error || !data.length) throw new Error('Erro ao atualizar carta no banco: ' + errorMessage(error || { message: 'carta não encontrada' }));
                     existingFrontUrl = image_front_url;
                     existingBackUrl = image_back_url;
                     showAlert('success', `Carta atualizada com sucesso! <a href="laudo.html?id=${encodeURIComponent(editId)}" class="alert-link">Ver Laudo</a>`);
                 } else {
-                    const { data, error } = await supabase.from('cards')
+                    const { data, error } = await db.from('cards')
                         .insert({ ...payload, added_date: todayLocal() }).select('id').single();
                     if (error) throw new Error('Erro ao salvar carta no banco: ' + errorMessage(error));
                     showAlert('success', `Carta cadastrada com sucesso! <a href="laudo.html?id=${encodeURIComponent(data.id)}" class="alert-link">Ver Laudo</a>`);
@@ -561,7 +552,7 @@
             try {
                 await Promise.all([loadGraders(), loadCards()]);
                 if (editId) {
-                    const { data: card, error } = await supabase.from('cards').select('*').eq('id', editId).maybeSingle();
+                    const { data: card, error } = await db.from('cards').select('*').eq('id', editId).maybeSingle();
                     if (error) throw error;
                     if (card) fillForm(card);
                     else showAlert('warning', 'Carta para edição não encontrada.');

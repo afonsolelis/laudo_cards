@@ -1,0 +1,69 @@
+# Laudo Cards API: Postgres + PostgREST + upload service behind Caddy (HTTPS).
+# Usage: cp .env.example .env, fill it in, then: docker compose up -d
+name: laudo-cards
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: laudo
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      AUTHENTICATOR_PASSWORD: ${AUTHENTICATOR_PASSWORD:?}
+      JWT_SECRET: ${JWT_SECRET:?}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:?}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init.sh:/docker-entrypoint-initdb.d/init.sh:ro
+      - ./db/schema.sql:/schema/schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d laudo"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  postgrest:
+    image: postgrest/postgrest:v16.5
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGRST_DB_URI: postgres://authenticator:${AUTHENTICATOR_PASSWORD}@db:5432/laudo
+      PGRST_DB_SCHEMAS: api
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_JWT_SECRET: ${JWT_SECRET}
+      PGRST_DB_MAX_ROWS: 1000
+      PGRST_SERVER_CORS_ALLOWED_ORIGINS: ${CORS_ORIGINS}
+
+  upload:
+    image: python:3.12-alpine
+    restart: unless-stopped
+    command: ["python", "-u", "/app/upload.py"]
+    environment:
+      JWT_SECRET: ${JWT_SECRET}
+      PUBLIC_URL: ${PUBLIC_URL}
+      CORS_ORIGINS: ${CORS_ORIGINS}
+    volumes:
+      - ./upload/upload.py:/app/upload.py:ro
+      - images:/data/img
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on: [postgrest, upload]
+    environment:
+      API_DOMAIN: ${API_DOMAIN}
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - images:/srv/img:ro
+      - caddy_data:/data
+
+volumes:
+  pgdata:
+  images:
+  caddy_data:
