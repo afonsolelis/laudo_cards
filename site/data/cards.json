@@ -3998,5 +3998,45 @@
     "grader_notes_markdown": "Graduada pela GBA em 03/08/2026. Nota final Mint 9, com média técnica 9,5. Subnotas: Superfície 9,5; Centralização 9,25; Bordas 9,75; Cantos 9,5. Ranking informado: 1 em um universo de 1 registro (única graduada até o momento). Registro tipo AAA.",
     "card_history": "Kangaskhan 204/182 é uma Ilustração Rara em português de Rivais Predestinados (Destined Rivals), lançada em 2025 e ilustrada por Mékayu. Pokémon Básico do tipo Incolor, com 120 PS. O ataque Tapinha causa 50 de dano; Soco Estonteante joga 2 moedas e causa 90 de dano para cada cara. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 2 energias incolores.",
     "created_at": "2026-11-29T21:35:00+00:00"
+  },
+  {
+    "id": "ags-01197009",
+    "name": "Haunter",
+    "number": "093/165",
+    "full_name": "2023 Pokémon Escarlate e Violeta 151 Haunter 093/165 Português",
+    "set_name": "151",
+    "year": 2023,
+    "rarity": "Incomum (Uncommon - UC)",
+    "pokemon_type": "Psychic (Psíquico)",
+    "language": "Português (Portuguese)",
+    "illustrator_name": "Tomokazu Komiya",
+    "acquisition_price": null,
+    "added_date": "2026-11-29",
+    "available_for_trade": false,
+    "grading_company": "AGS",
+    "certificate_number": "01197009",
+    "grading_year": 2026,
+    "cert_link": "https://agscard.com/feed/01197009/view",
+    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795987353/17959873429535255738156999193427_vbfm6i.jpg",
+    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795987360/17959873526744953411130849936958_aukqe7.jpg",
+    "grade": {
+      "edges": null,
+      "final": 8,
+      "corners": null,
+      "surface": null,
+      "centering": null,
+      "description": "NM-MT"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Haunter+093%2F165+151&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": null,
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 8 (NM-MT). A AGS não publica notas por componente no relatório público, apenas as digitalizações forenses de centralização, superfície, bordas e cantos. Pop report da AGS: é a única Haunter 093/165 graduada até o momento. Fotos do slab tiradas pelo dono.",
+    "card_history": "Haunter 093/165 é uma carta Incomum em português da coleção 151 (Escarlate e Violeta), lançada em 2023 e ilustrada por Tomokazu Komiya. Pokémon Estágio 1 do tipo Psíquico, evolui de Gastly e tem 80 PS. A Habilidade Retorno Espiritual permite, ao evoluir com ela da mão, colocar uma carta de Apoiador da pilha de descarte do oponente na mão dele; o ataque Resmungo causa 30 de dano. Fraqueza a Escuridão ×2, resistência a Lutador -30 e custo de recuo de 1 energia incolor.",
+    "created_at": "2026-11-29T21:45:00+00:00"
   }
 ]
