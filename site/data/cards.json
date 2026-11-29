@@ -3120,46 +3120,6 @@
     "created_at": "2026-06-28T22:19:58+00:00"
   },
   {
-    "id": "6a3c5c23918007c2ab7ce2b7",
-    "name": "Zoroark-GX",
-    "number": "53/73",
-    "full_name": "2017 Pokemon Sun & Moon Shining Legends",
-    "set_name": "Shining Legends",
-    "year": 2017,
-    "rarity": "Rara Holográfica GX (Rare Holo GX)",
-    "pokemon_type": "Darkness (Escuridão)",
-    "language": "Inglês (English)",
-    "illustrator_name": "5ban Graphics",
-    "acquisition_price": null,
-    "added_date": "2026-06-24",
-    "available_for_trade": true,
-    "grading_company": "PSA",
-    "certificate_number": "59856688",
-    "grading_year": 2017,
-    "cert_link": "https://www.psacard.com/cert/59856688/psa",
-    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1767371296/1_gnhkt1.jpg",
-    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1767371295/2_snmdgd.jpg",
-    "grade": {
-      "edges": null,
-      "final": 9,
-      "corners": null,
-      "surface": null,
-      "centering": null,
-      "description": "Mint"
-    },
-    "links": {
-      "ebay": "https://www.ebay.com/itm/364667386102",
-      "myp_cards": "https://mypcards.com/pokemon/produto/74043/zoroark-gx",
-      "tcg_player": "https://www.tcgplayer.com/product/146715/pokemon-shining-legends-zoroark-gx?Language=English",
-      "liga_pokemon": "https://www.ligapokemon.com.br/?card=Zoroark-GX+%2853%2F73%29&ed=SLG&view=cards%2Fcard",
-      "price_charting": "https://www.pricecharting.com/pt/game/pokemon-shining-legends/zoroark-gx-53"
-    },
-    "history_markdown": null,
-    "grader_notes_markdown": "Zoroark-GX (53/73) é uma carta Rare Holo GX do set Pokémon Sun & Moon: Shining Legends (2017), ilustrada pela 5ban Graphics. Pokémon do tipo Darkness com 210 HP. Possui a habilidade Trade (descarte 1 carta da mão para comprar 2 cartas), o ataque Riotous Beating e o ataque GX Trickster-GX. Graduada pela PSA com nota MINT 9 (cert #59856688).",
-    "card_history": "Esta carta foi trocada com um parceiro do grupo Grading Nacional para um evento beneficente.",
-    "created_at": "2026-06-24T22:37:23+00:00"
-  },
-  {
     "id": "6a419eabce73b3fb062f39fe",
     "name": "Raichu",
     "number": "14/102",
