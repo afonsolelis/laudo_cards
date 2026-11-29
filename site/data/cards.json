@@ -3878,5 +3878,45 @@
     "grader_notes_markdown": "Graduada pela GBA em 03/04/2026. Nota final Mint 9, com média técnica 9,56. Subnotas: Superfície 10; Centralização 9,25; Bordas 10; Cantos 9. Ranking informado: 6 em um universo de 15 registros, com 5 exemplares superiores e 1 com a mesma nota. Registro tipo AA.",
     "card_history": "Pikachu ex 276/217 é uma Ilustração Rara Especial em português de Heróis Excelsos (Ascended Heroes), lançada em 2026. Pokémon Básico ex do tipo Elétrico, com 200 PS. O ataque Relâmpago causa 120 de dano. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 1 energia incolor. Pela regra dos Pokémon ex, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
     "created_at": "2026-11-29T21:20:00+00:00"
+  },
+  {
+    "id": "692b67a17c1f4a2b9d0e3197",
+    "name": "Sylveon ex",
+    "number": "153/128",
+    "full_name": "2026 Pokémon Celebração de 30 Anos Sylveon ex 153/128 Ilustração Rara Especial Português",
+    "set_name": "Celebração de 30 Anos",
+    "year": 2026,
+    "rarity": "Ilustração Rara Especial (Special Illustration Rare - SIR/SAR)",
+    "pokemon_type": "Psychic (Psíquico)",
+    "language": "Português (Portuguese)",
+    "illustrator_name": "You Iribi",
+    "acquisition_price": null,
+    "added_date": "2026-11-29",
+    "available_for_trade": false,
+    "grading_company": "GBA Grading",
+    "certificate_number": "3197",
+    "grading_year": 2026,
+    "cert_link": "https://gbagrading.com.br/card-details/6ad9005b9df9ce4d5fdc141e",
+    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795986940/17959869313025303426755386973339_x7uuye.jpg",
+    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795986959/17959869456848497839433061399226_zkeuvu.jpg",
+    "grade": {
+      "edges": 10,
+      "final": 10,
+      "corners": 9.75,
+      "surface": 10,
+      "centering": 9.5,
+      "description": "Gem Mint"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Sylveon+ex+153%2F128+30th+Celebration&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": null,
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "Graduada pela GBA em 21/10/2026. Nota final Gem Mint 10, com média técnica 9,81. Subnotas: Superfície 10; Centralização 9,5; Bordas 10; Cantos 9,75. Ranking informado: 4 em um universo de 9 registros, com 3 exemplares superiores. Registro tipo AAA.",
+    "card_history": "Sylveon ex 153/128 é uma Ilustração Rara Especial em português da Celebração de 30 Anos, lançada em 2026 com o selo comemorativo de 30 anos e ilustrada por You Iribi. Pokémon Estágio 1 ex do tipo Psíquico, evolui de Eevee e tem 270 PS. O ataque Harmonia Colorida causa 50 de dano para cada tipo de Energia Básica ligada a todos os seus Pokémon. Fraqueza a Metal ×2, sem resistência e custo de recuo de 2 energias incolores. Pela regra dos Pokémon ex, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
+    "created_at": "2026-11-29T21:25:00+00:00"
   }
 ]
