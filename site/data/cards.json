@@ -3798,5 +3798,45 @@
     "grader_notes_markdown": "Hop's Zacian ex (176/159) é uma carta Ultra Rare (Full Art) do set Scarlet & Violet — Journey Together, lançada em 2025. Ela mostra o Zacian pertencente ao personagem Hop, em versão ex de estágio Básico e tipo Metal. A carta possui 230 HP, fraqueza para Fire ×2, resistência a Grass -30 e custo de recuo 2.\n\nO ataque Insta-Strike causa 30 de dano e distribui mais 30 em um Pokémon no banco do oponente. Já Brave Slash causa 240 de dano, mas impede o uso do mesmo ataque no próximo turno. A versão 176/159 é a raridade secreta/Full Art da carta, distinguindo-se da versão regular do set.\n\nA arte desta versão é creditada a aky CG Works, enquanto a ilustração da carta base do mesmo Pokémon no set é associada a DOM na referência consultada. É uma carta bastante procurada por colecionadores por ser a versão especial de um personagem popular e de um Pokémon muito valorizado.\n\nGRADUAÇÃO TAG — Cert #C8393724. TAG Score final 8.5 (NM MT+ / Near Mint-Mint+), graduada em 04/08/2025. Pontuação numérica geral 874 (frente 874 / verso 873). A TAG utiliza escala própria de 1 a 1000 por componente (1000 = perfeito), com o score geral mapeado para a escala de 10 pela curva da própria TAG — por isso 874 corresponde a 8.5, e não a uma simples divisão por 100.\n\nPontuações por componente (escala TAG 1–1000):\n- Centralização: 964 (frente 943 / verso 983). Medições: frente 53L/47R · 56T/44B; verso 48L/52R · 46T/54B.\n- Cantos (Corners): 1000 (frente 1000 / verso 1000) — 0 dings em ambos os lados.\n- Superfície (Surface): frente 1000 / verso 959 — 1 defeito de play wear no verso.\n- Bordas (Edges): frente 863 / verso 1000 — 1 ding na borda superior da frente (edge wear no topo central).\n\nDefeitos de impacto notável na nota: FRENTE / topo central — desgaste de borda (edge wear); VERSO / superfície — desgaste de manuseio (play wear). Dimensões físicas: 3.462\" (altura) × 2.472\" (largura).\n\nPopulação (dados de 23/06/2026): 7 exemplares graduados em NM MT+ e 99 no total. Ranking da carta: 1º lugar entre os de maior nota NM MT+ e 86º entre todos os exemplares. Cronologia: 7ª carta graduada em NM MT+ e 64ª carta deste tipo graduada pela TAG.",
     "card_history": null,
     "created_at": "2026-06-24T02:27:09+00:00"
+  },
+  {
+    "id": "692b5e3a7c1f4a2b9d0e3211",
+    "name": "Crobat G",
+    "number": "47/127",
+    "full_name": "2026 Pokémon Celebração 30 Coleção Clássica Crobat G 47/127 Português",
+    "set_name": "Celebração 30 – Coleção Clássica",
+    "year": 2026,
+    "rarity": "Rara Holo (Holo Rare) – reimpressão da Coleção Clássica",
+    "pokemon_type": "Psychic (Psíquico)",
+    "language": "Português (Portuguese)",
+    "illustrator_name": "Makoto Imai",
+    "acquisition_price": null,
+    "added_date": "2026-11-29",
+    "available_for_trade": false,
+    "grading_company": "GBA Grading",
+    "certificate_number": "3211",
+    "grading_year": 2026,
+    "cert_link": "https://gbagrading.com.br/card-details/6ada59079df9ce4d5fdd2f7e",
+    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795986678/631ae55e-8389-4af0-af3c-2288f1a6eb44_knuiwn.jpg",
+    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795986678/85e1f4d6-a1fe-45b0-a87c-56b8b1a4d629_bugzkc.jpg",
+    "grade": {
+      "edges": 10,
+      "final": 9,
+      "corners": 10,
+      "surface": 9.75,
+      "centering": 9,
+      "description": "Mint"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Crobat+G+47%2F127+30th+Celebration&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": null,
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "Graduada pela GBA em 22/10/2026. Nota final Mint 9, com média técnica 9,69. Subnotas: Superfície 9,75; Centralização 9; Bordas 10; Cantos 10. Ranking informado: 2 em um universo de 3 registros, com 1 exemplar superior. Registro tipo AAA. Etiqueta especial \"Halloween GBA Promo '26\".",
+    "card_history": "Crobat G 47/127 é a reimpressão em português, com o selo de 30 anos, da carta originalmente lançada em Platinum (2009), agora parte da Coleção Clássica da Celebração 30 (2026). Ilustrada por Makoto Imai. Pokémon SP Básico da Equipe Galáctica, do tipo Psíquico, Nv. 44, com 80 PS. O Poké-POWER Mordida Abrupta coloca 1 marcador de dano em um Pokémon do oponente quando Crobat G é baixado da mão para o Banco; o ataque Presa Tóxica deixa o Pokémon Defensor Envenenado, com 2 marcadores de dano entre os turnos. Fraqueza a Elétrico ×2, resistência a Lutador -20 e sem custo de recuo.",
+    "created_at": "2026-11-29T21:15:00+00:00"
   }
 ]
