@@ -3958,5 +3958,45 @@
     "grader_notes_markdown": "Graduada pela GBA em 21/10/2026. Nota final Mint 9, com média técnica 9,5. Subnotas: Superfície 9,75; Centralização 8,75; Bordas 10; Cantos 9,5. Ranking informado: 5 em um universo de 7 registros, com 4 exemplares superiores. Registro tipo AAA.",
     "card_history": "Lapras 131/128 é uma Ilustração Rara em português da Celebração de 30 Anos, lançada em 2026 com o selo comemorativo de 30 anos e ilustrada por Amelicart. Pokémon Básico do tipo Água, com 130 PS. O ataque Travessia de Barca procura uma carta de Apoiador no baralho e a coloca na mão; Raio Congelante causa 80 de dano e, se sair cara na moeda, deixa o Pokémon Ativo do oponente Paralisado. Fraqueza a Metal ×2, sem resistência e custo de recuo de 2 energias incolores.",
     "created_at": "2026-11-29T21:30:00+00:00"
+  },
+  {
+    "id": "692b70557c1f4a2b9d0e2480",
+    "name": "Kangaskhan",
+    "number": "204/182",
+    "full_name": "2025 Pokémon Escarlate e Violeta Rivais Predestinados Kangaskhan 204/182 Ilustração Rara Português",
+    "set_name": "Rivais Predestinados",
+    "year": 2025,
+    "rarity": "Ilustração Rara (Illustration Rare - IR)",
+    "pokemon_type": "Colorless (Incolor)",
+    "language": "Português (Portuguese)",
+    "illustrator_name": "Mékayu",
+    "acquisition_price": null,
+    "added_date": "2026-11-29",
+    "available_for_trade": false,
+    "grading_company": "GBA Grading",
+    "certificate_number": "2480",
+    "grading_year": 2026,
+    "cert_link": "https://gbagrading.com.br/card-details/6a7113a53d4bce0c7370ce6c",
+    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795987075/17959870669369082838845743692826_raqbom.jpg",
+    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795987092/17959870759157803886414781790388_aa76pz.jpg",
+    "grade": {
+      "edges": 9.75,
+      "final": 9,
+      "corners": 9.5,
+      "surface": 9.5,
+      "centering": 9.25,
+      "description": "Mint"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Kangaskhan+204%2F182+Destined+Rivals&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": null,
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "Graduada pela GBA em 03/08/2026. Nota final Mint 9, com média técnica 9,5. Subnotas: Superfície 9,5; Centralização 9,25; Bordas 9,75; Cantos 9,5. Ranking informado: 1 em um universo de 1 registro (única graduada até o momento). Registro tipo AAA.",
+    "card_history": "Kangaskhan 204/182 é uma Ilustração Rara em português de Rivais Predestinados (Destined Rivals), lançada em 2025 e ilustrada por Mékayu. Pokémon Básico do tipo Incolor, com 120 PS. O ataque Tapinha causa 50 de dano; Soco Estonteante joga 2 moedas e causa 90 de dano para cada cara. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 2 energias incolores.",
+    "created_at": "2026-11-29T21:35:00+00:00"
   }
 ]
