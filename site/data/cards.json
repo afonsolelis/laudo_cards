@@ -3918,5 +3918,45 @@
     "grader_notes_markdown": "Graduada pela GBA em 21/10/2026. Nota final Gem Mint 10, com média técnica 9,81. Subnotas: Superfície 10; Centralização 9,5; Bordas 10; Cantos 9,75. Ranking informado: 4 em um universo de 9 registros, com 3 exemplares superiores. Registro tipo AAA.",
     "card_history": "Sylveon ex 153/128 é uma Ilustração Rara Especial em português da Celebração de 30 Anos, lançada em 2026 com o selo comemorativo de 30 anos e ilustrada por You Iribi. Pokémon Estágio 1 ex do tipo Psíquico, evolui de Eevee e tem 270 PS. O ataque Harmonia Colorida causa 50 de dano para cada tipo de Energia Básica ligada a todos os seus Pokémon. Fraqueza a Metal ×2, sem resistência e custo de recuo de 2 energias incolores. Pela regra dos Pokémon ex, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
     "created_at": "2026-11-29T21:25:00+00:00"
+  },
+  {
+    "id": "692b6c0e7c1f4a2b9d0e3201",
+    "name": "Lapras",
+    "number": "131/128",
+    "full_name": "2026 Pokémon Celebração de 30 Anos Lapras 131/128 Ilustração Rara Português",
+    "set_name": "Celebração de 30 Anos",
+    "year": 2026,
+    "rarity": "Ilustração Rara (Illustration Rare - IR)",
+    "pokemon_type": "Water (Água)",
+    "language": "Português (Portuguese)",
+    "illustrator_name": "Amelicart",
+    "acquisition_price": null,
+    "added_date": "2026-11-29",
+    "available_for_trade": false,
+    "grading_company": "GBA Grading",
+    "certificate_number": "3201",
+    "grading_year": 2026,
+    "cert_link": "https://gbagrading.com.br/card-details/6ad9033d9df9ce4d5fdc1bd5",
+    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795987027/17959870185026598441712520522450_ao9oir.jpg",
+    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795987039/1795987028262597863430659428227_le82jg.jpg",
+    "grade": {
+      "edges": 10,
+      "final": 9,
+      "corners": 9.5,
+      "surface": 9.75,
+      "centering": 8.75,
+      "description": "Mint"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Lapras+131%2F128+30th+Celebration&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": null,
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "Graduada pela GBA em 21/10/2026. Nota final Mint 9, com média técnica 9,5. Subnotas: Superfície 9,75; Centralização 8,75; Bordas 10; Cantos 9,5. Ranking informado: 5 em um universo de 7 registros, com 4 exemplares superiores. Registro tipo AAA.",
+    "card_history": "Lapras 131/128 é uma Ilustração Rara em português da Celebração de 30 Anos, lançada em 2026 com o selo comemorativo de 30 anos e ilustrada por Amelicart. Pokémon Básico do tipo Água, com 130 PS. O ataque Travessia de Barca procura uma carta de Apoiador no baralho e a coloca na mão; Raio Congelante causa 80 de dano e, se sair cara na moeda, deixa o Pokémon Ativo do oponente Paralisado. Fraqueza a Metal ×2, sem resistência e custo de recuo de 2 energias incolores.",
+    "created_at": "2026-11-29T21:30:00+00:00"
   }
 ]
