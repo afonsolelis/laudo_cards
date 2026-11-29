@@ -58,8 +58,6 @@
     const collections = document.getElementById('collections');
 
     const front = (card) => safeUrl(card.image_front_url, PLACEHOLDER_IMG);
-    const byGrade = (a, b) => (b.grade?.final ?? 0) - (a.grade?.final ?? 0) || a.name.localeCompare(b.name);
-
     function graderCard(name, cards) {
       const count = `${cards.length} ${cards.length === 1 ? 'carta' : 'cartas'}`;
       const withPhoto = cards.find((card) => safeUrl(card.image_front_url));
@@ -97,7 +95,7 @@
         if (!groups.has(card.grading_company)) groups.set(card.grading_company, []);
         groups.get(card.grading_company).push(card);
       }
-      for (const list of groups.values()) list.sort(byGrade);
+      // No sorting: each grader keeps the order of cards.json (new cards go at the end).
 
       // Ativas primeiro (na ordem de ACTIVE_GRADERS), depois as demais por quantidade.
       const names = [...groups.keys()].sort((a, b) => {
