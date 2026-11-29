@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="css/styles.css?v=12" rel="stylesheet">
+  <link href="css/styles.css?v=13" rel="stylesheet">
 </head>
 
 <body>
@@ -21,7 +21,10 @@
       <a class="brand" href="./"><img src="favicon.svg" alt="" width="28" height="28"> Laudo Cards</a>
       <nav class="main-nav" aria-label="Principal">
         <a href="./" aria-current="page">Início</a>
-        <a href="#graduadoras">Graduadoras</a>
+        <details class="nav-menu">
+          <summary>Graduadoras</summary>
+          <div class="nav-menu-list"></div>
+        </details>
       </nav>
     </div>
   </header>
@@ -126,6 +129,10 @@
             </div>
           </section>`;
       }).join('');
+
+      // Seções são criadas depois do carregamento: refaz o salto para #graduadora vindo de outra página.
+      const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) target.scrollIntoView();
     } catch (err) {
       console.error(err);
       const msg = '<p class="state">Não foi possível carregar a coleção.</p>';

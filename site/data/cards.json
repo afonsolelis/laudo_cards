@@ -723,10 +723,10 @@
     "id": "6a419305a41be4c1b8548030",
     "name": "Celebi",
     "number": "009/185",
-    "full_name": "Celebi - Voltagem Vívida",
+    "full_name": "2020 Pokémon Espada & Escudo Voltagem Vívida Celebi 009/185 Rara Incrível Português",
     "set_name": "Voltagem Vívida",
     "year": 2020,
-    "rarity": "Ilustração Rara (Rare Illustration)",
+    "rarity": "Rara Incrível (Amazing Rare)",
     "pokemon_type": "Grass (Planta)",
     "language": "Português (Portuguese)",
     "illustrator_name": "Sban Graphics",
@@ -736,9 +736,9 @@
     "grading_company": "CAPY",
     "certificate_number": "C001062",
     "grading_year": 2020,
-    "cert_link": "https://capygrading.com.br/cert/C001062",
-    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1782682371/laudo_cards/afa1ada7ea074b5aa2bc6f79bd891712.jpg",
-    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1782682372/laudo_cards/de4981cc58da4fdc9dae7f4e5d780bae.jpg",
+    "cert_link": "https://popreport.capygames.com.br/C001062",
+    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795993938/17959939249733917225637167805851_ocoztv.jpg",
+    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795993946/17959939370277742185359098375947_h0khjb.jpg",
     "grade": {
       "edges": 10,
       "final": 10,
@@ -755,7 +755,7 @@
       "price_charting": null
     },
     "history_markdown": null,
-    "grader_notes_markdown": null,
+    "grader_notes_markdown": "Certificada pela CAPY Grading. Subnotas do rótulo: Centralização 9,5, Cantos 9,5, Bordas 10 e Superfície 10. Observação: o relatório online da CAPY traz Cantos 10 e Superfície 9,5 (invertido em relação ao rótulo). Centralização medida: frente 53,45/46,55 (vertical) e 47,2/52,8 (horizontal); verso 48,39/51,61 e 53,5/46,5.",
     "card_history": null,
     "created_at": "2026-06-28T21:32:53+00:00"
   },
@@ -776,7 +776,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001083",
     "grading_year": 2024,
-    "cert_link": "https://www.mgs.cards/population-report/P00003813",
+    "cert_link": "https://popreport.capygames.com.br/C001083",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1782682193/laudo_cards/987e0ab431a441209ab01cafc5ba53d2.png",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1782682196/laudo_cards/63fb24e517914e7aab09773881cafc11.png",
     "grade": {
@@ -816,7 +816,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001089",
     "grading_year": 2024,
-    "cert_link": null,
+    "cert_link": "https://popreport.capygames.com.br/C001089",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1766982999/1_aggsxh.jpg",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1766982999/2_zbse9c.jpg",
     "grade": {
@@ -856,7 +856,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001084",
     "grading_year": 2024,
-    "cert_link": "https://grading.capygames.com.br/",
+    "cert_link": "https://popreport.capygames.com.br/C001084",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1767668759/ku4ltvn9jd7ztprtbkdu.jpg",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1767668761/yeosnscbzyzjdaw53x2o.jpg",
     "grade": {
@@ -896,7 +896,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001085",
     "grading_year": 2023,
-    "cert_link": null,
+    "cert_link": "https://popreport.capygames.com.br/C001085",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1767668779/iq1clgxku8gddp1ucscl.jpg",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1767668781/waeocrmsmbtuomgdgmbm.jpg",
     "grade": {
@@ -936,7 +936,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001107",
     "grading_year": 2024,
-    "cert_link": null,
+    "cert_link": "https://popreport.capygames.com.br/C001107",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1787535937/5e4e19c9-588a-4a1f-8ba8-0358d3416eaa_b0puol.png",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1787535936/ef8146c3-bab2-4b53-a4c2-fdec2a244c5e_ctdxdy.png",
     "grade": {
@@ -976,7 +976,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001057",
     "grading_year": 2023,
-    "cert_link": "https://mypcards.com/pokemon/produto/199438/ninetales",
+    "cert_link": "https://popreport.capygames.com.br/C001057",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1782678230/laudo_cards/137e76631a704fef8ead2dfce066b1f3.png",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1782678232/laudo_cards/054b8ef0acac4745bd13f5b0d4ce6458.png",
     "grade": {
@@ -1056,7 +1056,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001088",
     "grading_year": 2024,
-    "cert_link": null,
+    "cert_link": "https://popreport.capygames.com.br/C001088",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1766983457/1_dnehtl.jpg",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1766983456/2_ysql4z.jpg",
     "grade": {
@@ -1096,7 +1096,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001087",
     "grading_year": 2024,
-    "cert_link": null,
+    "cert_link": "https://popreport.capygames.com.br/C001087",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1766981922/1_drnfbs.jpg",
     "image_back_url": null,
     "grade": {
@@ -1136,7 +1136,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001055",
     "grading_year": 2024,
-    "cert_link": "https://grading.capygames.com.br/",
+    "cert_link": "https://popreport.capygames.com.br/C001055",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1767668857/x3zzr050eorfxtiqndya.jpg",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1767668859/xevmvjf91u81eedeq5tp.jpg",
     "grade": {
@@ -1176,7 +1176,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001090",
     "grading_year": 2025,
-    "cert_link": null,
+    "cert_link": "https://popreport.capygames.com.br/C001090",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1766981038/1_tfc4th.jpg",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1766981038/2_r7ppxe.jpg",
     "grade": {
@@ -1216,7 +1216,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001106",
     "grading_year": 2026,
-    "cert_link": null,
+    "cert_link": "https://popreport.capygames.com.br/C001106",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1788228739/9a28c243-99e9-4b61-8b05-02adaedce3fb_zay5tj.png",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1788228739/a3a6bc91-8c11-40ce-9769-191779eac35d_hrndrf.png",
     "grade": {
@@ -1256,7 +1256,7 @@
     "grading_company": "CAPY",
     "certificate_number": "C001054",
     "grading_year": 2024,
-    "cert_link": "https://grading.capygames.com.br/",
+    "cert_link": "https://popreport.capygames.com.br/C001054",
     "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1767668705/ub5pg2tnsqb9yaur7axe.jpg",
     "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1767668708/wazolim4gq18y7qqnb21.jpg",
     "grade": {

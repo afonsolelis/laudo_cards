@@ -4,7 +4,7 @@
 export const PLACEHOLDER_IMG = 'img/placeholder.svg';
 
 // Graduadoras já publicadas no site. As demais aparecem como "Em breve".
-export const ACTIVE_GRADERS = ['GRADD', 'GBA Grading', 'AGS'];
+export const ACTIVE_GRADERS = ['GRADD', 'GBA Grading', 'AGS', 'CAPY'];
 
 let cardsPromise;
 
@@ -53,3 +53,17 @@ export function formatDateBR(isoDate) {
 export function formatBRL(value) {
   return Number(value).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
+
+// Menu "Graduadoras" do topo: um link para a coleção de cada graduadora ativa.
+export function renderGraderMenu() {
+  const menu = document.querySelector('.nav-menu');
+  if (!menu) return;
+  const list = menu.querySelector('.nav-menu-list');
+  list.innerHTML = ACTIVE_GRADERS
+    .map((name) => `<a href="./#${escapeHtml(graderSlug(name))}">${escapeHtml(name)}</a>`).join('');
+  list.addEventListener('click', (ev) => { if (ev.target.closest('a')) menu.open = false; });
+  document.addEventListener('click', (ev) => { if (!menu.contains(ev.target)) menu.open = false; });
+  document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') menu.open = false; });
+}
+
+renderGraderMenu();
