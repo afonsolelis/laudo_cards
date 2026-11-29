@@ -212,6 +212,9 @@ p { margin: 0; }
 a.grader-card:hover { background: #ececec; }
 a.grader-card:hover .grader-thumb { transform: rotate(4deg) translateY(-4px); }
 .grader-card.is-soon { color: var(--muted); background: var(--soft-2); border: 1px dashed var(--line); }
+.grader-card[aria-current="true"] { background: #ececec; box-shadow: inset 0 0 0 2px var(--ink); }
+.show-all { display: inline-block; margin-top: 14px; font-size: 14px; font-weight: 600; color: var(--ink); }
+.show-all[hidden] { display: none; }
 .grader-card.is-soon .grader-cta { border: 0; }
 .grader-card.is-soon .grader-meta { line-height: 1.5; }
 

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="css/styles.css?v=13" rel="stylesheet">
+  <link href="css/styles.css?v=14" rel="stylesheet">
 </head>
 
 <body>
@@ -66,7 +66,7 @@
       const withPhoto = cards.find((card) => safeUrl(card.image_front_url));
       const thumb = withPhoto ? `<img class="grader-thumb" src="${e(front(withPhoto))}" alt="" loading="lazy">` : '';
       return `
-        <a class="grader-card" href="#${e(graderSlug(name))}">
+        <a class="grader-card" href="#${e(graderSlug(name))}" data-slug="${e(graderSlug(name))}">
           ${thumb}
           <span class="grader-name">${e(name)}</span>
           <span class="grader-meta">${count}</span>
@@ -119,20 +119,35 @@
         const list = groups.get(name);
         const slug = e(graderSlug(name));
         return `
-          <section class="section" id="${slug}" aria-labelledby="${slug}-title">
+          <section class="section grader-collection" id="${slug}" aria-labelledby="${slug}-title">
             <div class="container">
               <div class="section-head">
                 <h2 id="${slug}-title">Coleção ${e(name)}</h2>
                 <p>${list.length} ${list.length === 1 ? 'carta graduada' : 'cartas graduadas'}</p>
+                <a class="show-all" href="#graduadoras" hidden>Ver todas as graduadoras</a>
               </div>
               <div class="card-grid">${list.map(productCard).join('')}</div>
             </div>
           </section>`;
       }).join('');
 
-      // Seções são criadas depois do carregamento: refaz o salto para #graduadora vindo de outra página.
-      const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
-      if (target) target.scrollIntoView();
+      // Painel de graduadoras: #<graduadora> mostra só a coleção dela; sem hash (ou #graduadoras) mostra todas.
+      const sections = [...collections.querySelectorAll('.grader-collection')];
+      function applyFilter(scroll) {
+        const slug = decodeURIComponent(location.hash.slice(1));
+        const active = sections.find((sec) => sec.id === slug);
+        for (const sec of sections) {
+          sec.hidden = Boolean(active) && sec !== active;
+          sec.querySelector('.show-all').hidden = !active;
+        }
+        for (const link of graderGrid.querySelectorAll('a.grader-card')) {
+          if (active && link.dataset.slug === slug) link.setAttribute('aria-current', 'true');
+          else link.removeAttribute('aria-current');
+        }
+        if (scroll && active) active.scrollIntoView();
+      }
+      window.addEventListener('hashchange', () => applyFilter(true));
+      applyFilter(true);
     } catch (err) {
       console.error(err);
       const msg = '<p class="state">Não foi possível carregar a coleção.</p>';
