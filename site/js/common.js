@@ -4,7 +4,7 @@
 export const PLACEHOLDER_IMG = 'img/placeholder.svg';
 
 // Graduadoras já publicadas no site. As demais aparecem como "Em breve".
-export const ACTIVE_GRADERS = ['GRADD', 'GBA Grading', 'AGS', 'CAPY'];
+export const ACTIVE_GRADERS = ['GRADD', 'GBA Grading', 'AGS', 'CAPY', 'BRA'];
 
 let cardsPromise;
 
@@ -39,8 +39,9 @@ export function safeUrl(value, fallback = '') {
   }
 }
 
-// Nota exibida: cartas só autenticadas (final 0/nulo) mostram "A".
+// Nota exibida: graduadoras por estrelas (BRA) mostram ★; cartas só autenticadas (final 0/nulo) mostram "A".
 export function gradeLabel(grade) {
+  if (grade?.stars) return '★'.repeat(grade.stars);
   const final = grade?.final;
   return final ? String(final) : 'A';
 }

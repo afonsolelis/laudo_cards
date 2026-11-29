@@ -85,7 +85,7 @@
           <div class="product-body">
             <div class="product-cat">${e(card.set_name)} · ${e(card.year)}</div>
             <h3 class="product-title">${e(card.name)} <span class="mono">#${e(card.number)}</span></h3>
-            <div class="product-grade">${final ? `Nota ${e(final)}` : 'Autêntica'} <small>· ${e(card.grade?.description)}</small></div>
+            <div class="product-grade">${final ? `Nota ${e(final)}` : card.grade?.stars ? `Avaliação ${e(gradeLabel(card.grade))}` : 'Autêntica'} <small>· ${e(card.grade?.description)}</small></div>
           </div>
         </a>`;
     }
