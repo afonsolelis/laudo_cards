@@ -3838,5 +3838,45 @@
     "grader_notes_markdown": "Graduada pela GBA em 22/10/2026. Nota final Mint 9, com média técnica 9,69. Subnotas: Superfície 9,75; Centralização 9; Bordas 10; Cantos 10. Ranking informado: 2 em um universo de 3 registros, com 1 exemplar superior. Registro tipo AAA. Etiqueta especial \"Halloween GBA Promo '26\".",
     "card_history": "Crobat G 47/127 é a reimpressão em português, com o selo de 30 anos, da carta originalmente lançada em Platinum (2009), agora parte da Coleção Clássica da Celebração 30 (2026). Ilustrada por Makoto Imai. Pokémon SP Básico da Equipe Galáctica, do tipo Psíquico, Nv. 44, com 80 PS. O Poké-POWER Mordida Abrupta coloca 1 marcador de dano em um Pokémon do oponente quando Crobat G é baixado da mão para o Banco; o ataque Presa Tóxica deixa o Pokémon Defensor Envenenado, com 2 marcadores de dano entre os turnos. Fraqueza a Elétrico ×2, resistência a Lutador -20 e sem custo de recuo.",
     "created_at": "2026-11-29T21:15:00+00:00"
+  },
+  {
+    "id": "692b62c47c1f4a2b9d0e1168",
+    "name": "Pikachu ex",
+    "number": "276/217",
+    "full_name": "2026 Pokémon Escarlate e Violeta Heróis Excelsos Pikachu ex 276/217 Ilustração Rara Especial Português",
+    "set_name": "Heróis Excelsos",
+    "year": 2026,
+    "rarity": "Ilustração Rara Especial (Special Illustration Rare - SIR/SAR)",
+    "pokemon_type": "Lightning (Elétrico)",
+    "language": "Português (Portuguese)",
+    "illustrator_name": null,
+    "acquisition_price": null,
+    "added_date": "2026-11-29",
+    "available_for_trade": false,
+    "grading_company": "GBA Grading",
+    "certificate_number": "1168",
+    "grading_year": 2026,
+    "cert_link": "https://gbagrading.com.br/card-details/69cfab37bb1cac1df841d2b9",
+    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795986867/17959868498851913896119422730991_txhi99.jpg",
+    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1795986898/1795986888849748476708122465042_oyxkju.jpg",
+    "grade": {
+      "edges": 10,
+      "final": 9,
+      "corners": 9,
+      "surface": 10,
+      "centering": 9.25,
+      "description": "Mint"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pikachu+ex+276%2F217+Ascended+Heroes&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": null,
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "Graduada pela GBA em 03/04/2026. Nota final Mint 9, com média técnica 9,56. Subnotas: Superfície 10; Centralização 9,25; Bordas 10; Cantos 9. Ranking informado: 6 em um universo de 15 registros, com 5 exemplares superiores e 1 com a mesma nota. Registro tipo AA.",
+    "card_history": "Pikachu ex 276/217 é uma Ilustração Rara Especial em português de Heróis Excelsos (Ascended Heroes), lançada em 2026. Pokémon Básico ex do tipo Elétrico, com 200 PS. O ataque Relâmpago causa 120 de dano. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 1 energia incolor. Pela regra dos Pokémon ex, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
+    "created_at": "2026-11-29T21:20:00+00:00"
   }
 ]
