@@ -21,4 +21,4 @@ Supabase and the old FastAPI + MongoDB + Railway backend have both been removed.
 ## Guidelines
 
 - Escape every value that comes from `cards.json` with `escapeHtml`, and pass URLs through `safeUrl`.
-- After changing `site/css/styles.css`, bump `?v=` in every page.
+- After changing `site/css/styles.css` or `site/js/common.js`, bump its `?v=` in every page.
