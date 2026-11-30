@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="css/styles.css?v=14" rel="stylesheet">
+  <link href="css/styles.css?v=15" rel="stylesheet">
 </head>
 
 <body>
@@ -39,6 +39,7 @@
         <div class="grader-grid" id="graderGrid">
           <p class="state">Carregando…</p>
         </div>
+        <p class="price-note" id="priceNote" hidden></p>
       </div>
     </section>
 
@@ -55,11 +56,13 @@
   <script type="module">
     import {
       loadCards, ACTIVE_GRADERS, graderSlug, escapeHtml as e, safeUrl, gradeLabel, PLACEHOLDER_IMG,
+      loadPricing, cardPrice, formatPrice, ptaxLabel,
     } from './js/common.js';
 
     const graderGrid = document.getElementById('graderGrid');
     const collections = document.getElementById('collections');
 
+    const NO_PRICE = '<small>Sem preço no TCGPlayer</small>';
     const front = (card) => safeUrl(card.image_front_url, PLACEHOLDER_IMG);
     function graderCard(name, cards) {
       const count = `${cards.length} ${cards.length === 1 ? 'carta' : 'cartas'}`;
@@ -86,6 +89,7 @@
             <div class="product-cat">${e(card.set_name)} · ${e(card.year)}</div>
             <h3 class="product-title">${e(card.name)} <span class="mono">#${e(card.number)}</span></h3>
             <div class="product-grade">${final ? `Nota ${e(final)}` : card.grade?.stars ? `Avaliação ${e(gradeLabel(card.grade))}` : 'Autêntica'} <small>· ${e(card.grade?.description)}</small></div>
+            <div class="product-price" data-card="${e(card.id)}">${card.tcgplayer ? '…' : NO_PRICE}</div>
           </div>
         </a>`;
     }
@@ -148,6 +152,23 @@
       }
       window.addEventListener('hashchange', () => applyFilter(true));
       applyFilter(true);
+
+      // Os preços chegam depois: a coleção aparece mesmo se a consulta falhar.
+      const pricing = await loadPricing().catch((err) => { console.error(err); return null; });
+      const byId = new Map(cards.map((card) => [card.id, card]));
+      for (const el of collections.querySelectorAll('.product-price')) {
+        const card = byId.get(el.dataset.card);
+        if (!card.tcgplayer) continue;
+        const price = pricing && cardPrice(card, pricing);
+        el.innerHTML = price
+          ? `${e(formatPrice(price))} <small>TCGPlayer${card.tcgplayer.reference ? ` · ${e(card.tcgplayer.reference)}` : ''}</small>`
+          : '<small>Preço indisponível</small>';
+      }
+      if (pricing) {
+        const note = document.getElementById('priceNote');
+        note.textContent = `Preços de mercado do TCGPlayer para a carta sem graduação. ${ptaxLabel(pricing.ptax)}.`;
+        note.hidden = false;
+      }
     } catch (err) {
       console.error(err);
       const msg = '<p class="state">Não foi possível carregar a coleção.</p>';

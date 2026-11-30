@@ -12,6 +12,7 @@ Supabase and the old FastAPI + MongoDB + Railway backend have both been removed.
 
 - **Pages**: `site/index.html` (home: hero, one card per grader, grid of cards) and `site/laudo.html?id=…` (card report). `site/404.html` redirects old `/laudo/<id>` links.
 - **Data**: `site/data/cards.json` (array of cards; `id` is unique and used in the URL).
+- **Prices**: each card's `tcgplayer` (category, group, product, `sub_type`; `null` when TCGplayer has no listing for that version) is priced by `scripts/update_prices.py` into `site/data/prices.json` on every deploy and daily; the browser converts to BRL with the live PTAX.
 - **Client**: `site/js/common.js` (`loadCards`, `ACTIVE_GRADERS`, escaping and formatting helpers).
 - **Graders**: only graders in `ACTIVE_GRADERS` are published (currently GRADD); the others show as "Em breve".
 - **Design**: light, clean, store-like (Botiga-inspired), Kumbh Sans, plain CSS without Bootstrap.

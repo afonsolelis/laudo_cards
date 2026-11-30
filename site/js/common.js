@@ -55,6 +55,53 @@ export function formatBRL(value) {
   return Number(value).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
+// Preços: TCGPlayer vem de data/prices.json (atualizado no deploy diário) e a PTAX é
+// consultada na hora no Banco Central; se a consulta falhar, usa a última PTAX salva.
+const PTAX_API = 'https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@i,dataFinalCotacao=@f)';
+
+async function fetchPtax() {
+  const mdy = (offset) => {
+    const [y, m, d] = new Date(Date.now() + offset * 864e5).toISOString().slice(0, 10).split('-');
+    return `${m}-${d}-${y}`;
+  };
+  const url = `${PTAX_API}?@i='${mdy(-15)}'&@f='${mdy(0)}'&$orderby=dataHoraCotacao%20desc&$top=1&$format=json`;
+  const res = await fetch(url, { signal: AbortSignal.timeout(6000) });
+  if (!res.ok) throw new Error(`PTAX HTTP ${res.status}`);
+  const row = (await res.json()).value[0];
+  if (!(row?.cotacaoVenda > 0)) throw new Error('PTAX vazia');
+  return { venda: row.cotacaoVenda, date: row.dataHoraCotacao.slice(0, 10) };
+}
+
+let pricingPromise;
+
+export function loadPricing() {
+  pricingPromise ??= Promise.all([
+    fetch('data/prices.json', { cache: 'no-cache' }).then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    }),
+    fetchPtax().catch((err) => { console.warn(err); return null; }),
+  ]).then(([data, ptax]) => ({ prices: data.prices, ptax: ptax ?? data.ptax }));
+  return pricingPromise;
+}
+
+// { usd, brl, date } da carta, ou null quando o TCGPlayer não tem preço para essa versão.
+export function cardPrice(card, { prices, ptax }) {
+  const price = card.tcgplayer ? prices[card.id] : null;
+  if (!price) return null;
+  return { ...price, brl: ptax ? price.usd * ptax.venda : null };
+}
+
+export function formatPrice({ usd, brl }) {
+  return `US$ ${formatBRL(usd)}${brl == null ? '' : ` · R$ ${formatBRL(brl)}`}`;
+}
+
+export function ptaxLabel(ptax) {
+  if (!ptax) return 'PTAX indisponível';
+  const rate = Number(ptax.venda).toLocaleString('pt-BR', { minimumFractionDigits: 4, maximumFractionDigits: 4 });
+  return `PTAX venda de ${formatDateBR(ptax.date)}: R$ ${rate}`;
+}
+
 // Menu "Graduadoras" do topo: um link para a coleção de cada graduadora ativa.
 export function renderGraderMenu() {
   const menu = document.querySelector('.nav-menu');

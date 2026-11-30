@@ -37,7 +37,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Paldean Tauros (084/073) é uma Art Rare (AR) do set japonês SV1a – Triplet Beat, lançado no Japão em 10 de março de 2023. A carta retrata a Raça de Combate (Combat Breed) do Tauros de Paldea — distinguida por sua musculatura grossa e poderosa e seu temperamento feroz. No TCG é um Pokémon Básico do tipo Fighting (Lutador), com 130 HP, fraqueza para Psychic (×2), sem resistência e custo de recuo 2.\n\nA carta possui o ataque Raging Horns (2 Colorless), que causa 20 de dano mais 10 adicionais por damage counter sobre este Pokémon, e Combat Tackle (2 Fighting + 1 Colorless), que causa 130 de dano mas inflige 30 de dano a si mesmo.\n\nA versão Art Rare (Full Art) 084/073 é ilustrada por Anesaki Dynamic, conhecido por artes de ação dinâmicas e cheias de movimento. A arte mostra o Tauros de Paldea em plena carga, com linhas de velocidade e composição agressiva que evidenciam a força bruta da Combat Breed. A impressão regular do mesmo Pokémon (Triplet Beat 46) é ilustrada por Shin Nagasawa, e a versão shiny por nagimiso.\n\nO set Triplet Beat (SV1a) foi o primeiro mini-set da era Scarlet & Violet no Japão, com 73 cartas no set principal mais raridades secretas, e ficou marcado por trazer as primeiras AR das formas regionais de Paldea. O Tauros de Paldea, introduzido em Pokémon Scarlet & Violet, substitui o Tauros original na região e existe em três raças: Combat (Fighting), Blaze (Fighting/Fire) e Aqua (Fighting/Water). A versão desta carta é a Combat Breed, a única de tipo Lutador puro.\n\nGRADUAÇÃO ACE — Cert #145764, grade final NM-MT 8. Subgrades: Centering 10, Edges 10, Corners 10 e Surface 7. Foi registrada uma observação (observation) referente à nota de Surface — para detalhes, consultar o Grading Report da ACE. População: 5 exemplares com este label, 5 na mesma nota, 66 em nota superior, totalizando 71 exemplares submetidos, com gem rate de 83%.\n\nValor de mercado em condição raw (Near Mint/Lightly Played) gira em torno de US$ 3,00 a US$ 4,00 (market price ~US$ 3,29 no TCGplayer; média ~US$ 3,43 segundo a Mavin), com vendas recentes registradas próximas de US$ 4,21. É uma AR acessível, valorizada pela arte de Anesaki Dynamic e por marcar a estreia das formas paldeanas em raridade ilustrada.",
     "card_history": null,
-    "created_at": "2026-06-21T22:49:27+00:00"
+    "created_at": "2026-06-21T22:49:27+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23598,
+      "product_id": 568207,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "ags-00853495",
@@ -70,14 +78,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/550232",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 10 (GEM-MT), conforme o rótulo do slab. A AGS não publica notas por componente; foto do slab tirada pelo dono. O certificado ainda não aparece na consulta pública da AGS.",
     "card_history": null,
-    "created_at": "2026-11-15T22:00:00+00:00"
+    "created_at": "2026-11-15T22:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23473,
+      "product_id": 550232,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ags-00946399",
@@ -110,14 +126,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/704871",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 10 (GEM-MT). Lançamento da carta: 17/07/2026. A AGS não publica notas por componente; foto do slab tirada pelo dono.",
     "card_history": null,
-    "created_at": "2026-11-15T00:00:00+00:00"
+    "created_at": "2026-11-15T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24688,
+      "product_id": 704871,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ags-00946400",
@@ -150,14 +174,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/569541",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 10 (GEM-MT). Lançamento da carta: 24/09/2021. A AGS não publica notas por componente; foto do slab tirada pelo dono.",
     "card_history": null,
-    "created_at": "2026-11-15T00:00:00+00:00"
+    "created_at": "2026-11-15T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23627,
+      "product_id": 569541,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "ags-00946402",
@@ -190,14 +222,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/602682",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 10 (GEM-MT). Lançamento da carta: 06/12/2024. A AGS não publica notas por componente; foto do slab tirada pelo dono.",
     "card_history": null,
-    "created_at": "2026-11-15T00:00:00+00:00"
+    "created_at": "2026-11-15T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23909,
+      "product_id": 602682,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "ags-01094682",
@@ -230,14 +270,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/714360",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 9.5 (MINT+), conforme o rótulo do slab. A AGS não publica notas por componente; foto do slab tirada pelo dono.",
     "card_history": null,
-    "created_at": "2026-11-15T22:00:00+00:00"
+    "created_at": "2026-11-15T22:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24722,
+      "product_id": 714360,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "ags-00853496",
@@ -270,14 +318,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/695063",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 9.5 (MINT+), conforme o rótulo do slab. A AGS não publica notas por componente; foto do slab tirada pelo dono. O certificado ainda não aparece na consulta pública da AGS.",
     "card_history": null,
-    "created_at": "2026-11-15T22:00:00+00:00"
+    "created_at": "2026-11-15T22:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 24711,
+      "product_id": 695063,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a6a5a593b01f1c85e6ba0f9",
@@ -310,14 +366,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/285378",
       "liga_pokemon": null,
       "price_charting": "https://www.pricecharting.com/game/pokemon-promo/charizard-vmax-swsh261"
     },
     "history_markdown": "Lançada em 28 de outubro de 2022 na coleção **Charizard Ultra-Premium Collection**.",
     "grader_notes_markdown": "Certificado AGS nº **00825856**. Proprietário registrado no laudo oficial: **undifferentiatedseminarian**.",
     "card_history": "Charizard Ultra-Premium Collection — lançamento em 28 de outubro de 2022.",
-    "created_at": "2026-07-29T19:54:01+00:00"
+    "created_at": "2026-07-29T19:54:01+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2545,
+      "product_id": 285378,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a3c7521a41be4c1b854802a",
@@ -357,7 +421,15 @@
     "history_markdown": null,
     "grader_notes_markdown": null,
     "card_history": "Ganhei de graça em uma liga de são jsoe dos campos em um prize pack",
-    "created_at": "2026-06-25T00:24:01+00:00"
+    "created_at": "2026-06-25T00:24:01+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 22880,
+      "product_id": 648703,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a415637a41be4c1b854802b",
@@ -397,7 +469,15 @@
     "history_markdown": null,
     "grader_notes_markdown": null,
     "card_history": null,
-    "created_at": "2026-06-28T17:13:27+00:00"
+    "created_at": "2026-06-28T17:13:27+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2464,
+      "product_id": 194977,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a94d5ed9b6c5d7ca78f13dd",
@@ -437,7 +517,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "AGS 9,5 — MINT+. O relatório público do certificado não exibe subnotas de centralização, cantos, bordas ou superfície; por isso, esses campos foram mantidos sem valor.",
     "card_history": "Carta da Galeria de Galar da expansão Realeza Absoluta, lançada em 20 de janeiro de 2023. É um Pokémon V-ASTRO do tipo Incolor, evolui de Zoroark de Hisui V e possui 270 PS. Traz a habilidade Fantasma Astral e o ataque Tique-taque Amaldiçoado (50×), com fraqueza a Lutador ×2 e custo de recuo de 2 Energias Incolores. Carta GG56/GG70, classificada oficialmente como Special Illustration Rare, com ilustração de SIE NANAHARA.",
-    "created_at": "2026-08-31T01:16:29+00:00"
+    "created_at": "2026-08-31T01:16:29+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 17689,
+      "product_id": 477050,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ags-00866366",
@@ -470,14 +558,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/285384",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 9 (MINT), conforme o rótulo do slab. A AGS não publica notas por componente; foto do slab tirada pelo dono. O certificado ainda não aparece na consulta pública da AGS.",
     "card_history": null,
-    "created_at": "2026-11-15T22:00:00+00:00"
+    "created_at": "2026-11-15T22:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2545,
+      "product_id": 285384,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ags-00946401",
@@ -510,14 +606,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/516663",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 9 (MINT). Lançamento da carta: 22/09/2023. A AGS não publica notas por componente; foto do slab tirada pelo dono.",
     "card_history": null,
-    "created_at": "2026-11-15T00:00:00+00:00"
+    "created_at": "2026-11-15T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23237,
+      "product_id": 516663,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "ags-00946398",
@@ -550,14 +654,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/572756",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 8.5 (NM-MT+). Lançamento da carta: 04/10/2019. A AGS não publica notas por componente; foto do slab tirada pelo dono.",
     "card_history": null,
-    "created_at": "2026-11-15T00:00:00+00:00"
+    "created_at": "2026-11-15T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23709,
+      "product_id": 572756,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "ags-00866365",
@@ -590,14 +702,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/219233",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 5 (EX), conforme o rótulo do slab. A AGS não publica notas por componente; foto do slab tirada pelo dono. O certificado ainda não aparece na consulta pública da AGS.",
     "card_history": null,
-    "created_at": "2026-11-15T22:00:00+00:00"
+    "created_at": "2026-11-15T22:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2675,
+      "product_id": 219233,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a8ba04ef6da9a8d9fffa81e",
@@ -637,7 +757,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "A placa metálica identifica ニンフィアex, High Class Pack Terastal Festival ex, 212/187 — Special Art Rare, e o verso exibe ARS Grade 10 e o nº 897825463514. A ARS não apresenta subnotas neste slab. **Ressalva de autenticação:** em 23/08/2026, a consulta oficial da ARS informou que não existe registro para esse número. O QR é visualmente detectável na imagem, mas não forneceu conteúdo decodificável. Portanto, a nota 10 foi catalogada como aparente e não deve ser tratada como certificação independentemente verificada. A placa não informa a data de graduação; 2026 foi usado como ano estimado de cadastro.",
     "card_history": "Sylveon ex 212/187 (ニンフィアex) é uma Special Art Rare japonesa secreta do High Class Pack Terastal Festival ex (SV8a), lançado em 6 de dezembro de 2024, ilustrada por Cona Nitanda. Pokémon Estágio 1, Tera, do tipo Psíquico, com 270 PS e marca de regulamentação H. Magical Charm causa 160 e reduz em 100 o dano dos ataques do Pokémon Defensor no turno seguinte; Angelite embaralha 2 Pokémon no Banco do oponente e todas as cartas ligadas a eles no baralho. Fraqueza a Metálico ×2, sem resistência e custo de recuo de 2 energias incolores.",
-    "created_at": "2026-08-24T01:37:18+00:00"
+    "created_at": "2026-08-24T01:37:18+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23909,
+      "product_id": 602676,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a419ce378d603c5fb58e669",
@@ -677,7 +805,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Genesect V (144/132) e uma carta Secret Rare do set chines CS4bC - Nine Colors Gathering (九彩汇聚), correspondente ao set ingles Fusion Strike (SWSH08), lancado no mercado chines em 2024. O set Nine Colors Gathering e a versao em Chines Simplificado do Fusion Strike, lancado originalmente em novembro de 2021.\n\nEsta versao S.F.A. (Special Full Art / Alternate Full Art) foi ilustrada por Akira Komayama, artista japones conhecido por artes dinamicas e cinematograficas no TCG. Komayama e responsavel por cartas icônicas como Zapdos V de Chilling Reign. O design da SFA do Genesect V apresenta o Pokemon em um ambiente industrial futurista, com tons metalicos e detalhes tecnologicos que refletem sua natureza de Mythical Pokemon artificialmente modificado.\n\nGenesect e um Pokemon Mitico do tipo Bug/Steel introduzido na Geracao V. No TCG esta representado como tipo Metal com 190 HP. Possui a habilidade Fusion Strike System e o ataque Techno Blast (210 de dano com Drive). E uma das pecas centrais do archetype Fusion Strike, um dos mais competitivos da era Sword & Shield.\n\nEsta copia foi graduada pela BCTC (grading chinesa) em 2025 com nota 9.5 GEM MINT. Sub-notas: Centralizacao 9.5, Bordas 10, Cantos 10, Superficie 9.5. Na data de verificacao, haviam 29 copias com a mesma nota (28% do total), 24 com nota superior (23%) e 51 com nota inferior (49%), totalizando 104 exemplares registrados.",
     "card_history": null,
-    "created_at": "2026-06-28T22:14:59+00:00"
+    "created_at": "2026-06-28T22:14:59+00:00",
+    "tcgplayer": null
   },
   {
     "id": "6a382438a963ed28c4cddda5",
@@ -717,7 +846,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Iron Valiant ex (213/187) é uma Special Art Rare do set japonês SV8a – Terastal Fest ex, lançada no Japão em 6 de dezembro de 2024. A carta representa o Pokémon Iron Valiant, um Paradox Pokémon futuro exclusivo de Pokémon Violet, tipo Fairy/Fighting, com 220 HP. É uma carta básica do tipo Psychic no TCG, com fraqueza para Fighting, sem resistência e custo de retreat de 2.\n\nA carta tem a habilidade Tack You on Bits, que permite colocar 2 damage counters em um Pokémon do oponente quando Iron Valiant ex sai do Bench e vai para o Active Spot, uma vez por turno. Seu ataque principal é Laser Blade, que custa 2 Psychic e 1 Colorless, causa 200 de damage, mas bloqueia o Pokémon no próximo turno. Como Pokémon ex, quando é Knocked Out, o oponente leva 2 Prize cards.\n\nO ilustrador é danciao (だんちゃお), um artista japonês que começou a trabalhar com Pokémon TCG no set Twilight Masquerade. Sua primeira carta foi Rapidash do Battle Academy Deck Kit. Ele tem aproximadamente 10 a 13 cartas ilustradas no TCG, incluindo 5 no TCG Pocket. Além de Pokémon, trabalha com Fate/Grand Order, Magic: The Gathering e Duel Masters. Suas artes são marcadas por linhas dinâmicas, cores vibrantes e efeitos de velocidade, como se vê na SAR de Iron Valiant ex com background detalhado e holograma 3D.\n\nIron Valiant é descrito na lore como um Pokémon robótico criado por um cientista mad que tentava fazer o Pokémon Psíquico mais poderoso, combinando Gallade e Gardevoir. O resultado foi Fairy/Fighting, não Psychic, o que foi considerado um erro. O design é futurista, bipedal, com olhos estreitos de iris magenta pixelizada, corpo robusto e armas de plasma magenta nos braços que podem ser fundidas em um staff duplo. É descrito como ruthless e cold-blooded, cortando qualquer inimigo sem hesitação.\n\nNo jogo, Iron Valiant é exclusivo de Pokémon Violet e aparece na Area Zero, no nível 58. Para encontrá-lo, precisa completar Victory Road, Starfall Street e Path of Legends, ir ao Zero Gate, warp para Research Station 3, seguir à esquerda até duas rochas, entrar no tunnel e seguir até a caverna com waterfall. O Pokémon spawna no centro da sala. Pode capturar duas por jogo: se defeate errado, exit e re-enter Area Zero.\n\nO set Terastal Fest ex é o oitavo subset japonês da era Scarlet & Violet, com 187 cartas哪些问题 + secret rarities. Tem 33 Special Art Rares, 12 Super Rares e 5 Ultra Rares. Foi lançado em 6 de dezembro de 2024, e corresponde ao set inglês Prismatic Evolutions, lançado em 17 de janeiro de 2025. O booster pack tem 10 cartas com 1 Pokémon ex garantido. A booster box tem 10 packs, 9 Double Rares, 1 SAR, 1 ACE SPEC e 3 reverse holos. God packs podem ter todas 9 SARs das Eeveelutions.\n\nO valor de mercado atual da carta em condição raw (Near Mint) é de aproximadamente 7,96 dólares americanos, com variação de 7,38 a 8,52 dólares em abril de 2026. Nos últimos 30 dias, o preço caiu 0,99 dólar, ou 14,1 por cento. É uma carta de baixo custo, mas com arte exclusiva e número secreto, considerada colecionável pela raridade SAR e design futurista.",
     "card_history": "Esta carta foi adquirida em uma troca de graduadas no final de 2025",
-    "created_at": "2026-06-21T17:49:44+00:00"
+    "created_at": "2026-06-21T17:49:44+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23909,
+      "product_id": 602677,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a419305a41be4c1b8548030",
@@ -750,14 +887,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/226371",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela CAPY Grading. Subnotas do rótulo: Centralização 9,5, Cantos 9,5, Bordas 10 e Superfície 10. Observação: o relatório online da CAPY traz Cantos 10 e Superfície 9,5 (invertido em relação ao rótulo). Centralização medida: frente 53,45/46,55 (vertical) e 47,2/52,8 (horizontal); verso 48,39/51,61 e 53,5/46,5.",
     "card_history": null,
-    "created_at": "2026-06-28T21:32:53+00:00"
+    "created_at": "2026-06-28T21:32:53+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2701,
+      "product_id": 226371,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a41996bfa3e1f28b084a645",
@@ -797,7 +942,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Pikachu (001/028) faz parte do set japones S8a - 25th Anniversary Collection, lancado em outubro de 2021 em comemoraceo aos 25 anos do Pokemon TCG. O set e composto por 28 cartas e conta com reproducoes e releituras de cartas iconicas da historia do TCG, com arte especial comemorativa.\n\nEsta versao Holo do Pikachu foi ilustrada por Mitsuhiro Arita, o artista original responsavel pelo Pikachu da Base Set de 1996. Arita e considerado uma lenda do TCG por ter ilustrado as cartas mais iconicas da historia do jogo, incluindo o Charizard da primeira edicao e dezenas de outros Pokemon classicos. Sua participacao no set de 25 anos foi uma homenagem direta as origens do jogo.\n\nO Pikachu tem 60 HP, e do tipo Lightning e possui o ataque Thunderbolt (4 dano por cada Lightning Energy anexada). Como carta comemorativa, o design remete ao estilo classico dos anos 90 com o holo pattern especial do 25th Anniversary.\n\nEsta copia foi graduada pelo CGC (Certified Guaranty Company) com nota GEM MINT 10 em 2024. O CGC e uma das principais empresas de graduacao de cartas do mundo. Na data de verificacao, haviam 2.174 copias desta carta com nota GEM MINT 10 e 1.996 em notas superiores registradas no pop report do CGC.",
     "card_history": null,
-    "created_at": "2026-06-28T22:00:11+00:00"
+    "created_at": "2026-06-28T22:00:11+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23638,
+      "product_id": 571793,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a3c6cb122e6f397deeb9870",
@@ -837,7 +990,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Ivysaur (134/132) é uma Ilustração Rara (Illustration Rare) do set Pokémon Megaevolução (Mega Evolution, 2025), em Português, ilustrada por mashu. Pokémon de Estágio 1 (evolui de Bulbasaur), tipo Grass, com 110 HP e o ataque Razor Leaf. Graduada pela GBA Grading com nota GEM MINT 10 (serial P0000255) — subnotas: Centralização 10, Cantos 10, Bordas 10, Superfície 9.5. Ranking GBA: 2 · População: 5. Obs.: o GBA rotula como 'Arte Rara', mas a raridade oficial do TCG é Illustration Rare.",
     "card_history": null,
-    "created_at": "2026-06-24T23:48:01+00:00"
+    "created_at": "2026-06-24T23:48:01+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24380,
+      "product_id": 654473,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a3c6da92efc98a2d9c8c82b",
@@ -877,7 +1038,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Mega Venusaur ex (177/132) é uma Ilustração Rara Especial (Special Illustration Rare - SAR) do set Pokémon Megaevolução (Mega Evolution, 2025), em Português, ilustrada por mashu. Pokémon Mega ex de Estágio 2 (evolui de Ivysaur), tipo Grass, com 380 HP. Habilidade Solar Transfer (move Energia Grass Básica entre seus Pokémon) e ataque Jungle Dump (240 de dano; cura 30 dele mesmo). Graduada pela GBA Grading com nota GEM MINT 10 (serial P0000257) — subnotas: Centralização 9.5, Cantos 10, Bordas 10, Superfície 10. Ranking GBA: 1 · População: 7.",
     "card_history": null,
-    "created_at": "2026-06-24T23:52:09+00:00"
+    "created_at": "2026-06-24T23:52:09+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24380,
+      "product_id": 654516,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a8b9c76b794a422c6a67878",
@@ -917,7 +1086,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 18/12/2025. Nota final Mint 9, com média técnica 9,75. Subnotas: Superfície 9,75; Centralização 9,25; Bordas 10; Cantos 10. Ranking informado: 6 em um universo de 18 registros, com 1 exemplar na mesma nota geral e 5 superiores. O exemplar recebeu a label comemorativa Natal GBA Promo 25. Registro tipo AAA.",
     "card_history": "Articuno 161/159 é uma Ilustração Rara em português de Amigos de Jornada, lançada em 2025 e ilustrada por Kuroimori. Pokémon Básico do tipo Água, com 110 PS. Asas Álgidas procura até 2 Energias de Água Básicas e as liga a Articuno; Rajada de Gelo causa 110 de dano. Fraqueza a Elétrico ×2, resistência a Lutador −30 e custo de recuo de 1 energia incolor.",
-    "created_at": "2026-08-24T01:20:54+00:00"
+    "created_at": "2026-08-24T01:20:54+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24073,
+      "product_id": 623588,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a3c6a3fe4c768c9cf2b88f8",
@@ -950,14 +1127,22 @@
     "links": {
       "ebay": null,
       "myp_cards": "https://mypcards.com/pokemon/produto/294382/bulbasaur",
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/654472",
       "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards%2Fcard&card=Bulbasaur%28133%2F132%29",
       "price_charting": "https://www.pricecharting.com/pt/game/pokemon-mega-evolution/bulbasaur-133"
     },
     "history_markdown": null,
     "grader_notes_markdown": "Bulbasaur (133/132) é uma Ilustração Rara (Illustration Rare) do set Pokémon Megaevolução (Mega Evolution, 2025), em Português, ilustrada por mashu. Pokémon Básico do tipo Grass com 80 HP e o ataque Bind Down (10 de dano; impede o oponente de recuar no turno seguinte). Graduada pela GBA Grading com nota MINT 9 (serial P0000256) — subnotas: Centralização 8.5, Cantos 10, Bordas 9.75, Superfície 10. Ranking GBA: 2 · População: 4.",
     "card_history": "Card obtido diretamente de um booster (pull).",
-    "created_at": "2026-06-24T23:37:35+00:00"
+    "created_at": "2026-06-24T23:37:35+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24380,
+      "product_id": 654472,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a3c704a412a2ebe2a7ed026",
@@ -997,7 +1182,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Bulbasaur (050/049) é uma Ilustração Rara (Art Rare - AR), versão Full Illustration, do set japonês SVG — Venusaur & Charizard & Blastoise Special Deck Set ex (2023). Pokémon Básico do tipo Grass. Ilustrada por Orca; a arte conecta-se em panorama com as ARs de Charmander e Squirtle do mesmo set. Graduada pela GBA Grading com nota MINT 9 (serial P0000262) — subnotas: Centralização 9.75, Cantos 10, Bordas 9.75, Superfície 9.5. Ranking GBA: 1 · População: 1.",
     "card_history": null,
-    "created_at": "2026-06-25T00:03:22+00:00"
+    "created_at": "2026-06-25T00:03:22+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23812,
+      "product_id": 589024,
+      "sub_type": "Normal",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a3c704a412a2ebe2a7ed027",
@@ -1037,7 +1230,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Charmander (051/049) é uma Ilustração Rara (Art Rare - AR), versão Full Illustration, do set japonês SVG — Venusaur & Charizard & Blastoise Special Deck Set ex (2023). Pokémon Básico do tipo Fire; a arte mostra o Charmander olhando pela janela com dois Pidgey, em continuidade com as ARs de Bulbasaur e Squirtle. Ilustrada por DOM. Graduada pela GBA Grading com nota MINT 9 (serial P0000263) — subnotas: Centralização 9.25, Cantos 10, Bordas 10, Superfície 9.75. Ranking GBA: 1 · População: 1.",
     "card_history": null,
-    "created_at": "2026-06-25T00:03:22+00:00"
+    "created_at": "2026-06-25T00:03:22+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23812,
+      "product_id": 589028,
+      "sub_type": "Normal",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a8b9e5008108cbb9035cc40",
@@ -1077,7 +1278,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 31/08/2025. Nota final Mint 9, com média técnica 9,63. Subnotas: Superfície 10; Centralização 8,75; Bordas 9,75; Cantos 10. Ranking informado: 1 em um universo de 3 registros. Observação do relatório: 1/1 Ancião Promo. Registro tipo AAA. O link coletivo fornecido reúne três slabs; foi catalogado o exemplar P0000106 por ser o rank 1, possuir fotos oficiais e trazer a observação promocional.",
     "card_history": "Gastly 177/162 é uma Ilustração Rara em português de Forças Temporais, lançada em 2024 e ilustrada por Mousho. Pokémon Básico do tipo Escuridão, com 60 PS. Raio Misterioso permite jogar uma moeda e, em caso de cara, descartar uma Energia do Pokémon Ativo do oponente; Gás Asfixiante causa 30 de dano. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 1 energia incolor.",
-    "created_at": "2026-08-24T01:28:48+00:00"
+    "created_at": "2026-08-24T01:28:48+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23381,
+      "product_id": 542898,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a8b9e4f08108cbb9035cc3e",
@@ -1117,7 +1326,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 18/12/2025. Nota final Mint 9, com média técnica 9,56. Subnotas: Superfície 10; Centralização 8,5; Bordas 9,75; Cantos 10. Ranking informado: 1 em um universo de 1 registro. Registro tipo AAA.",
     "card_history": "Jolteon ex 153/131 é uma Ilustração Rara Especial em português de Evoluções Prismáticas, lançada em 2025 e ilustrada por kantaro. Pokémon Estágio 1, Tera, do tipo Elétrico, com 260 PS. Lança Lampejante causa 60 de dano mais 90 para cada uma de até 2 Energias Básicas descartadas dos Pokémon no Banco; Dravita causa 280 e impede Jolteon ex de atacar no turno seguinte. Fraqueza a Lutador ×2, sem resistência e recuo gratuito.",
-    "created_at": "2026-08-24T01:28:47+00:00"
+    "created_at": "2026-08-24T01:28:47+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23821,
+      "product_id": 610508,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a3c6e5d36ca2df397726dab",
@@ -1157,7 +1374,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Mew ex (SVP 053) é uma carta promocional (Black Star Promo) distribuída na Pokémon 151 Ultra Premium Collection (UPC), aqui na versão em Português. Carta de 2023, tipo Psychic, com 180 HP, ilustrada por Natsumi Yoshida. Pokémon Básico ex com a habilidade Restart (compre cartas até ter 3 na mão, uma vez por turno) e o ataque Genome Hacking. Graduada pela GBA Grading com nota MINT 9 (serial P0000258) — subnotas: Centralização 9, Cantos 10, Bordas 10, Superfície 9.75. Ranking GBA: 3 · População: 10.",
     "card_history": null,
-    "created_at": "2026-06-24T23:55:09+00:00"
+    "created_at": "2026-06-24T23:55:09+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 22872,
+      "product_id": 518871,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a8b9e4f08108cbb9035cc3f",
@@ -1197,7 +1422,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 20/10/2025. Nota final Mint 9, com média técnica 9,44. Subnotas: Superfície 10; Centralização 9,25; Bordas 10; Cantos 8,5. Ranking informado: 1 em um universo de 10 registros. O exemplar recebeu a label comemorativa Halloween GBA Promo 2025. Registro tipo AAA.",
     "card_history": "Pikachu ex 179/131 é uma Rara Hiper dourada em português de Evoluções Prismáticas, lançada em 2025 e ilustrada por aky CG Works. Pokémon Básico, Tera, do tipo Elétrico, com 200 PS. A habilidade Coração Obstinado evita o Nocaute por dano quando Pikachu ex está com os PS cheios, deixando-o com 10 PS; Raio Topázio causa 300 e descarta 3 Energias deste Pokémon. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 1 energia incolor.",
-    "created_at": "2026-08-24T01:28:47+00:00"
+    "created_at": "2026-08-24T01:28:47+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23821,
+      "product_id": 610534,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a3c6f3668a720fc0dd247b6",
@@ -1237,7 +1470,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Squirtle (052/049) é uma Ilustração Rara (Art Rare - AR) do set japonês SVG — Venusaur & Charizard & Blastoise Special Deck Set ex (2023). Pokémon Básico do tipo Water com 60 HP e a habilidade Withdraw. Ilustrada por Saboteri — esta foi a primeira carta oficial do artista (posteriormente reimpressa no set inglês Stellar Crown). Graduada pela GBA Grading com nota MINT 9 (serial P0000261) — subnotas: Centralização 9.75, Cantos 9.75, Bordas 9.5, Superfície 9. Ranking GBA: 1 · População: 1.",
     "card_history": null,
-    "created_at": "2026-06-24T23:58:46+00:00"
+    "created_at": "2026-06-24T23:58:46+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23812,
+      "product_id": 589059,
+      "sub_type": "Normal",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a8b9e5008108cbb9035cc41",
@@ -1277,7 +1518,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 18/12/2025. Nota final Mint 9, com média técnica 9,56. Subnotas: Superfície 10; Centralização 9; Bordas 9,75; Cantos 9,5. Ranking informado: 2 em um universo de 3 registros, com 1 exemplar superior. O exemplar recebeu a label comemorativa Ano Novo GBA Promo 26. Registro tipo AAA.",
     "card_history": "Sylveon ex 156/131 é uma Ilustração Rara Especial em português de Evoluções Prismáticas, lançada em 2025 e ilustrada por Cona Nitanda. Pokémon Estágio 1, Tera, do tipo Psíquico, com 270 PS. Encanto Mágico causa 160 e reduz em 100 o dano dos ataques do Pokémon Defensor no turno seguinte; Angelita embaralha 2 Pokémon no Banco do oponente e todas as cartas ligadas a eles no baralho. Fraqueza a Metálico ×2, sem resistência e custo de recuo de 2 energias incolores.",
-    "created_at": "2026-08-24T01:28:48+00:00"
+    "created_at": "2026-08-24T01:28:48+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23821,
+      "product_id": 610511,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a8b9e4f08108cbb9035cc3d",
@@ -1317,7 +1566,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 18/12/2025. Nota final Mint 9, com média técnica 9,63. Subnotas: Superfície 10; Centralização 9; Bordas 10; Cantos 9,5. Ranking informado: 4 em um universo de 5 registros, com 3 exemplares superiores. Registro tipo AAA.",
     "card_history": "Vaporeon ex 149/131 é uma Ilustração Rara Especial em português de Evoluções Prismáticas, lançada em 2025 e ilustrada por Narano. Pokémon Estágio 1, Tera, do tipo Água, com 280 PS. Ventania Intensa causa 60 de dano a cada Pokémon ex do oponente, sem aplicar Fraqueza ou Resistência; Água-marinha causa 280 e impede Vaporeon ex de atacar no turno seguinte. Fraqueza a Elétrico ×2, sem resistência e custo de recuo de 2 energias incolores.",
-    "created_at": "2026-08-24T01:28:47+00:00"
+    "created_at": "2026-08-24T01:28:47+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23821,
+      "product_id": 610504,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a8b9c76b794a422c6a67879",
@@ -1357,7 +1614,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 18/12/2025. Nota final NM 8, com média técnica 9,06. Subnotas: Superfície 9,75; Centralização 9,75; Bordas 8; Cantos 8,75. Ranking informado: 2 em um universo de 2 registros, com 1 exemplar superior. Registro tipo AAA.",
     "card_history": "Flareon ex 146/131 é uma Ilustração Rara Especial em português de Evoluções Prismáticas, lançada em 2025 e ilustrada por Nurikabe. Pokémon Estágio 1, Tera, do tipo Fogo, com 270 PS. Carga Ardente causa 130 e liga até 2 Energias Básicas do baralho a um Pokémon; Cornalina causa 280 e impede Flareon ex de atacar no turno seguinte. Fraqueza a Água ×2, sem resistência e custo de recuo de 2 energias incolores.",
-    "created_at": "2026-08-24T01:20:54+00:00"
+    "created_at": "2026-08-24T01:20:54+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23821,
+      "product_id": 610501,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-020726051",
@@ -1390,14 +1655,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/695062",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 16/07/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9, Cantos 10, Bordas 10 e Superfície 10. Observações do perito: CENTRALIDADE Frontal: V:56/44 - H:50/50 Traseira: V:50/50 - H:55/45. Marcações: frente com 0 marcas; verso com 0 marcas.",
     "card_history": null,
-    "created_at": "2026-07-16T00:00:00+00:00"
+    "created_at": "2026-07-16T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 24711,
+      "product_id": 695062,
+      "sub_type": "Holofoil",
+      "reference": "versão japonesa",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-020726050",
@@ -1430,14 +1703,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/695063",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 16/07/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9, Cantos 10, Bordas 10 e Superfície 10. Observações do perito: CENTRALIDADE Frontal: V:50/50 - H:56/44 Traseira: V:50/50 - H:55/45. Marcações: frente com 0 marcas; verso com 0 marcas.",
     "card_history": null,
-    "created_at": "2026-07-16T00:00:00+00:00"
+    "created_at": "2026-07-16T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 24711,
+      "product_id": 695063,
+      "sub_type": "Holofoil",
+      "reference": "versão japonesa",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-020726053",
@@ -1470,14 +1751,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/568203",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 01/09/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9, Cantos 10, Bordas 10 e Superfície 10. Observações do perito: CENTRALIDADE Frontal: V:56/44 - H:56/44 Traseira: V:50/50 - H:55/45. Marcações: frente com 0 marcas; verso com 0 marcas.",
     "card_history": null,
-    "created_at": "2026-09-01T00:00:00+00:00"
+    "created_at": "2026-09-01T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23598,
+      "product_id": 568203,
+      "sub_type": "Holofoil",
+      "reference": "versão japonesa",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-021026002",
@@ -1510,14 +1799,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/704874",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 08/10/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9.5, Cantos 10, Bordas 10 e Superfície 10. Observações do perito: CENTRALIDADE Frontal: V:50/50 - H:50/50 Traseira: V:50/50 - H55/45. Marcações: frente com 0 marcas; verso com 0 marcas.",
     "card_history": null,
-    "created_at": "2026-10-08T00:00:00+00:00"
+    "created_at": "2026-10-08T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24688,
+      "product_id": 704874,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-021026033",
@@ -1550,14 +1847,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/716928",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 06/10/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 10, Cantos 10, Bordas 10 e Superfície 9. Observações do perito: CENTRALIDADE Frontal: V:50/50 - H:50/50 Traseira: V:50/50 - H:50/50. Marcações: frente com 0 marcas; verso com 1 marca (V1 - Pequeno Vinco/Dobra).",
     "card_history": null,
-    "created_at": "2026-10-06T00:00:00+00:00"
+    "created_at": "2026-10-06T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 24721,
+      "product_id": 716928,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-020626008",
@@ -1590,14 +1895,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/200351",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 22/06/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9, Cantos 9.5, Bordas 9 e Superfície 10. Observações do perito: CENTRALIDADE Frontal: 64/36 Traseira: 55/45. Marcações: frente com 1 marca (D.L - Desgaste Leve); verso com 2 marcas (D.L - Desgaste Leve). A GRADD não publicou fotos do slab deste exemplar; as imagens são o scan da carta.",
     "card_history": null,
-    "created_at": "2026-06-22T00:00:00+00:00"
+    "created_at": "2026-06-22T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2534,
+      "product_id": 200351,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-021026008",
@@ -1630,14 +1943,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/285396",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 08/10/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9, Cantos 9, Bordas 9 e Superfície 10. Observações do perito: CENTRALIDADE Frontal: V:50/50 - H:56/44 Traseira: V:56/44 - H:50/50. Marcações: frente com 1 marca (V1 - Pequeno Vinco/Dobra); verso com 1 marca (V1 - Pequeno Vinco/Dobra).",
     "card_history": null,
-    "created_at": "2026-10-08T00:00:00+00:00"
+    "created_at": "2026-10-08T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2545,
+      "product_id": 285396,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a6a5e993b01f1c85e6ba100",
@@ -1670,14 +1991,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/610590",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": "Variante **Poké Ball Foil** em português da coleção *Evoluções Prismáticas*, lançada em 17 de janeiro de 2025.",
     "grader_notes_markdown": "Certificada pela GRADD em **22/05/2026**.",
     "card_history": "Evoluções Prismáticas — variante Poké Ball Foil em português.",
-    "created_at": "2026-07-29T20:12:09+00:00"
+    "created_at": "2026-07-29T20:12:09+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23821,
+      "product_id": 610590,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-110726003",
@@ -1710,14 +2039,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/595197",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 16/07/2026. População informada no relatório: 3 exemplares. Subnotas: Centralização 10, Cantos 9, Bordas 9 e Superfície 9. Observações do perito: CENTRALIDADE Frontal: V:50/50 - H:550/50 Traseira: V:50/50 - H:50/0. Marcações: frente com 7 marcas (D.L - Desgaste Leve); verso com 0 marcas.",
     "card_history": null,
-    "created_at": "2026-07-16T00:00:00+00:00"
+    "created_at": "2026-07-16T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 20,
+      "group_id": 23570,
+      "product_id": 595197,
+      "sub_type": "Normal",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-021026006",
@@ -1750,14 +2087,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/665899",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 08/10/2026. População informada no relatório: 2 exemplares. Subnotas: Centralização 8, Cantos 10, Bordas 10 e Superfície 10. Observações do perito: CENTRALIDADE Frontal: V:60/40 - H:56/44 Traseira: V:60/40 - H:56/44. Marcações: frente com 0 marcas; verso com 0 marcas.",
     "card_history": null,
-    "created_at": "2026-10-08T00:00:00+00:00"
+    "created_at": "2026-10-08T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 24499,
+      "product_id": 665899,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-020526009",
@@ -1797,7 +2142,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 04/06/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9, Cantos 10, Bordas 10 e Superfície 9.5. Observações do perito: CENTRALIDADE Frontal: 90% / Traseira: 98%. Marcações: frente com 0 marcas; verso com 2 marcas (P.C - Perda de Cor).",
     "card_history": null,
-    "created_at": "2026-06-04T00:00:00+00:00"
+    "created_at": "2026-06-04T00:00:00+00:00",
+    "tcgplayer": null
   },
   {
     "id": "gradd-b12602001",
@@ -1830,14 +2176,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/673358",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 05/05/2026. População informada no relatório: 2 exemplares. Subnotas: Centralização 10, Cantos 9, Bordas 9 e Superfície 10. Marcações: frente com 3 marcas (V1 - Pequeno Vinco/Dobra); verso com 1 marca (V1 - Pequeno Vinco/Dobra).",
     "card_history": null,
-    "created_at": "2026-05-05T00:00:00+00:00"
+    "created_at": "2026-05-05T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2374,
+      "product_id": 673358,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-021026005",
@@ -1870,14 +2224,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/478136",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 08/10/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9, Cantos 10, Bordas 10 e Superfície 8. Observações do perito: CENTRALIDADE Frontal: V:56/44 - H:56/44 Traseira: V:50/50 - H:50/50. Marcações: frente com 4 marcas (M - Marca/Mancha); verso com 0 marcas.",
     "card_history": null,
-    "created_at": "2026-10-08T00:00:00+00:00"
+    "created_at": "2026-10-08T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 17688,
+      "product_id": 478136,
+      "sub_type": "Normal",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-021026007",
@@ -1917,7 +2279,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 08/10/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 10, Cantos 10, Bordas 9 e Superfície 8. Observações do perito: CENTRALIDADE Frontal: V:50/50 - H:50/50 Traseira: V:50/50 - H:56/44. Marcações: frente com 4 marcas (V1 - Pequeno Vinco/Dobra, D.L - Desgaste Leve, PA - Partícula); verso com 0 marcas.",
     "card_history": null,
-    "created_at": "2026-10-08T00:00:00+00:00"
+    "created_at": "2026-10-08T00:00:00+00:00",
+    "tcgplayer": null
   },
   {
     "id": "6a8b9c76b794a422c6a6787b",
@@ -1950,14 +2313,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Iono%27s+Bellibolt+ex+183%2F159+Grade+8&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": "https://mypcards.com/pokemon/produto/267910/bellibolt-ex-da-kissera",
-      "tcg_player": "https://www.tcgplayer.com/search/pokemon/product?q=Iono%27s+Bellibolt+ex+183%2F159",
+      "tcg_player": "https://www.tcgplayer.com/product/623610",
       "liga_pokemon": null,
       "price_charting": "https://www.pricecharting.com/game/pokemon-journey-together/iono%27s-bellibolt-ex-183"
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 07/05/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 10 (frente 97% e verso 98%), Cantos 9, Bordas 10 e Superfície 8. Marcações: frente com 2 marcas — 1 amassado (A) e 1 pequeno vinco/dobra (V1); verso com 1 perda de tinta (P.T). As imagens utilizadas são as fotografias finais do slab publicadas pela GRADD.",
     "card_history": "Bellibolt ex da Kissera 183/159 é uma Ilustração Rara Especial em português de Amigos de Jornada, lançada em 2025 e ilustrada por Yuu Nishida. Pokémon Estágio 1 do tipo Elétrico, com 280 PS. A habilidade Transmissão Elétrica permite ligar repetidamente Energias Elétricas Básicas da mão aos Pokémon da Kissera; Raio Estrondoso causa 230 e impede Bellibolt ex de atacar no turno seguinte. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 2 energias incolores.",
-    "created_at": "2026-08-24T01:20:54+00:00"
+    "created_at": "2026-08-24T01:20:54+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24073,
+      "product_id": 623610,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a8b97330e46ecaa10c12440",
@@ -1997,7 +2368,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 22/05/2026. O relatório oficial confirma o certificado GRD-020526002 como autêntico, mas não publica subnotas por eixo para este exemplar. Slab protegido por QR code e selo holográfico.",
     "card_history": "Promo Pokémon Day 2026 em português, variante reverse holo carimbada da Bulbasaur 001/132 de Mega Evolução. O selo comemorativo com Pikachu fica no canto inferior direito da ilustração. Pokémon Básico do tipo Planta, 80 PS. Ataque Aprisionamento (10): durante o próximo turno do oponente, o Pokémon Defensor não poderá recuar. Fraqueza a Fogo ×2, sem resistência indicada e custo de recuo de 2 energias incolores. Texto Pokédex: Há uma semente nas suas costas desde o seu nascimento. A semente cresce lentamente. Diz-se que ela floresce quando Bulbasaur amadurece.",
-    "created_at": "2026-08-24T00:58:27+00:00"
+    "created_at": "2026-08-24T00:58:27+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2374,
+      "product_id": 678169,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-b12602002",
@@ -2030,14 +2409,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/285396",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 05/05/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9.5, Cantos 10, Bordas 8 e Superfície 8. Observações do perito: SUPERFÍCIE Pequenas perdas de tinta. CENTRALIDADE Frontal: 95% Traseira: 100%. Marcações: frente com 1 marca (P.T - Perda de Tinta); verso com 11 marcas (M - Marca/Mancha, P.T - Perda de Tinta, P.C - Perda de Cor).",
     "card_history": null,
-    "created_at": "2026-05-05T00:00:00+00:00"
+    "created_at": "2026-05-05T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2545,
+      "product_id": 285396,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-220626001",
@@ -2077,7 +2464,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 13/06/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9, Cantos 10, Bordas 7 e Superfície 10. Observações do perito: CENTRALIDADE Frontal: 55/45 Traseira: 55/45. Marcações: frente com 3 marcas (D.L - Desgaste Leve, D.M - Desgaste Médio); verso com 4 marcas (D.C.F - Defeito Corte Fábrica, D.L - Desgaste Leve).",
     "card_history": null,
-    "created_at": "2026-06-13T00:00:00+00:00"
+    "created_at": "2026-06-13T00:00:00+00:00",
+    "tcgplayer": null
   },
   {
     "id": "6a6a5e583b01f1c85e6ba0ff",
@@ -2110,14 +2498,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/610691",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": "Variante **Master Ball Foil** em português da coleção *Evoluções Prismáticas*, lançada em 17 de janeiro de 2025.",
     "grader_notes_markdown": "Certificada pela GRADD em **22/05/2026**.",
     "card_history": "Evoluções Prismáticas — variante Master Ball Foil em português.",
-    "created_at": "2026-07-29T20:11:04+00:00"
+    "created_at": "2026-07-29T20:11:04+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23821,
+      "product_id": 610691,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-b12602004",
@@ -2150,14 +2546,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/550225",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 05/05/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9.5, Cantos 10, Bordas 9 e Superfície 7. Marcações: frente com 0 marcas; verso com 10 marcas (R1 - Micro Risco(s), R2 - Risco(s), P.T - Perda de Tinta, V1 - Pequeno Vinco/Dobra).",
     "card_history": null,
-    "created_at": "2026-05-05T00:00:00+00:00"
+    "created_at": "2026-05-05T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23473,
+      "product_id": 550225,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-b12602021",
@@ -2190,14 +2594,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/623611",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 07/05/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 8.5, Cantos 10, Bordas 9 e Superfície 7. Observações do perito: SUPERFÍCIE Linha de impressão expressiva na região superior da vista frontal da carta. CENTRALIDADE Frontal: 87% / Traseira: 89%. Marcações: frente com 2 marcas (L.I - Linha de impressão, R1 - Micro Risco(s)); verso com 3 marcas (R1 - Micro Risco(s), P.C - Perda de Cor).",
     "card_history": null,
-    "created_at": "2026-05-07T00:00:00+00:00"
+    "created_at": "2026-05-07T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24073,
+      "product_id": 623611,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-021026003",
@@ -2237,7 +2649,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 08/10/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 8, Cantos 9, Bordas 10 e Superfície 8. Observações do perito: CENTRALIDADE Frontal: V:55/45 - H:55/45 Traseira: V:55/45 - H:55/45. Marcações: frente com 0 marcas; verso com 8 marcas (R2 - Risco(s), M - Marca/Mancha, D.L - Desgaste Leve, PA - Partícula).",
     "card_history": null,
-    "created_at": "2026-10-08T00:00:00+00:00"
+    "created_at": "2026-10-08T00:00:00+00:00",
+    "tcgplayer": null
   },
   {
     "id": "6a8b98e30e46ecaa10c12441",
@@ -2277,7 +2690,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 16/07/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 10 (frente e verso V:50/50 e H:50/50), Cantos 8, Bordas 9 e Superfície 8. Marcações: frente com 1 pequeno vinco/dobra (V1); verso com 23 marcas — 2 desgastes leves (D.L), 1 pequeno vinco/dobra (V1) e 20 micro riscos (R1). O rótulo identifica o exemplar como Authentic Signatures; a assinatura é de Karina Fonseca, voz brasileira de Liko em Pokémon Horizontes.",
     "card_history": "Sprigatito 0109/09 é uma SAR exclusiva em chinês simplificado de Gem Pack 1 (CBB1C), lançada em 2025 e ilustrada por Yasuda Shuhei. A arte mostra Sprigatito com Liko, de Pokémon Horizontes. Este exemplar é autografado por Karina Fonseca, atriz, dubladora e diretora que interpreta Liko na dublagem brasileira (PT-BR) da série. A assinatura aparece na frente da carta, junto da treinadora retratada na ilustração, e o rótulo GRADD a identifica como Authentic Signatures. Pokémon Básico do tipo Planta, 70 HP, com ataques de 10 e 20 de dano, fraqueza a Fogo ×2 e custo de recuo de 1 energia incolor.",
-    "created_at": "2026-08-24T01:05:39+00:00"
+    "created_at": "2026-08-24T01:05:39+00:00",
+    "tcgplayer": null
   },
   {
     "id": "gradd-b12602003",
@@ -2310,14 +2724,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/550264",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 05/05/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 8, Cantos 9, Bordas 7 e Superfície 6. Marcações: frente com 4 marcas (L.I - Linha de impressão, R1 - Micro Risco(s), M - Marca/Mancha); verso com 13 marcas (L.I - Linha de impressão, M - Marca/Mancha, P.T - Perda de Tinta).",
     "card_history": null,
-    "created_at": "2026-05-05T00:00:00+00:00"
+    "created_at": "2026-05-05T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23473,
+      "product_id": 550264,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a8ba621e8a16d5fde065c97",
@@ -2357,7 +2779,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 07/05/2026. População informada no relatório: 1 exemplar, na nota 7. Subnotas: Centralização 10 (frente 100% e verso 98%), Cantos 10, Bordas 9 e Superfície 6. Observações do relatório: superfície traseira com manchas/sujeira na parte superior; vinco/marca na região central; partícula encontrada após o escaneamento, sem interferência na nota. As imagens utilizadas são as fotografias finais do slab publicadas pela GRADD.",
     "card_history": "Rose 236/236 é uma carta Ultra Rara Full Art de Treinador — Apoiador da coleção Sol e Lua 12: Eclipse Cósmico, lançada em português em 01/11/2019 e ilustrada por kirisAki. A personagem é chamada Rosa na edição internacional. A carta só pode ser jogada se um dos Pokémon do jogador tiver sido Nocauteado durante o último turno do oponente. Seu efeito permite procurar no baralho por 1 Pokémon, 1 carta de Treinador e 1 Energia Básica, revelá-los e colocá-los na mão; depois, o baralho é embaralhado.",
-    "created_at": "2026-08-24T02:02:09+00:00"
+    "created_at": "2026-08-24T02:02:09+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2534,
+      "product_id": 201651,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a6a5c7c3b01f1c85e6ba0fd",
@@ -2390,14 +2820,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/216699",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": "Carta em português da coleção **Elos Inquebráveis** (*Unbroken Bonds*), lançada originalmente em 3 de maio de 2019.",
     "grader_notes_markdown": "Certificada pela GRADD em **07/05/2026**. Centralização informada no relatório: **92% na frente** e **94% no verso**. População registrada: **1** exemplar na nota 6.",
     "card_history": "Elos Inquebráveis — variante em português 195a/214.",
-    "created_at": "2026-07-29T20:03:08+00:00"
+    "created_at": "2026-07-29T20:03:08+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 1938,
+      "product_id": 216699,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-021026009",
@@ -2430,14 +2868,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/178958",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 08/10/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9, Cantos 6, Bordas 5 e Superfície 6. Observações do perito: CENTRALIDADE Frontal: V:50/50 - H:56/44 Traseira: V:56/44 - H:56/44. Marcações: frente com 5 marcas (M - Marca/Mancha, V2 - Vinco/Dobra); verso com 24 marcas (R1 - Micro Risco(s), M - Marca/Mancha, P.T - Perda de Tinta, D.L - Desgaste Leve).",
     "card_history": null,
-    "created_at": "2026-10-08T00:00:00+00:00"
+    "created_at": "2026-10-08T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2328,
+      "product_id": 178958,
+      "sub_type": "Reverse Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-grd-020626010",
@@ -2470,14 +2916,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/577167",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 13/06/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9, Cantos 1, Bordas 4 e Superfície 1. Observações do perito: SUPERFÍCIE Marcado os principais pontos de desgastes. PONTAS Marcado os principais pontos de desgastes. LATERAIS Marcado os principais pontos de desgastes.. Marcações: frente com 16 marcas (R2 - Risco(s), D.M - Desgaste Médio, D.E - Desgaste Elevado); verso com 15 marcas (R2 - Risco(s), M - Marca/Mancha, D.M - Desgaste Médio, D.E - Desgaste Elevado).",
     "card_history": null,
-    "created_at": "2026-06-13T00:00:00+00:00"
+    "created_at": "2026-06-13T00:00:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23721,
+      "product_id": 577167,
+      "sub_type": "Normal",
+      "reference": null,
+      "note": "sem considerar o autógrafo"
+    }
   },
   {
     "id": "6a41976f1ae305be90eb1e45",
@@ -2517,7 +2971,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Sylveon EX (RC21/RC32) e uma carta do set Generations: Radiant Collection, lancado em 22 de fevereiro de 2016. A Radiant Collection e um subconjunto especial dentro do set Generations, celebrando o 20 aniversario do Pokemon TCG, com 32 cartas com bordas e holos especiais em tons de rosa e dourado.\n\nSylveon e um Pokemon do tipo Fairy introduzido na Geracao VI (Pokemon X e Y), e a evolucao final de Eevee quando treinado com alto indice de afeto e conhecendo um ataque do tipo Fairy. E conhecida por suas fitas ondulantes (chamadas feelers), que usa para envolver seus treinadores e deixa-los calmos.\n\nNesta versao EX, Sylveon tem 170 HP e dois ataques: Dress Up (3 Colorless), que copia o ataque de qualquer Pokemon do oponente em campo; e Fita Preciosa (2 Fairy + 1 Colorless), que causa 100 de dano. Como Pokemon EX, quando nocauteada o oponente pega 2 Prize cards. O ilustrador e sui, artista japones reconhecido por artes delicadas e romanticas no TCG.\n\nEsta e a versao em Portugues (lancada no Brasil pela Copag), tornando-a mais rara em relacao a versao inglesa original. O GRADD certificou esta carta como Autentica (Grau A) em 22 de maio de 2026, sendo a unica copia registrada no banco de dados da grading (populacao: 1).",
     "card_history": null,
-    "created_at": "2026-06-28T21:51:43+00:00"
+    "created_at": "2026-06-28T21:51:43+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 1729,
+      "product_id": 113763,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a6a5ae43b01f1c85e6ba0fb",
@@ -2550,14 +3012,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/610499",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": "Carta **Special Illustration Rare** da coleção *Prismatic Evolutions*, lançada em 2025.",
     "grader_notes_markdown": "Certificada pela MGS em **21/08/2025**. População informada no laudo: **16** exemplares; **3** com a mesma nota e **0** com nota superior.",
     "card_history": "Prismatic Evolutions — Special Illustration Rare em português.",
-    "created_at": "2026-07-29T19:56:20+00:00"
+    "created_at": "2026-07-29T19:56:20+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23821,
+      "product_id": 610499,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a6954aa3b01f1c85e6ba0f7",
@@ -2590,14 +3060,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pikachu+Zekrom+GX+33%2F181+Team+Up",
       "myp_cards": null,
-      "tcg_player": "https://www.tcgplayer.com/search/pokemon/product?productLineName=pokemon&q=Pikachu+%26+Zekrom+GX+33%2F181&view=grid",
+      "tcg_player": "https://www.tcgplayer.com/product/183804",
       "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Pikachu%20%26%20Zekrom-GX%20(33%2F181)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-team-up/pikachu-%26-zekrom-gx-33"
     },
     "history_markdown": null,
     "grader_notes_markdown": "Pikachu & Zekrom GX (33/181) e uma carta TAG TEAM Pokemon-GX do tipo Lightning da expansao Sun & Moon: Team Up, lancada em 2019. Com 240 HP, a carta une Pikachu e Zekrom em uma ilustracao dinamica de Mitsuhiro Arita e foi uma das cartas centrais da introducao da mecanica TAG TEAM no TCG.\n\nA copia em portugues foi certificada pela Manafix em 21 de agosto de 2025 com nota final 9.5 (Gem Mint). Subnotas oficiais: Superficie 10, Bordas 10, Centralizacao 9.5 e Cantos 9.5. No relatorio populacional consultado, havia 4 copias certificadas deste modelo, 1 com a mesma nota e nenhuma com nota superior.",
     "card_history": "Carta Ultra Rare TAG TEAM da expansao Sun & Moon: Team Up, lancada em 2019. O exemplar foi certificado pela Manafix em 21 de agosto de 2025 sob o numero P00005151.",
-    "created_at": "2026-07-29T01:17:30+00:00"
+    "created_at": "2026-07-29T01:17:30+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2377,
+      "product_id": 183804,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a694fd23b01f1c85e6ba0f2",
@@ -2637,7 +3115,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Reshiram & Charizard GX (20/214) e uma carta TAG TEAM Pokemon-GX do tipo Fogo da expansao Sun & Moon: Unbroken Bonds, lancada em 2019. A carta possui 270 HP e combina dois dos Pokemon mais iconicos da franquia em uma ilustracao de Mitsuhiro Arita.\n\nA copia em portugues foi certificada pela Manafix em 21 de agosto de 2025 com nota final 9.5 (Gem Mint). Subnotas oficiais: Superficie 10, Bordas 9.5, Centralizacao 9 e Cantos 9.5. No relatorio populacional consultado, havia 4 copias certificadas deste modelo, 1 com a mesma nota e nenhuma com nota superior.",
     "card_history": "Carta da expansao Sun & Moon: Unbroken Bonds, originalmente lancada em 2019. Certificada pela Manafix em 21 de agosto de 2025 sob o numero P00005152.",
-    "created_at": "2026-07-29T00:56:50+00:00"
+    "created_at": "2026-07-29T00:56:50+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2420,
+      "product_id": 188409,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a6a5d9f3b01f1c85e6ba0fe",
@@ -2670,14 +3156,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/451834",
       "liga_pokemon": null,
       "price_charting": "https://www.pricecharting.com/game/pokemon-silver-tempest/lugia-v-186"
     },
     "history_markdown": "Carta alternativa **Ultra Rare** da coleção *Silver Tempest*, lançada em 11 de novembro de 2022.",
     "grader_notes_markdown": "Certificada pela MGS em **21/08/2025**. População informada no laudo: **8** exemplares; **4** com a mesma nota e **0** com nota superior.",
     "card_history": "Silver Tempest — Ultra Rare alternativa em português.",
-    "created_at": "2026-07-29T20:07:59+00:00"
+    "created_at": "2026-07-29T20:07:59+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 3170,
+      "product_id": 451834,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a4194cba41be4c1b8548032",
@@ -2710,14 +3204,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/610758",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": null,
     "card_history": null,
-    "created_at": "2026-06-28T21:40:27+00:00"
+    "created_at": "2026-06-28T21:40:27+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 22872,
+      "product_id": 610758,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a6953563b01f1c85e6ba0f5",
@@ -2757,7 +3259,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Pikachu (004/SV-P) e uma carta promocional em chines simplificado distribuida como recompensa do Pokemon Card Gem Pack Vol. 1. A carta reutiliza a celebrada ilustracao de Atsushi Furusawa, mostrando Pikachu ao lado dos iniciais Sprigatito, Fuecoco e Quaxly.\n\nA copia foi certificada pela Manafix em 21 de agosto de 2025 com nota final 8.5 (Near Mint+). Subnotas oficiais: Superficie 10, Bordas 9, Centralizacao 10 e Cantos 8. No relatorio populacional consultado, esta era a unica copia certificada do modelo, sem exemplares com nota superior.",
     "card_history": "Promocional chinesa simplificada do Pokemon Card Gem Pack Vol. 1, distribuida como recompensa de evento a partir de 17 de janeiro de 2025. O exemplar foi certificado pela Manafix em 21 de agosto de 2025 sob o numero P00005157.",
-    "created_at": "2026-07-29T01:11:50+00:00"
+    "created_at": "2026-07-29T01:11:50+00:00",
+    "tcgplayer": null
   },
   {
     "id": "6a41a26bf42fafa96347be12",
@@ -2797,7 +3300,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Solgaleo & Lunala GX (216/236) e uma carta Full Art TAG TEAM GX do set Sun & Moon: Cosmic Eclipse, lancado em 1 de novembro de 2019. Cosmic Eclipse foi o ultimo set principal da era Sun & Moon, com 236 cartas, e e amplamente considerado um dos melhores sets da historia do TCG pela qualidade e quantidade de artes alternativas e Full Arts.\n\nEsta carta e parte da mecanica TAG TEAM, introduzida na era Sun & Moon, onde dois Pokemon lendarios compartilham uma unica carta com HP elevado (270) e ataques poderosos. Solgaleo e Lunala sao os Pokemon lendarios de Sun e Moon respectivamente, representando o sol e a lua, e sua combinacao como TAG TEAM simboliza a dualidade cosmica dos dois jogos.\n\nA arte Full Art foi ilustrada por Hideki Ishikawa, artista japones reconhecido por suas composicoes epicas e tematicas cosmicas no TCG. A ilustracao retrata a Treinadora Lillie ladeada por Solgaleo e Lunala em um cenario cosmico deslumbrante, com holograma especial. Ishikawa ilustrou diversas cartas iconicas da era Sun & Moon.\n\nNo jogo, a carta possui 270 HP e dois ataques: Cosmic Burn (230 de dano, nao pode usar o mesmo ataque no proximo turno) e Light of the Protector GX (200 de dano, com protecao total para todos os seus Pokemon se Lillie Full Force foi jogada neste turno). Como TAG TEAM GX, quando nocauteada o oponente pega 3 Prize cards.\n\nEsta copia foi tirada de um booster e graduada pela Manafix Grading (MGS) em 21 de agosto de 2025 com nota 8.5 (NM-MT+). Sub-notas: Centralizacao 9.5, Cantos 8, Bordas 10, Superficie 10. No pop report da MGS, havia 2 copias com a mesma nota, 1 com nota superior e 5 no total.",
     "card_history": "Carta tirada de um booster, enviada para graduacao na Manafix em 2025.",
-    "created_at": "2026-06-28T22:38:35+00:00"
+    "created_at": "2026-06-28T22:38:35+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2534,
+      "product_id": 201250,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a6950ff3b01f1c85e6ba0f3",
@@ -2837,7 +3348,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Charizard ex (228/197) e uma carta Hyper Rare dourada da expansao Scarlet & Violet: Obsidian Flames, lancada em 2023. A carta apresenta Charizard ex Terastalizado como Pokemon do tipo Darkness, possui 330 HP e arte digital do estudio 5ban Graphics.\n\nA copia em portugues foi certificada pela Manafix em 10 de abril de 2025 com nota final 8 (Near Mint). Subnotas oficiais: Superficie 8, Bordas 9.5, Centralizacao 9 e Cantos 7.5. No relatorio populacional consultado, havia 13 copias certificadas deste modelo, 1 com a mesma nota e 6 com nota superior.",
     "card_history": "Carta Hyper Rare dourada da expansao Scarlet & Violet: Obsidian Flames, lancada em 2023. Certificada pela Manafix em 10 de abril de 2025 sob o numero P00003815.",
-    "created_at": "2026-07-29T01:01:51+00:00"
+    "created_at": "2026-07-29T01:01:51+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23228,
+      "product_id": 509989,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a419ac5a04cd284f46e55a2",
@@ -2877,7 +3396,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Charizard V (018/159) e uma carta do set Crown Zenith (SWSH), lancado em 20 de janeiro de 2023 como o ultimo set da era Sword & Shield. Crown Zenith e um set especial de colecao com cartas selecionadas de toda a era S&S, incluindo reprints de cartas populares e novas versoes de cartas raras.\n\nEsta versao do Charizard V e uma reprint da carta original do set Brilliant Stars (2022), ilustrada pelo estudio japones N-DESIGN Inc. O Charizard V tem 220 HP, e do tipo Fire e possui dois ataques: Claw Slash (70 de dano) e Blazing Bite (200 de dano com descarte de 2 energias Fire). Como Pokemon V, quando nocauteado o oponente pega 2 Prize cards.\n\nEsta copia e da versao em Portugues, lancada no Brasil pela Copag/The Pokemon Company. Foi graduada pela Manafix Grading (MGS) em 21 de agosto de 2025 com nota 8 (NM-MT). Os sub-scores foram: Centralizacao 9, Cantos 8, Bordas 8 e Superficie 8. E o unico exemplar registrado no pop report da MGS nesta nota, sem exemplares em notas superiores.",
     "card_history": null,
-    "created_at": "2026-06-28T22:05:57+00:00"
+    "created_at": "2026-06-28T22:05:57+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 17688,
+      "product_id": 478090,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a69519a3b01f1c85e6ba0f4",
@@ -2910,14 +3437,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pikachu+001%2FSV-P+Japanese+Early+Purchase+Bonus",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/587758",
       "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Pikachu%20(001%2FSV-P)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-japanese-promo/pikachu-1sv-p"
     },
     "history_markdown": null,
     "grader_notes_markdown": "Pikachu (001/SV-P) e a primeira carta promocional da serie SV-P, distribuida no Japao como bonus de compra antecipada das edicoes fisicas de Pokemon Scarlet e Pokemon Violet. A ilustracao de Atsushi Furusawa mostra Pikachu ao lado dos iniciais Sprigatito, Fuecoco e Quaxly.\n\nA etiqueta Manafix identifica o exemplar como 2023. A copia japonesa foi certificada em 2 de fevereiro de 2026 com nota final 8 (Near Mint+). Subnotas oficiais: Superficie 10, Bordas 9.5, Centralizacao 9.5 e Cantos 7.5. No relatorio populacional consultado, esta era a unica copia certificada do modelo, sem exemplares com nota superior.",
     "card_history": "Carta promocional entregue no Japao com as edicoes fisicas de Pokemon Scarlet e Pokemon Violet a partir do lancamento dos jogos, em 18 de novembro de 2022. O exemplar foi certificado pela Manafix em 2 de fevereiro de 2026 sob o numero P00001375.",
-    "created_at": "2026-07-29T01:04:26+00:00"
+    "created_at": "2026-07-29T01:04:26+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23779,
+      "product_id": 587758,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a8ba1672439b5ba20e27746",
@@ -2957,7 +3492,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela Manafix em 16/04/2025. Nota final Near Mint 8. Subnotas: Superfície 10; Centralização 8,5; Bordas 7,5; Cantos 8,5. No relatório oficial consultado, havia 24 exemplares, sendo 3 com a mesma nota e 18 com nota superior.",
     "card_history": "Pikachu ex 238/191 é uma Ilustração Rara Especial em português de Fagulhas Impetuosas, lançada em 2024 e ilustrada por GIDORA. É um Pokémon Básico ex Tera do tipo Elétrico, com 200 PS. A habilidade Coração Obstinado impede o Nocaute por dano quando está com os PS cheios, deixando-o com 10 PS. Raio Topázio causa 300 de dano e descarta 3 Energias. Possui Fraqueza a Lutador ×2, nenhuma Resistência e custo de Recuo 1.",
-    "created_at": "2026-08-24T01:41:59+00:00"
+    "created_at": "2026-08-24T01:41:59+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23651,
+      "product_id": 590027,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a6953e93b01f1c85e6ba0f6",
@@ -2990,14 +3533,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Charizard+ex+223%2F197+Obsidian+Flames",
       "myp_cards": null,
-      "tcg_player": "https://www.tcgplayer.com/search/pokemon/product?productLineName=pokemon&q=Charizard+ex+223%2F197&view=grid",
+      "tcg_player": "https://www.tcgplayer.com/product/509980",
       "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Charizard%20ex%20(223%2F197)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-obsidian-flames/charizard-ex-223"
     },
     "history_markdown": null,
     "grader_notes_markdown": "Charizard ex (223/197) e uma carta Special Illustration Rare da expansao Scarlet & Violet: Obsidian Flames, lancada em 2023. A carta apresenta Charizard ex Terastalizado como Pokemon do tipo Darkness, possui 330 HP e uma ilustracao de AKIRA EGAWA que destaca sua forma cristalina em uma composicao dramatica.\n\nA copia em portugues foi certificada pela Manafix em 3 de novembro de 2025 com nota final 7 (Slightly Played). Subnotas oficiais: Superficie 6, Bordas 7, Centralizacao 8.5 e Cantos 7. No relatorio populacional consultado, havia 26 copias certificadas deste modelo, 2 com a mesma nota e 22 com nota superior.",
     "card_history": "Carta Special Illustration Rare da expansao Scarlet & Violet: Obsidian Flames, lancada em 2023. O exemplar foi certificado pela Manafix em 3 de novembro de 2025 sob o numero P00005576.",
-    "created_at": "2026-07-29T01:14:17+00:00"
+    "created_at": "2026-07-29T01:14:17+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23228,
+      "product_id": 509980,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "6a767af6fbffbb3c67f2e6c9",
@@ -3030,14 +3581,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/108589",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": null,
     "card_history": "Ganhei esta carta aos 12 anos de idade.",
-    "created_at": "2026-08-08T00:40:22+00:00"
+    "created_at": "2026-08-08T00:40:22+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2374,
+      "product_id": 108589,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a3c711211f8fdb693025581",
@@ -3077,7 +3636,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Pikachu (020/M-P) é uma carta promocional japonesa distribuída na campanha McDonald's Happy Set 2025 (Japão), de 9 a 11 de agosto de 2025. Tipo Lightning, ilustrada por Yuu Nishida — vencedor do Grand Prize do Illustration Grand Prix 2019. A arte mostra Pikachu diante de uma bandeja do McDonald's e é a primeira ilustração de Pikachu no bloco MEGA. Carta de altíssima tiragem (PSA Pop ~28,5 mil nesta nota; estimativa PSA ~US$ 84). Graduada pela PSA com nota MINT 9 (cert #138721516).",
     "card_history": null,
-    "created_at": "2026-06-25T00:06:42+00:00"
+    "created_at": "2026-06-25T00:06:42+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 24423,
+      "product_id": 649586,
+      "sub_type": "Normal",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a419e0edb2867233f3cb39f",
@@ -3117,7 +3684,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Sabrina's Gaze (ナツメのとおりみち, literalmente 'Caminho do Olhar de Natsume') e uma carta Trainer do set japones Gym 2: Challenge from the Darkness (闇からの挑戦者), lancado em 25 de junho de 1999. O set e o equivalente japones do ingles Gym Challenge, com 98 cartas.\n\nA carta e famosa por ser considerada banida no ocidente. Na arte original, ilustrada por Ken Sugimori (o criador visual dos Pokemon), Sabrina (Natsume em japones) aparece segurando uma Master Ball com o que parece ser o dedo do meio estendido. A interpretacao foi considerada inadequada para o publico ocidental, especialmente infantil, e The Pokemon Company optou por nao incluir esta versao na release internacional.\n\nQuando o set foi adaptado para o ocidente como Gym Heroes (2000), a carta apareceu como numero 125 com arte completamente redesenhada: Sabrina foi retratada jogando uma Poke Ball, eliminando qualquer ambiguidade gestual. A versao japonesa original nunca foi lancada oficialmente fora do Japao, o que a torna um item altamente cobiçado por colecionadores de cartas raras e curiosidades historicas do TCG.\n\nKen Sugimori e o artista-chefe da Game Freak, responsavel pelo design original de todos os 151 Pokemon da primeira geracao, alem de ilustrar dezenas de cartas do TCG original. Sua participacao como ilustrador foi mais frequente nos primeiros sets, quando o TCG ainda estava sendo estabelecido.\n\nEsta copia foi graduada pela PSA (Professional Sports Authenticator) em 2024 com nota MINT 9. Na data de verificacao, a PSA registrava 1.710 copias com a mesma nota e 1.007 em notas superiores. O valor estimado pela PSA para esta nota era de USD 117,00, com vendas recentes entre USD 103,50 e USD 149,99.",
     "card_history": null,
-    "created_at": "2026-06-28T22:19:58+00:00"
+    "created_at": "2026-06-28T22:19:58+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23726,
+      "product_id": 575320,
+      "sub_type": "Normal",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a419eabce73b3fb062f39fe",
@@ -3157,7 +3732,15 @@
     "history_markdown": null,
     "grader_notes_markdown": "Raichu (14/102) e uma carta Holo Rare do set Base Set original, lancado nos Estados Unidos em janeiro de 1999 pela Wizards of the Coast (WotC). O Base Set foi o primeiro set do Pokemon TCG no ocidente, com 102 cartas, e e considerado o mais icônico e historicamente relevante da historia do jogo. As cartas desta epoca sao altamente colecionaveis por representarem o inicio absoluto do hobby.\n\nIlustrada por Ken Sugimori, o criador visual original de todos os 151 Pokemon da primeira geracao e diretor de arte da Game Freak. Sugimori e responsavel pelos designs canonicos de praticamente todos os Pokemon classicos, e suas ilustracoes no TCG original capturam o estilo visual dos jogos e do anime da era.\n\nRaichu e a evolucao final de Pikachu, obtida com a pedra Trovao. Tem 80 HP no TCG, e do tipo Lightning e possui dois ataques: Agility (20 de dano, com chance de evitar dano no proximo turno) e Thunder (60 de dano, com chance de causar 30 de dano a si mesmo). E uma carta de Stage 1 com fraqueza Fighting e sem resistencia.\n\nEsta copia e da versao Unlimited do Base Set (sem o simbolo de 1st Edition no centro esquerdo da carta e sem a sombra removida, caracteristicas das versoes posteriores). Foi graduada pela PSA em 2017 com nota VG 3 (Very Good), uma das primeiras graduacoes do colecionador. Na data de verificacao, a PSA registrava 268 copias nesta nota e 16.070 em notas superiores, refletindo o estado de conservacao abaixo da media. O valor estimado pela PSA era de USD 36,00.",
     "card_history": "Esta foi uma das primeiras cartas graduadas da colecao, enviada para PSA em 2017.",
-    "created_at": "2026-06-28T22:22:35+00:00"
+    "created_at": "2026-06-28T22:22:35+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 604,
+      "product_id": 42354,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "6a6aa6453b01f1c85e6ba105",
@@ -3197,7 +3780,8 @@
     "history_markdown": null,
     "grader_notes_markdown": null,
     "card_history": null,
-    "created_at": "2026-07-30T01:17:57+00:00"
+    "created_at": "2026-07-30T01:17:57+00:00",
+    "tcgplayer": null
   },
   {
     "id": "6a3b407d5938725be6abb0dd",
@@ -3230,14 +3814,22 @@
     "links": {
       "ebay": null,
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/623603",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Hop's Zacian ex (176/159) é uma carta Ultra Rare (Full Art) do set Scarlet & Violet — Journey Together, lançada em 2025. Ela mostra o Zacian pertencente ao personagem Hop, em versão ex de estágio Básico e tipo Metal. A carta possui 230 HP, fraqueza para Fire ×2, resistência a Grass -30 e custo de recuo 2.\n\nO ataque Insta-Strike causa 30 de dano e distribui mais 30 em um Pokémon no banco do oponente. Já Brave Slash causa 240 de dano, mas impede o uso do mesmo ataque no próximo turno. A versão 176/159 é a raridade secreta/Full Art da carta, distinguindo-se da versão regular do set.\n\nA arte desta versão é creditada a aky CG Works, enquanto a ilustração da carta base do mesmo Pokémon no set é associada a DOM na referência consultada. É uma carta bastante procurada por colecionadores por ser a versão especial de um personagem popular e de um Pokémon muito valorizado.\n\nGRADUAÇÃO TAG — Cert #C8393724. TAG Score final 8.5 (NM MT+ / Near Mint-Mint+), graduada em 04/08/2025. Pontuação numérica geral 874 (frente 874 / verso 873). A TAG utiliza escala própria de 1 a 1000 por componente (1000 = perfeito), com o score geral mapeado para a escala de 10 pela curva da própria TAG — por isso 874 corresponde a 8.5, e não a uma simples divisão por 100.\n\nPontuações por componente (escala TAG 1–1000):\n- Centralização: 964 (frente 943 / verso 983). Medições: frente 53L/47R · 56T/44B; verso 48L/52R · 46T/54B.\n- Cantos (Corners): 1000 (frente 1000 / verso 1000) — 0 dings em ambos os lados.\n- Superfície (Surface): frente 1000 / verso 959 — 1 defeito de play wear no verso.\n- Bordas (Edges): frente 863 / verso 1000 — 1 ding na borda superior da frente (edge wear no topo central).\n\nDefeitos de impacto notável na nota: FRENTE / topo central — desgaste de borda (edge wear); VERSO / superfície — desgaste de manuseio (play wear). Dimensões físicas: 3.462\" (altura) × 2.472\" (largura).\n\nPopulação (dados de 23/06/2026): 7 exemplares graduados em NM MT+ e 99 no total. Ranking da carta: 1º lugar entre os de maior nota NM MT+ e 86º entre todos os exemplares. Cronologia: 7ª carta graduada em NM MT+ e 64ª carta deste tipo graduada pela TAG.",
     "card_history": null,
-    "created_at": "2026-06-24T02:27:09+00:00"
+    "created_at": "2026-06-24T02:27:09+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24073,
+      "product_id": 623603,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "692b5e3a7c1f4a2b9d0e3211",
@@ -3270,14 +3862,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Crobat+G+47%2F127+30th+Celebration&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/716191",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 22/10/2026. Nota final Mint 9, com média técnica 9,69. Subnotas: Superfície 9,75; Centralização 9; Bordas 10; Cantos 10. Ranking informado: 2 em um universo de 3 registros, com 1 exemplar superior. Registro tipo AAA. Etiqueta especial \"Halloween GBA Promo '26\".",
     "card_history": "Crobat G 47/127 é a reimpressão em português, com o selo de 30 anos, da carta originalmente lançada em Platinum (2009), agora parte da Coleção Clássica da Celebração 30 (2026). Ilustrada por Makoto Imai. Pokémon SP Básico da Equipe Galáctica, do tipo Psíquico, Nv. 44, com 80 PS. O Poké-POWER Mordida Abrupta coloca 1 marcador de dano em um Pokémon do oponente quando Crobat G é baixado da mão para o Banco; o ataque Presa Tóxica deixa o Pokémon Defensor Envenenado, com 2 marcadores de dano entre os turnos. Fraqueza a Elétrico ×2, resistência a Lutador -20 e sem custo de recuo.",
-    "created_at": "2026-11-29T21:15:00+00:00"
+    "created_at": "2026-11-29T21:15:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24837,
+      "product_id": 716191,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "692b62c47c1f4a2b9d0e1168",
@@ -3310,14 +3910,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pikachu+ex+276%2F217+Ascended+Heroes&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/676088",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 03/04/2026. Nota final Mint 9, com média técnica 9,56. Subnotas: Superfície 10; Centralização 9,25; Bordas 10; Cantos 9. Ranking informado: 6 em um universo de 15 registros, com 5 exemplares superiores e 1 com a mesma nota. Registro tipo AA.",
     "card_history": "Pikachu ex 276/217 é uma Ilustração Rara Especial em português de Heróis Excelsos (Ascended Heroes), lançada em 2026. Pokémon Básico ex do tipo Elétrico, com 200 PS. O ataque Relâmpago causa 120 de dano. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 1 energia incolor. Pela regra dos Pokémon ex, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
-    "created_at": "2026-11-29T21:20:00+00:00"
+    "created_at": "2026-11-29T21:20:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24541,
+      "product_id": 676088,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "692b67a17c1f4a2b9d0e3197",
@@ -3350,14 +3958,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Sylveon+ex+153%2F128+30th+Celebration&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/716231",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 21/10/2026. Nota final Gem Mint 10, com média técnica 9,81. Subnotas: Superfície 10; Centralização 9,5; Bordas 10; Cantos 9,75. Ranking informado: 4 em um universo de 9 registros, com 3 exemplares superiores. Registro tipo AAA.",
     "card_history": "Sylveon ex 153/128 é uma Ilustração Rara Especial em português da Celebração de 30 Anos, lançada em 2026 com o selo comemorativo de 30 anos e ilustrada por You Iribi. Pokémon Estágio 1 ex do tipo Psíquico, evolui de Eevee e tem 270 PS. O ataque Harmonia Colorida causa 50 de dano para cada tipo de Energia Básica ligada a todos os seus Pokémon. Fraqueza a Metal ×2, sem resistência e custo de recuo de 2 energias incolores. Pela regra dos Pokémon ex, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
-    "created_at": "2026-11-29T21:25:00+00:00"
+    "created_at": "2026-11-29T21:25:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24722,
+      "product_id": 716231,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "692b6c0e7c1f4a2b9d0e3201",
@@ -3390,14 +4006,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Lapras+131%2F128+30th+Celebration&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/696683",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 21/10/2026. Nota final Mint 9, com média técnica 9,5. Subnotas: Superfície 9,75; Centralização 8,75; Bordas 10; Cantos 9,5. Ranking informado: 5 em um universo de 7 registros, com 4 exemplares superiores. Registro tipo AAA.",
     "card_history": "Lapras 131/128 é uma Ilustração Rara em português da Celebração de 30 Anos, lançada em 2026 com o selo comemorativo de 30 anos e ilustrada por Amelicart. Pokémon Básico do tipo Água, com 130 PS. O ataque Travessia de Barca procura uma carta de Apoiador no baralho e a coloca na mão; Raio Congelante causa 80 de dano e, se sair cara na moeda, deixa o Pokémon Ativo do oponente Paralisado. Fraqueza a Metal ×2, sem resistência e custo de recuo de 2 energias incolores.",
-    "created_at": "2026-11-29T21:30:00+00:00"
+    "created_at": "2026-11-29T21:30:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24722,
+      "product_id": 696683,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "692b70557c1f4a2b9d0e2480",
@@ -3430,14 +4054,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Kangaskhan+204%2F182+Destined+Rivals&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/633004",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela GBA em 03/08/2026. Nota final Mint 9, com média técnica 9,5. Subnotas: Superfície 9,5; Centralização 9,25; Bordas 9,75; Cantos 9,5. Ranking informado: 1 em um universo de 1 registro (única graduada até o momento). Registro tipo AAA.",
     "card_history": "Kangaskhan 204/182 é uma Ilustração Rara em português de Rivais Predestinados (Destined Rivals), lançada em 2025 e ilustrada por Mékayu. Pokémon Básico do tipo Incolor, com 120 PS. O ataque Tapinha causa 50 de dano; Soco Estonteante joga 2 moedas e causa 90 de dano para cada cara. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 2 energias incolores.",
-    "created_at": "2026-11-29T21:35:00+00:00"
+    "created_at": "2026-11-29T21:35:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24269,
+      "product_id": 633004,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ags-01197009",
@@ -3470,14 +4102,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Haunter+093%2F165+151&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/516662",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 8 (NM-MT). A AGS não publica notas por componente no relatório público, apenas as digitalizações forenses de centralização, superfície, bordas e cantos. Pop report da AGS: é a única Haunter 093/165 graduada até o momento. Fotos do slab tiradas pelo dono.",
     "card_history": "Haunter 093/165 é uma carta Incomum em português da coleção 151 (Escarlate e Violeta), lançada em 2023 e ilustrada por Tomokazu Komiya. Pokémon Estágio 1 do tipo Psíquico, evolui de Gastly e tem 80 PS. A Habilidade Retorno Espiritual permite, ao evoluir com ela da mão, colocar uma carta de Apoiador da pilha de descarte do oponente na mão dele; o ataque Resmungo causa 30 de dano. Fraqueza a Escuridão ×2, resistência a Lutador -30 e custo de recuo de 1 energia incolor.",
-    "created_at": "2026-11-29T21:45:00+00:00"
+    "created_at": "2026-11-29T21:45:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23237,
+      "product_id": 516662,
+      "sub_type": "Normal",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ags-01197010",
@@ -3510,14 +4150,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Gastly+092%2F165+151&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/516661",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 10 (GEM-MT). A AGS não publica notas por componente no relatório público, apenas as digitalizações forenses de centralização, superfície, bordas e cantos. Fotos do slab tiradas pelo dono. Pop report da AGS: é a única Gastly 092/165 graduada até o momento.",
     "card_history": "Gastly 092/165 é uma carta Comum em português da coleção 151 (Escarlate e Violeta), lançada em 2023 e ilustrada por Tomokazu Komiya. Pokémon Básico do tipo Psíquico, com 50 PS. O ataque Gás Asfixiante causa 20 de dano. Fraqueza a Escuridão ×2, resistência a Lutador -30 e custo de recuo de 1 energia incolor.",
-    "created_at": "2026-11-29T21:50:00+00:00"
+    "created_at": "2026-11-29T21:50:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 23237,
+      "product_id": 516661,
+      "sub_type": "Normal",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ags-01197012",
@@ -3550,14 +4198,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Charizard+4%2F102+30th+Celebration+Classic+Collection&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/714372",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 9,5 (MINT+). A AGS não publica notas por componente no relatório público, apenas as digitalizações forenses de centralização, superfície, bordas e cantos. Fotos do slab tiradas pelo dono. Pop report da AGS: 60 exemplares graduados (3 com 8,5; 3 com 9; 21 com 9,5; 30 com 10; 2 Legendary; 1 autêntica).",
     "card_history": "Charizard 4/102 é a reimpressão em português, com o selo de 30 anos, da carta do Set Base original (1999), parte da Coleção Clássica da Celebração de 30 Anos (2026). Ilustrada por Mitsuhiro Arita. Pokémon Estágio 2 do tipo Fogo, evolui de Charmeleon e tem 120 PS. O Poder Pokémon Queima de Energia transforma as Energias ligadas a Charizard em Energia de Fogo durante o turno; o ataque Chama Furacão causa 100 de dano e exige descartar 2 Energias ligadas. Fraqueza a Água, resistência a Lutador -30 e custo de recuo de 3 energias incolores.",
-    "created_at": "2026-11-29T21:51:00+00:00"
+    "created_at": "2026-11-29T21:51:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24837,
+      "product_id": 714372,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ags-01197011",
@@ -3590,14 +4246,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Lugia+149%2F147+30th+Celebration+Classic+Collection&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/714386",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 9,5 (MINT+). A AGS não publica notas por componente no relatório público, apenas as digitalizações forenses de centralização, superfície, bordas e cantos. Fotos do slab tiradas pelo dono. Pop report da AGS: 21 exemplares graduados, todos com 9,5.",
     "card_history": "Lugia 149/147 é a reimpressão em português, com o selo de 30 anos, da carta Cristal de Aquapolis (2003), parte da Coleção Clássica da Celebração de 30 Anos (2026). Ilustrada por Naoya Kimura. Pokémon Básico do tipo Incolor, com 80 PS. O Poké-BODY Tipo Cristalino faz Lugia assumir o tipo da Energia básica de Fogo, Água ou Psíquico ligada da mão até o fim do turno; o ataque Psíquico causa 10 de dano vezes o número de Energias ligadas ao Pokémon Defensor, e Explosão de Vapor causa 50 de dano e descarta uma Energia ligada a Lugia. Fraqueza a Psíquico, sem resistência e custo de recuo de 3 energias incolores.",
-    "created_at": "2026-11-29T21:52:00+00:00"
+    "created_at": "2026-11-29T21:52:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24837,
+      "product_id": 714386,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ags-01216596",
@@ -3630,14 +4294,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Greninja+ex+SVP+132&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/562018",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 10 (GEM-MT). A AGS não publica notas por componente no relatório público, apenas as digitalizações forenses de centralização, superfície, bordas e cantos. Fotos do slab tiradas pelo dono. Pop report da AGS: é a única Greninja ex SVP 132 em português graduada até o momento.",
     "card_history": "Greninja ex SVP 132 é uma carta promocional Full Art em português da linha Escarlate e Violeta, lançada em 2024 e ilustrada por Sie Nanahara. Pokémon Estágio 2 ex do tipo Água, evolui de Frogadier e tem 300 PS. O ataque Estrela Ninja Furtiva causa 40 de dano a 1 dos Pokémon do oponente; Talho Torrencial causa 120 de dano, mais 120 se o Pokémon Ativo do oponente já tiver contador de dano. Fraqueza a Elétrico ×2, sem resistência e custo de recuo de 1 energia incolor. Pela regra dos Pokémon ex, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
-    "created_at": "2026-11-29T21:55:00+00:00"
+    "created_at": "2026-11-29T21:55:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 22872,
+      "product_id": 562018,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ags-01216595",
@@ -3670,14 +4342,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Keldeo+179%2F172+VSTAR+Universe&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/571717",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 10 (GEM-MT). A AGS não publica notas por componente no relatório público, apenas as digitalizações forenses de centralização, superfície, bordas e cantos. Fotos do slab tiradas pelo dono. Pop report da AGS: 383 exemplares graduados (199 com 10 e 39 Legendary).",
     "card_history": "Keldeo 179/172 é uma Art Rare (AR) japonesa do set s12a – VSTAR Universe, lançado em 2022 e ilustrada por Keiichiro Ito. Pokémon Básico do tipo Água, com 110 PS. O ataque Chute (けとばす) causa 20 de dano; Força Linear (ラインフォース) causa 10 de dano mais 20 para cada Pokémon no seu Banco. Fraqueza a Elétrico ×2, sem resistência e custo de recuo de 1 energia incolor.",
-    "created_at": "2026-11-29T21:56:00+00:00"
+    "created_at": "2026-11-29T21:56:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23645,
+      "product_id": 571717,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "ags-01189747",
@@ -3710,14 +4390,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Dark+Sylveon+V+SWSH134&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/251090",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 10 (GEM-MT). A AGS não publica notas por componente no relatório público, apenas as digitalizações forenses de centralização, superfície, bordas e cantos. Fotos do slab tiradas pelo dono. Pop report da AGS: 269 exemplares graduados (57 com 10 e 10 Legendary).",
     "card_history": "Dark Sylveon V SWSH134 é uma carta promocional Black Star em inglês da linha Celebrations, do 25º aniversário de Pokémon (2021), ilustrada por Ryuta Fuse. Pokémon Básico V do tipo Psíquico, com 180 PS. O ataque Disarming Voice causa 30 de dano e deixa o Pokémon Ativo do oponente Confuso; Tricky Ribbon causa 100 de dano e embaralha no baralho do oponente uma carta aleatória da mão dele. Fraqueza a Metal ×2, sem resistência e custo de recuo de 1 energia incolor. Pela regra dos Pokémon V, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
-    "created_at": "2026-11-29T21:57:00+00:00"
+    "created_at": "2026-11-29T21:57:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2545,
+      "product_id": 251090,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "ags-01189745",
@@ -3750,14 +4438,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Rayquaza+EX+85%2F124+30th+Celebration+Classic+Collection&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/716196",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela AGS (RoboGrading) com nota 10 (GEM-MT). A AGS não publica notas por componente no relatório público, apenas as digitalizações forenses de centralização, superfície, bordas e cantos. Fotos do slab tiradas pelo dono. Pop report da AGS: 6 exemplares graduados (3 com 10, 2 com 9,5 e 1 com 9).",
     "card_history": "Rayquaza EX 85/124 é a reimpressão Full Art em português, com o selo de 30 anos, da carta de Dragões Soberanos (Dragons Exalted, 2012), parte da Coleção Clássica da Celebração de 30 Anos (2026). Ilustrada por Eske Yoshinob. Pokémon-EX Básico do tipo Dragão, com 170 PS. O ataque Rugido Celestial descarta as 3 cartas de cima do baralho e liga a Rayquaza as Energias descartadas; Rajada do Dragão descarta todas as Energias básicas de Fogo ou Elétrico ligadas a ele e causa 60 de dano por Energia descartada. Fraqueza a Dragão ×2, sem resistência e custo de recuo de 1 energia incolor. Pela regra dos Pokémon-EX, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
-    "created_at": "2026-11-29T21:58:00+00:00"
+    "created_at": "2026-11-29T21:58:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24837,
+      "product_id": 716196,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-GRD-111026001",
@@ -3797,7 +4493,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 19/11/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 10, Cantos 10, Bordas 10 e Superfície 10. Observações do perito: Centralidade Frontal V:50/50 - H:50/50; Traseira V:50/50 - H:50/50. Marcações: frente com 0 marcas; verso com 0 marcas.",
     "card_history": "Carta de Weiss Schwarz japonesa do set Frieren: Beyond Journey’s End Vol.2 (2026), na versão SR (Super Rare). Personagem Flamme (女の子みたいな可愛い夢 フランメ, \"Um sonho fofo e feminino\"), a mestra de Frieren, em uma cena ao pôr do sol. Personagem de nível 0, custo 0 e 1500 de poder, com o traço 魔法 (Magia).",
-    "created_at": "2026-11-29T22:05:00+00:00"
+    "created_at": "2026-11-29T22:05:00+00:00",
+    "tcgplayer": null
   },
   {
     "id": "gradd-GRD-111026002",
@@ -3837,7 +4534,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 19/11/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 10, Cantos 9,5, Bordas 10 e Superfície 10. Observações do perito: Centralidade Frontal V:50/50 - H:50/50; Traseira V:50/50 - H:50/50. Marcações: frente com 0 marcas; verso com 0 marcas.",
     "card_history": "Carta de Weiss Schwarz japonesa do set Frieren: Beyond Journey’s End Vol.2 (2026), na versão SR (Super Rare). Personagem Stark (師匠と同じ景色 シュタルク, \"A mesma paisagem do meu mestre\"), ao lado de Frieren e Fern. Personagem de nível 3, custo 2 e 10000 de poder, com os traços 冒険者 (Aventureiro) e 武器 (Arma), e combo com o clímax \"As fontes termais escondidas do Monte Etovath\".",
-    "created_at": "2026-11-29T22:06:00+00:00"
+    "created_at": "2026-11-29T22:06:00+00:00",
+    "tcgplayer": null
   },
   {
     "id": "gradd-GRD-111026003",
@@ -3877,7 +4575,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 19/11/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 10, Cantos 9, Bordas 9 e Superfície 10. Observações do perito: Centralidade Frontal V:50/50 - H:50/50; Traseira V:50/50 - H:50/50. Marcações: frente com 0 marcas; verso com 0 marcas. Atenção: o rótulo do slab traz o número #SFN/S136-041S (o mesmo da Flamme), mas o relatório da GRADD registra SFN/S136-074R, que é o número correto desta carta.",
     "card_history": "Carta de clímax (CX) de Weiss Schwarz japonesa do set Frieren: Beyond Journey’s End Vol.2 (2026), na versão RRR. エトヴァス山の秘湯 (\"As fontes termais escondidas do Monte Etovath\") mostra o grupo de heróis contemplando a paisagem e faz combo com \"A mesma paisagem do meu mestre: Stark\".",
-    "created_at": "2026-11-29T22:07:00+00:00"
+    "created_at": "2026-11-29T22:07:00+00:00",
+    "tcgplayer": null
   },
   {
     "id": "gradd-GRD-021026045",
@@ -3910,14 +4609,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Mega+Chandelure+ex+115%2F084&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/704872",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 19/11/2026. População informada no relatório: 2 exemplares. Subnotas: Centralização 9,5, Cantos 10, Bordas 10 e Superfície 10. Observações do perito: Centralidade Frontal V:56/44 - H:50/50; Traseira V:50/50 - H:50/50. Marcações: frente com 0 marcas; verso com 0 marcas.",
     "card_history": "Mega Chandelure ex 115/084 é uma Ilustração Rara Especial em português de Escuridão Absoluta (Pitch Black), lançada em 2026 e ilustrada por REND. Pokémon Estágio 2 Megaevolução ex do tipo Psíquico, evolui de Lampent e tem 350 PS. A Habilidade Lume Aprisionante aumenta em 1 energia incolor o custo de recuo do Pokémon Ativo do oponente; o ataque Labirinto Fantasma causa 130 de dano, mais 50 para cada energia no custo de recuo do Pokémon Ativo do oponente. Fraqueza a Escuridão ×2, resistência a Lutador -30 e custo de recuo de 2 energias incolores. Pela regra de Megaevolução ex, quando é Nocauteado o oponente pega 3 cartas de Prêmio.",
-    "created_at": "2026-11-29T22:08:00+00:00"
+    "created_at": "2026-11-29T22:08:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24688,
+      "product_id": 704872,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-GRD-021026046",
@@ -3950,14 +4657,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Greninja+ex+148%2F128+30th+Celebration&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/716230",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 19/11/2026. População informada no relatório: 1 exemplar. Subnotas do rótulo do slab: Centralização 10, Cantos 10, Bordas (Laterais) 10 e Superfície 10. Atenção: o relatório online da GRADD registra Centralização 9,5; aqui vale o rótulo físico. Observações do perito: Centralidade Frontal V:56/44 - H:50/50; Traseira V:50/50 - H:50/50. Marcações: frente com 0 marcas; verso com 0 marcas.",
     "card_history": "Greninja ex 148/128 é uma Ilustração Rara Especial em português da Celebração de 30 Anos, lançada em 2026 com o selo comemorativo de 30 anos e ilustrada por GIDORA. Pokémon Estágio 2 ex do tipo Água, evolui de Frogadier e tem 300 PS. O ataque Talho Furtivo causa 30 de dano a 1 dos Pokémon do oponente para cada contador de dano nele; Aqua Gume causa 160 de dano. Fraqueza a Elétrico ×2, sem resistência e custo de recuo de 1 energia incolor. Pela regra dos Pokémon ex, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
-    "created_at": "2026-11-29T22:09:00+00:00"
+    "created_at": "2026-11-29T22:09:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24722,
+      "product_id": 716230,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "gradd-GRD-021026047",
@@ -3997,7 +4712,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela GRADD em 19/11/2026. População informada no relatório: 1 exemplar. Subnotas: Centralização 9,5, Cantos 8, Bordas 7 e Superfície 8. Observações do perito: Centralidade Frontal V:56/44 - H:50/50; Traseira V:50/50 - H:50/50. Marcações: frente com 0 marcas; verso com 0 marcas. Atenção: o relatório e o rótulo da GRADD indicam idioma japonês (JP), mas a carta é a versão em chinês simplificado (texto 路卡利欧 VSTAR).",
     "card_history": "Lucario VSTAR 158/128 é uma Special Art Rare (SAR) em chinês simplificado do set Brave Stars – Brave, lançado em 2024. Pokémon VSTAR do tipo Lutador, evolui de Lucario V e tem 270 PS. O ataque 激战拳斗 causa 120 de dano, mais 120 se o Pokémon Ativo do oponente for um Pokémon V; o poder VSTAR 星耀波导 causa 70 de dano vezes o número de energias ligadas aos Pokémon do oponente. Fraqueza a Psíquico ×2 e custo de recuo de 2 energias incolores. Pela regra VSTAR, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
-    "created_at": "2026-11-29T22:10:00+00:00"
+    "created_at": "2026-11-29T22:10:00+00:00",
+    "tcgplayer": null
   },
   {
     "id": "bra-0008691",
@@ -4031,14 +4747,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Surfing+Pikachu+V+008%2F025+Celebrations&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/250306",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela Liga BRA (BRA Cards), serviço \"Avaliado\", com avaliação de 3 estrelas (★★★). RDC 0008691, emitido em 07/10/2026. Série informada no rótulo: 0075/10000. A BRA não publica subnotas de centralização, cantos, bordas e superfície.",
     "card_history": "Pikachu Surfista V 008/025 é uma Rara Holo V em português da coleção Celebrações 25 Anos (2021), com o selo de 25 anos e ilustrada por aky CG Works. Pokémon Básico V do tipo Elétrico com 200 PS; o ataque Surfar causa 150 de dano. Fraqueza a Lutador ×2 e custo de recuo de 1 energia incolor. Pela regra V, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
-    "created_at": "2026-11-29T23:30:00+00:00"
+    "created_at": "2026-11-29T23:30:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2867,
+      "product_id": 250306,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "bra-0002220",
@@ -4072,14 +4796,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Flying+Pikachu+VMAX+007%2F025+Celebrations&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/250305",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela Liga BRA (BRA Cards), serviço \"Avaliado\", com avaliação de 3 estrelas (★★★). RDC 0002220, emitido em 24/09/2026. Série informada no rótulo: 0004/10000. A BRA não publica subnotas de centralização, cantos, bordas e superfície.",
     "card_history": "Pikachu Voador VMAX 007/025 é uma Rara Holo VMAX em português da coleção Celebrações 25 Anos (2021), com o selo de 25 anos e ilustrada por aky CG Works. Pokémon VMAX do tipo Elétrico, evolui de Pikachu Voador V e tem 310 PS. O ataque Balão Max causa 160 de dano e, durante o próximo turno do oponente, previne todo o dano causado a este Pokémon por ataques de Pokémon Básicos. Fraqueza a Elétrico ×2, resistência a Lutador -30 e sem custo de recuo. Pela regra VMAX, quando é Nocauteado o oponente pega 3 cartas de Prêmio.",
-    "created_at": "2026-11-29T23:31:00+00:00"
+    "created_at": "2026-11-29T23:31:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2867,
+      "product_id": 250305,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "bra-0001827",
@@ -4113,14 +4845,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Flying+Pikachu+V+006%2F025+Celebrations&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/250304",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela Liga BRA (BRA Cards), serviço \"Avaliado\", com avaliação de 3 estrelas (★★★). RDC 0001827, emitido em 24/09/2026. Série informada no rótulo: 0016/10000. A BRA não publica subnotas de centralização, cantos, bordas e superfície.",
     "card_history": "Pikachu Voador V 006/025 é uma Rara Holo V em português da coleção Celebrações 25 Anos (2021), com o selo de 25 anos e ilustrada por aky CG Works. Pokémon Básico V do tipo Elétrico com 190 PS. Trovoada de Choques causa 20 de dano e pode deixar o Pokémon Ativo do oponente Paralisado; Voar causa 120 de dano se sair cara na moeda e protege este Pokémon de dano e efeitos no próximo turno do oponente. Fraqueza a Elétrico ×2, resistência a Lutador -30 e sem custo de recuo. Pela regra V, quando é Nocauteado o oponente pega 2 cartas de Prêmio.",
-    "created_at": "2026-11-29T23:32:00+00:00"
+    "created_at": "2026-11-29T23:32:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2867,
+      "product_id": 250304,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "bra-0004324",
@@ -4154,14 +4894,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Surfing+Pikachu+VMAX+009%2F025+Celebrations&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/250307",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Certificada pela Liga BRA (BRA Cards), serviço \"Avaliado\", com avaliação de 1 estrela (★). RDC 0004324, emitido em 29/09/2026. Série informada no rótulo: 0053/10000. A BRA não publica subnotas de centralização, cantos, bordas e superfície.",
     "card_history": "Pikachu Surfista VMAX 009/025 é uma Rara Holo VMAX em português da coleção Celebrações 25 Anos (2021), com o selo de 25 anos e ilustrada por aky CG Works. Pokémon VMAX do tipo Elétrico, evolui de Pikachu Surfista V e tem 310 PS. O ataque Surfista Max causa 160 de dano e mais 30 a cada Pokémon no Banco do oponente. Fraqueza a Lutador ×2 e custo de recuo de 1 energia incolor. Pela regra VMAX, quando é Nocauteado o oponente pega 3 cartas de Prêmio.",
-    "created_at": "2026-11-29T23:33:00+00:00"
+    "created_at": "2026-11-29T23:33:00+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 2867,
+      "product_id": 250307,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   },
   {
     "id": "ocd-80175752",
@@ -4194,14 +4942,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Articuno+102%2F100+AR+Battle+Partners&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/614978",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela OCD (Trustworthy Collection Brand), certificado 80175752, nota 9 Mint. Subnotas do rótulo: Centralização 9,5, Cantos 10, Bordas 10 e Superfície 8,5. A OCD não tem consulta pública de certificado na web (os QR codes do verso levam à conta oficial no WeChat); os dados foram conferidos no rótulo do slab.",
     "card_history": "Articuno (フリーザー) 102/100 é uma Arte Rara (AR) japonesa do set Battle Partners (sv9), lançado em 2025 e ilustrada por Kuroimori. Pokémon Básico do tipo Água com 110 HP. O ataque つめたいはばたき (Bater de Asas Gelado) busca até 2 Energias de Água Básicas no baralho e as liga a este Pokémon; アイスブラスト (Rajada de Gelo) causa 110 de dano. Fraqueza a Elétrico ×2, resistência a Lutador -30 e custo de recuo de 1 energia incolor.",
-    "created_at": "2026-11-29T23:40:00+00:00"
+    "created_at": "2026-11-29T23:40:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 24173,
+      "product_id": 614978,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "ocd-80175756",
@@ -4234,14 +4990,22 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Vulpix+067%2F063+AR+Mega+Brave&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/647176",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela OCD (Trustworthy Collection Brand), certificado 80175756, nota 9,5 Gem Mint. Subnotas do rótulo: Centralização 9, Cantos 10, Bordas 9,5 e Superfície 9,5. A OCD não tem consulta pública de certificado na web (os QR codes do verso levam à conta oficial no WeChat); os dados foram conferidos no rótulo do slab.",
     "card_history": "Vulpix (ロコン) 067/063 é uma Arte Rara (AR) japonesa do set Mega Brave (m1L), lançado em 2025 e ilustrada por saino misaki, com Vulpix diante de uma lareira. Pokémon Básico do tipo Fogo com 70 HP; os ataques ふむ (Pisotear) causam 10 de dano e かえん (Chamas) 20. Fraqueza a Água ×2 e custo de recuo de 1 energia incolor.",
-    "created_at": "2026-11-29T23:41:00+00:00"
+    "created_at": "2026-11-29T23:41:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 24399,
+      "product_id": 647176,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   },
   {
     "id": "cgc-4229679233",
@@ -4281,7 +5045,8 @@
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela CGC Trading Cards (CGC Universal Grade) com nota 7 Near Mint. A CGC não informa subnotas neste rótulo. Rótulo: \"Pokémon Topsun (1997) – Original Series – 090 – 2nd Print\".",
     "card_history": "Shellder (シェルダー) nº 090 é uma carta Topsun japonesa de 1997 (Original Series), na segunda impressão (2nd Print), com o verso verde estampado com \"トップサン・ポケモンカード\". As cartas Topsun eram vendidas com chicletes no Japão e estão entre os produtos de cartas Pokémon mais antigos. A frente traz Shellder, o \"Pokémon Bivalve\" do tipo Água (タイプ1/みず), com altura de 0,3 m, peso de 4 kg e os golpes Investida, Recolher, Supersônico e Aperto.",
-    "created_at": "2026-11-29T23:50:00+00:00"
+    "created_at": "2026-11-29T23:50:00+00:00",
+    "tcgplayer": null
   },
   {
     "id": "cgc-6053013063",
@@ -4314,13 +5079,21 @@
     "links": {
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Omanyte+180%2F165+AR+151+Japanese&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
-      "tcg_player": null,
+      "tcg_player": "https://www.tcgplayer.com/product/566525",
       "liga_pokemon": null,
       "price_charting": null
     },
     "history_markdown": null,
     "grader_notes_markdown": "Graduada pela CGC Trading Cards com nota 10 Pristine, o grau mais alto da escala da CGC (acima do Gem Mint 10). A CGC não informa subnotas neste rótulo. Rótulo: \"Pokémon Card 151 – 180/165 – Art Rare – Holo\".",
     "card_history": "Omanyte (オムナイト) 180/165 é uma Arte Rara (AR) japonesa do set Pokémon Card 151 (sv2a), lançado em 2023 e ilustrada por Yano Koji, com Omanytes nadando entre corais. Pokémon Estágio 1 do tipo Água, evolui do Fóssil de Concha (Helix Fossil) e tem 100 HP. O ataque しょくしゅでもどす (Devolver com Tentáculos) causa 50 de dano e devolve 1 energia ligada ao Pokémon Ativo do oponente para a mão dele. Fraqueza a Elétrico ×2 e custo de recuo de 2 energias incolores.",
-    "created_at": "2026-11-29T23:51:00+00:00"
+    "created_at": "2026-11-29T23:51:00+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23599,
+      "product_id": 566525,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   }
 ]

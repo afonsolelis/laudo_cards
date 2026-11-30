@@ -3,7 +3,9 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [ "main" ]
-    paths: [ "site/**", ".github/workflows/pages.yml" ]
+    paths: [ "site/**", "scripts/update_prices.py", ".github/workflows/pages.yml" ]
+  schedule:
+    - cron: "17 22 * * *" # preços do TCGPlayer (o espelho atualiza por volta das 20h UTC)
   workflow_dispatch:
 
 permissions:
@@ -23,6 +25,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      # Se falhar, publica com o último prices.json versionado.
+      - name: Atualizar preços
+        continue-on-error: true
+        run: python3 scripts/update_prices.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

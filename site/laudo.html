@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="css/styles.css?v=14" rel="stylesheet">
+  <link href="css/styles.css?v=15" rel="stylesheet">
 </head>
 
 <body>
@@ -47,6 +47,7 @@
   <script type="module">
     import {
       loadCards, graderSlug, escapeHtml as e, safeUrl, gradeLabel, formatDateBR, formatBRL, PLACEHOLDER_IMG,
+      loadPricing, cardPrice, formatPrice, ptaxLabel,
     } from './js/common.js';
 
     const root = document.getElementById('main');
@@ -68,6 +69,28 @@
 
     function message(text) {
       root.innerHTML = `<p class="state">${e(text)} · <a href="./">Voltar à coleção</a></p>`;
+    }
+
+    async function renderPrice(card) {
+      const box = document.getElementById('summaryPrice');
+      const title = '<span class="summary-price-title">Preço no TCGPlayer</span>';
+      if (!card.tcgplayer) {
+        box.innerHTML = `${title}<small>Esta versão da carta não tem preço no TCGPlayer.</small>`;
+        return;
+      }
+      box.innerHTML = `${title}<small>Carregando…</small>`;
+      const pricing = await loadPricing().catch((err) => { console.error(err); return null; });
+      const price = pricing && cardPrice(card, pricing);
+      if (!price) {
+        box.innerHTML = `${title}<small>Preço indisponível no momento.</small>`;
+        return;
+      }
+      const { reference, note, sub_type: subType } = card.tcgplayer;
+      const details = [
+        `Preço de mercado da carta sem graduação (${[subType, reference, note].filter(Boolean).join(', ')}) em ${formatDateBR(price.date)}.`,
+        `${ptaxLabel(pricing.ptax)}.`,
+      ];
+      box.innerHTML = `${title}<strong>${e(formatPrice(price))}</strong><small>${e(details.join(' '))}</small>`;
     }
 
     function render(card) {
@@ -140,6 +163,8 @@
               <span>${e(grade.description)}</span>
             </div>
 
+            <div class="summary-price" id="summaryPrice" aria-live="polite"></div>
+
             <dl class="meta">${meta.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
 
             <div class="actions">
@@ -165,6 +190,8 @@
             </div>
           </div>
         </section>` : ''}`;
+
+      renderPrice(card);
 
       const main = document.getElementById('galleryMain');
       const mainImg = main.querySelector('img');
