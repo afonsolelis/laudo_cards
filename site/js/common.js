@@ -92,14 +92,39 @@ export function loadPricing() {
 
 // Graduadoras com vendas rastreadas no eBay (data/graded.json) e o prefixo usado lá.
 const GRADED_SOURCES = { PSA: 'psa', CGC: 'cgc', Beckett: 'bgs', BGS: 'bgs', SGC: 'sgc', TAG: 'tag', ACE: 'ace' };
+const GRADED_TABLE = [['PSA', 'psa'], ['CGC', 'cgc'], ['BGS', 'bgs'], ['SGC', 'sgc'], ['TAG', 'tag'], ['ACE', 'ace']];
+
+function gradedEntry(card, graded) {
+  const entry = card.tcgplayer && graded?.[String(card.tcgplayer.product_id)];
+  const grade = Number(card.grade?.final);
+  if (!entry?.grades || !(grade > 0) || (grade * 2) % 1) return null;
+  return { entry, grade, suffix: Number.isInteger(grade) ? String(grade) : `${Math.floor(grade)}_5` };
+}
+
+// Vendas da mesma carta na mesma nota em cada graduadora rastreada; null sem dados.
+// { grade, date, rows: [{ grader, own, sale: { usd, brl, n } | null }] }
+export function gradedTable(card, { graded, ptax }) {
+  const found = gradedEntry(card, graded);
+  if (!found) return null;
+  const { entry, grade, suffix } = found;
+  const own = GRADED_SOURCES[card.grading_company];
+  const rows = GRADED_TABLE.map(([grader, prefix]) => {
+    const sale = entry.grades[prefix + suffix];
+    return {
+      grader,
+      own: prefix === own,
+      sale: sale ? { ...sale, brl: ptax ? sale.usd * ptax.venda : null } : null,
+    };
+  });
+  return rows.some((row) => row.sale) ? { grade, date: entry.date, rows } : null;
+}
 
 // Preço de venda da carta graduada: a própria graduadora na mesma nota quando há vendas,
 // senão a PSA na mesma nota como comparativo. { label, own, usd, brl, n, date } ou null.
 export function gradedPrice(card, { graded, ptax }) {
-  const entry = card.tcgplayer && graded?.[String(card.tcgplayer.product_id)];
-  const grade = Number(card.grade?.final);
-  if (!entry?.grades || !(grade > 0) || (grade * 2) % 1) return null;
-  const suffix = Number.isInteger(grade) ? String(grade) : `${Math.floor(grade)}_5`;
+  const found = gradedEntry(card, graded);
+  if (!found) return null;
+  const { entry, grade, suffix } = found;
   const own = GRADED_SOURCES[card.grading_company];
   const prefix = own && entry.grades[own + suffix] ? own : 'psa';
   const sale = entry.grades[prefix + suffix];

@@ -322,6 +322,14 @@ a.grader-card:hover .grader-thumb { transform: rotate(4deg) translateY(-4px); }
 .summary-price-title { font-size: 14px; color: var(--muted); }
 .summary-price strong { font-size: 24px; line-height: 1.2; }
 .summary-price small { font-size: 13px; color: var(--muted); }
+.graded-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.graded-table th, .graded-table td { padding: 7px 8px; border-bottom: 1px solid #ececec; text-align: left; font-weight: 400; }
+.graded-table thead th { font-size: 12px; color: var(--muted); }
+.graded-table tbody th { font-weight: 600; white-space: nowrap; }
+.graded-table td:nth-child(3) { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.graded-table .muted { color: var(--muted); }
+.graded-table tr.is-own { background: #f5f5f5; }
+.graded-table tr.is-own small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
 
 .meta {
   display: grid;

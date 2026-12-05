@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="css/styles.css?v=16" rel="stylesheet">
+  <link href="css/styles.css?v=17" rel="stylesheet">
 </head>
 
 <body>
@@ -47,8 +47,8 @@
   <script type="module">
     import {
       loadCards, graderSlug, escapeHtml as e, safeUrl, gradeLabel, formatDateBR, formatBRL, PLACEHOLDER_IMG,
-      loadPricing, cardPrice, gradedPrice, formatPrice, ptaxLabel,
-    } from './js/common.js?v=16';
+      loadPricing, cardPrice, gradedTable, formatPrice, ptaxLabel,
+    } from './js/common.js?v=17';
 
     const root = document.getElementById('main');
 
@@ -94,20 +94,24 @@
       box.innerHTML = `${title}<strong>${e(formatPrice(price))}</strong><small>${e(details.join(' '))}</small>`;
     }
 
-    // Vendas da carta graduada no eBay: a mesma graduadora e nota, ou a PSA como comparativo.
+    // Vendas da mesma carta, na mesma nota, em cada graduadora (eBay).
     function renderGraded(card, pricing) {
-      const sale = gradedPrice(card, pricing);
-      if (!sale) return;
+      const table = gradedTable(card, pricing);
+      if (!table) return;
       const box = document.getElementById('summaryGraded');
-      const title = sale.own ? `Vendas ${sale.label} no eBay` : `Comparativo ${sale.label} no eBay`;
-      const details = [
-        sale.own
-          ? `Preço de mercado da carta graduada ${sale.label}`
-          : `Preço de mercado da mesma carta graduada ${sale.label}, como referência (não há vendas rastreadas de ${card.grading_company})`,
-        sale.n ? `, com base em ${sale.n} vendas` : '',
-        `, atualizado em ${formatDateBR(sale.date)}.`,
-      ];
-      box.innerHTML = `<span class="summary-price-title">${e(title)}</span><strong>${e(formatPrice(sale))}</strong><small>${e(details.join(''))}</small>`;
+      const rows = table.rows.map(({ grader, own, sale }) => `
+        <tr${own ? ' class="is-own"' : ''}>
+          <th scope="row">${e(grader)} ${e(table.grade)}${own ? ' <small>(esta graduadora)</small>' : ''}</th>
+          <td>${sale ? e(formatPrice(sale)) : '<span class="muted">sem vendas</span>'}</td>
+          <td>${sale?.n ? `${e(sale.n)} ${sale.n === 1 ? 'venda' : 'vendas'}` : ''}</td>
+        </tr>`).join('');
+      box.innerHTML = `
+        <span class="summary-price-title">Carta graduada nota ${e(table.grade)} no eBay</span>
+        <table class="graded-table">
+          <thead><tr><th scope="col">Graduadora</th><th scope="col">Preço de mercado</th><th scope="col">Base</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+        <small>Vendas da mesma carta graduada por cada empresa na mesma nota, atualizadas em ${e(formatDateBR(table.date))}. Poucas vendas tornam o preço menos confiável.</small>`;
       box.hidden = false;
     }
 
