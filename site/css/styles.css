@@ -261,6 +261,7 @@ a.grader-card:hover .grader-thumb { transform: rotate(4deg) translateY(-4px); }
 .product-grade { font-size: 16px; font-weight: 600; }
 .product-price { font-size: 15px; font-weight: 600; margin-top: 4px; }
 .product-price small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
+.product-price small.product-graded { margin-top: 2px; font-weight: 500; color: var(--ink); }
 .price-note { margin-top: 28px; text-align: center; font-size: 13px; color: var(--muted); }
 .product-grade small { font-weight: 400; color: var(--muted); }
 

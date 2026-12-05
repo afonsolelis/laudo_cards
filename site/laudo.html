@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="css/styles.css?v=15" rel="stylesheet">
+  <link href="css/styles.css?v=16" rel="stylesheet">
 </head>
 
 <body>
@@ -47,8 +47,8 @@
   <script type="module">
     import {
       loadCards, graderSlug, escapeHtml as e, safeUrl, gradeLabel, formatDateBR, formatBRL, PLACEHOLDER_IMG,
-      loadPricing, cardPrice, formatPrice, ptaxLabel,
-    } from './js/common.js?v=15';
+      loadPricing, cardPrice, gradedPrice, formatPrice, ptaxLabel,
+    } from './js/common.js?v=16';
 
     const root = document.getElementById('main');
 
@@ -80,6 +80,7 @@
       }
       box.innerHTML = `${title}<small>Carregando…</small>`;
       const pricing = await loadPricing().catch((err) => { console.error(err); return null; });
+      if (pricing) renderGraded(card, pricing);
       const price = pricing && cardPrice(card, pricing);
       if (!price) {
         box.innerHTML = `${title}<small>Preço indisponível no momento.</small>`;
@@ -91,6 +92,23 @@
         `${ptaxLabel(pricing.ptax)}.`,
       ];
       box.innerHTML = `${title}<strong>${e(formatPrice(price))}</strong><small>${e(details.join(' '))}</small>`;
+    }
+
+    // Vendas da carta graduada no eBay: a mesma graduadora e nota, ou a PSA como comparativo.
+    function renderGraded(card, pricing) {
+      const sale = gradedPrice(card, pricing);
+      if (!sale) return;
+      const box = document.getElementById('summaryGraded');
+      const title = sale.own ? `Vendas ${sale.label} no eBay` : `Comparativo ${sale.label} no eBay`;
+      const details = [
+        sale.own
+          ? `Preço de mercado da carta graduada ${sale.label}`
+          : `Preço de mercado da mesma carta graduada ${sale.label}, como referência (não há vendas rastreadas de ${card.grading_company})`,
+        sale.n ? `, com base em ${sale.n} vendas` : '',
+        `, atualizado em ${formatDateBR(sale.date)}.`,
+      ];
+      box.innerHTML = `<span class="summary-price-title">${e(title)}</span><strong>${e(formatPrice(sale))}</strong><small>${e(details.join(''))}</small>`;
+      box.hidden = false;
     }
 
     function render(card) {
@@ -164,6 +182,7 @@
             </div>
 
             <div class="summary-price" id="summaryPrice" aria-live="polite"></div>
+            <div class="summary-price" id="summaryGraded" aria-live="polite" hidden></div>
 
             <dl class="meta">${meta.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
 

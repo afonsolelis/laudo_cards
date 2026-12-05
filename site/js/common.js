@@ -81,8 +81,36 @@ export function loadPricing() {
       return res.json();
     }),
     fetchPtax().catch((err) => { console.warn(err); return null; }),
-  ]).then(([data, ptax]) => ({ prices: data.prices, ptax: ptax ?? data.ptax }));
+    fetch('data/graded.json', { cache: 'no-cache' })
+      .then((res) => (res.ok ? res.json() : {}))
+      .catch((err) => { console.warn(err); return {}; }),
+  ]).then(([data, ptax, graded]) => ({
+    prices: data.prices, ptax: ptax ?? data.ptax, graded: graded.products ?? {},
+  }));
   return pricingPromise;
+}
+
+// Graduadoras com vendas rastreadas no eBay (data/graded.json) e o prefixo usado lá.
+const GRADED_SOURCES = { PSA: 'psa', CGC: 'cgc', Beckett: 'bgs', BGS: 'bgs', SGC: 'sgc', TAG: 'tag', ACE: 'ace' };
+
+// Preço de venda da carta graduada: a própria graduadora na mesma nota quando há vendas,
+// senão a PSA na mesma nota como comparativo. { label, own, usd, brl, n, date } ou null.
+export function gradedPrice(card, { graded, ptax }) {
+  const entry = card.tcgplayer && graded?.[String(card.tcgplayer.product_id)];
+  const grade = Number(card.grade?.final);
+  if (!entry?.grades || !(grade > 0) || (grade * 2) % 1) return null;
+  const suffix = Number.isInteger(grade) ? String(grade) : `${Math.floor(grade)}_5`;
+  const own = GRADED_SOURCES[card.grading_company];
+  const prefix = own && entry.grades[own + suffix] ? own : 'psa';
+  const sale = entry.grades[prefix + suffix];
+  if (!sale) return null;
+  return {
+    ...sale,
+    label: `${prefix === 'bgs' ? 'BGS' : prefix.toUpperCase()} ${grade}`,
+    own: prefix === own,
+    date: entry.date,
+    brl: ptax ? sale.usd * ptax.venda : null,
+  };
 }
 
 // { usd, brl, date } da carta, ou null quando o TCGPlayer não tem preço para essa versão.

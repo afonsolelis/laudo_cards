@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="css/styles.css?v=15" rel="stylesheet">
+  <link href="css/styles.css?v=16" rel="stylesheet">
 </head>
 
 <body>
@@ -56,8 +56,8 @@
   <script type="module">
     import {
       loadCards, ACTIVE_GRADERS, graderSlug, escapeHtml as e, safeUrl, gradeLabel, PLACEHOLDER_IMG,
-      loadPricing, cardPrice, formatPrice, ptaxLabel,
-    } from './js/common.js?v=15';
+      loadPricing, cardPrice, gradedPrice, formatPrice, ptaxLabel,
+    } from './js/common.js?v=16';
 
     const graderGrid = document.getElementById('graderGrid');
     const collections = document.getElementById('collections');
@@ -163,10 +163,12 @@
         el.innerHTML = price
           ? `${e(formatPrice(price))} <small>TCGPlayer${card.tcgplayer.reference ? ` · ${e(card.tcgplayer.reference)}` : ''}</small>`
           : '<small>Preço indisponível</small>';
+        const sale = pricing && gradedPrice(card, pricing);
+        if (sale) el.insertAdjacentHTML('beforeend', `<small class="product-graded">${sale.own ? '' : 'Comparativo '}${e(sale.label)}: ${e(formatPrice(sale))}</small>`);
       }
       if (pricing) {
         const note = document.getElementById('priceNote');
-        note.textContent = `Preços de mercado do TCGPlayer para a carta sem graduação. ${ptaxLabel(pricing.ptax)}.`;
+        note.textContent = `Preços de mercado do TCGPlayer para a carta sem graduação; preços graduados de vendas no eBay (PSA como comparativo quando não há vendas da graduadora). ${ptaxLabel(pricing.ptax)}.`;
         note.hidden = false;
       }
     } catch (err) {

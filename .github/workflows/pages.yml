@@ -3,7 +3,7 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [ "main" ]
-    paths: [ "site/**", "scripts/update_prices.py", ".github/workflows/pages.yml" ]
+    paths: [ "site/**", "scripts/update_prices.py", "scripts/update_graded.py",".github/workflows/pages.yml" ]
   schedule:
     - cron: "17 22 * * *" # preços do TCGPlayer (o espelho atualiza por volta das 20h UTC)
   workflow_dispatch:
@@ -29,6 +29,12 @@ jobs:
       - name: Atualizar preços
         continue-on-error: true
         run: python3 scripts/update_prices.py
+      # Vendas graduadas (eBay, por nota): só gasta créditos no agendamento ou disparo manual.
+      - name: Atualizar preços graduados
+        continue-on-error: true
+        env:
+          PPT_API_KEY: ${{ secrets.PPT_API_KEY }}
+        run: python3 scripts/update_graded.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
