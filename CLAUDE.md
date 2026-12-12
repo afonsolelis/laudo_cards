@@ -22,3 +22,13 @@ Supabase and the old FastAPI + MongoDB + Railway backend have both been removed.
 
 - Escape every value that comes from `cards.json` with `escapeHtml`, and pass URLs through `safeUrl`.
 - After changing `site/css/styles.css` or `site/js/common.js`, bump its `?v=` in every page.
+
+## Environment values (.env)
+
+`.env` stays out of git. When it is missing on the machine (cloud session, fresh clone), the values live in Afonso's Google Drive: folder `envs`, file `envs.json`. The JSON has an `envs` object where each key is a file path and the value is that file's raw content. Keys for this project and where to write each one, from the repo root:
+
+- `laudo_cards/.env` goes to `.env`
+
+- Fetch it with `download_file_content` from the Google Drive connector, which returns the exact bytes as base64. `read_file_content` is for looking only: it escapes `_`, `#` and `<` as Markdown and corrupts the `.env` if the text is written as is.
+- The files stay out of git, and the values never go into a commit, log, PR or reply.
+- The connector cannot rewrite the content of a file that already exists in Drive. If a value changes, tell Afonso so he updates `envs.json`.
