@@ -5,7 +5,7 @@ Este diretório contém skills customizadas para o Claude Code que automatizam e
 ## 📚 Skills Disponíveis
 
 ### 1. **pericia-template**
-Compatibilidade para o fluxo atual de cadastro de cartas graduadas no MongoDB.
+Compatibilidade para o fluxo atual de cadastro de cartas graduadas em `site/data/cards.json`.
 As instruções canônicas ficam em `.agents/skills/adicionar-carta/`, para uso pelo
 Codex e outros agentes compatíveis com skills de projeto.
 
@@ -16,10 +16,10 @@ Codex e outros agentes compatíveis com skills de projeto.
 
 **O que faz:**
 - Coleta informações da carta
-- Valida os dados contra `backend/models.py`
+- Valida os dados contra o formato de `site/data/cards.json`
 - Confere graduadora e duplicidade de certificado
 - Envia imagens ao Cloudinary quando necessário
-- Insere e verifica o documento no MongoDB
+- Acrescenta e verifica a carta em `site/data/cards.json`
 
 **Arquivos:**
 - `.claude/skills/pericia-template/SKILL.md` - Roteador de compatibilidade
@@ -95,15 +95,15 @@ Define padrões de código HTML limpo e consistente.
 ---
 
 ### 5. **estrutura-paginas**
-Define a apresentação dinâmica da galeria e do laudo em templates Jinja2.
+Define a apresentação da home e do laudo no site estático.
 
 **Quando usar:**
-- Alterar ou revisar `backend/templates/index.html` e `backend/templates/laudo.html`
+- Alterar ou revisar `site/index.html` e `site/laudo.html`
 - Mencionar "layout de laudo" ou "apresentação da carta"
 
 **O que faz:**
-- Mantém um único template para todas as cartas
-- Preserva os campos condicionais do `CardModel`
+- Mantém uma única página de laudo para todas as cartas
+- Preserva os campos condicionais de `cards.json`
 - Garante responsividade e acessibilidade
 - Impede a volta de páginas HTML individuais
 
@@ -153,7 +153,7 @@ As skills são complementares e frequentemente trabalham em conjunto:
 
 ```
 pericia-template (coordena)
-    └── adicionar-carta (valida, envia imagens e persiste no MongoDB)
+    └── adicionar-carta (valida, envia imagens e grava em cards.json)
 
 estrutura-paginas (somente mudanças visuais)
     ├── bootstrap-guidelines (aplica componentes)
@@ -167,8 +167,8 @@ estrutura-paginas (somente mudanças visuais)
 2. **pericia-template** é ativada e coordena:
    - Usa **adicionar-carta** para montar e validar o payload
    - Faz preflight da graduadora e do certificado
-   - Envia as imagens e grava no MongoDB
-3. Resultado: Carta disponível na galeria e em `/laudo/{id}` sem gerar HTML novo
+   - Envia as imagens e grava em `site/data/cards.json`
+3. Resultado: Carta disponível na home e em `laudo.html?id={id}` após o push para `main`, sem gerar HTML novo
 
 ## 📋 Hierarquia de Skills
 
@@ -176,7 +176,7 @@ estrutura-paginas (somente mudanças visuais)
 - `pericia-template` - Roteia pedidos de inclusão
 
 **Nível 2 - Persistência:**
-- `adicionar-carta` - Valida e cadastra a carta no MongoDB
+- `adicionar-carta` - Valida e cadastra a carta em `site/data/cards.json`
 
 **Nível 3 - Estrutura visual:**
 - `estrutura-paginas` - Define layout

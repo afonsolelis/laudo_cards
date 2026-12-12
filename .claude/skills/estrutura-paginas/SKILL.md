@@ -1,70 +1,68 @@
 ---
 name: estrutura-paginas
-description: Mantém a estrutura visual dinâmica da galeria e dos laudos do Laudo Cards. Use ao alterar layout, seções ou apresentação em backend/templates/index.html e backend/templates/laudo.html; não use para cadastrar uma carta.
+description: Mantém a estrutura visual da home e dos laudos do Laudo Cards. Use ao alterar layout, seções ou apresentação em site/index.html e site/laudo.html; não use para cadastrar uma carta.
 ---
 
-# Estrutura visual dinâmica
+# Estrutura visual do site
 
-O projeto usa FastAPI, MongoDB e Jinja2. Todas as cartas compartilham os mesmos
-templates; não existem páginas HTML individuais por carta.
+O site é estático (`site/`, publicado no GitHub Pages), sem backend nem banco de
+dados. As páginas são renderizadas no navegador a partir de
+`site/data/cards.json`; todas as cartas compartilham as mesmas duas páginas e
+não existem páginas HTML individuais por carta.
 
 ## Limite desta skill
 
 - Para adicionar uma carta, use `pericia-template`, que encaminha para a skill
   canônica `.agents/skills/adicionar-carta/SKILL.md`.
-- Para alterar a galeria, edite `backend/templates/index.html`.
-- Para alterar o laudo individual, edite `backend/templates/laudo.html`.
-- Para alterar o cadastro administrativo, edite
-  `backend/templates/admin.html` e confirme o contrato em `backend/models.py`.
+- Para alterar a home, edite `site/index.html`.
+- Para alterar o laudo individual, edite `site/laudo.html`.
+- Estilos ficam em `site/css/styles.css` e os helpers compartilhados em
+  `site/js/common.js`.
 
-Uma alteração visual deve funcionar para todos os documentos válidos, inclusive
-campos opcionais ausentes e registros antigos.
+Uma alteração visual deve funcionar para todas as cartas do acervo, inclusive
+as que têm campos opcionais nulos.
 
 ## Estrutura atual
 
-### Galeria (`index.html`)
+### Home (`index.html`)
 
-- Navegação e acesso ao painel administrativo
-- Hero com total de cartas e graduadoras
-- Busca, filtro por graduadora, ordenação por nota e filtro de troca
-- Grid de cards com imagem frontal, identificação, raridade, nota e graduadora
-- Toggle de disponibilidade para usuários autenticados
-- Footer
+- Cabeçalho com navegação e menu "Graduadoras"
+- Seção "Graduadoras": um card por graduadora; as que não estão em
+  `ACTIVE_GRADERS` aparecem como "Em breve"
+- Uma seção "Coleção <graduadora>" por graduadora publicada, com a grade de
+  cartas (foto, identificação, nota e preço)
+- Nota sobre a origem dos preços e rodapé
 
-### Laudo (`laudo.html`)
+### Laudo (`laudo.html?id=<id>`)
 
-- Navegação e cabeçalho com nome completo e certificado
-- Fotos de frente e verso com ampliação em modal
-- Identificação da carta
-- Dados de aquisição exibidos somente ao usuário autenticado
-- Graduação, certificado e link oficial condicional
-- Links externos condicionais
-- Nota final e subgrades condicionais
-- Observações técnicas e histórico condicionais
-- Acesso de edição somente ao usuário autenticado
+- Cabeçalho, trilha de navegação e nome da carta
+- Galeria com as fotos que existirem e ampliação em `<dialog>`
+- Resumo com nota em destaque, preço do TCGplayer e preço da carta graduada
+- Ficha técnica, certificado e link oficial condicional
+- Links de mercado condicionais
+- Barras das subnotas, observações técnicas e histórico condicionais
 
 ## Regras
 
-- Preserve a sintaxe Jinja2 e acesse somente campos existentes em
-  `backend/models.py` ou documentos legados tratados explicitamente.
+- Escape todo valor vindo de `cards.json` com `escapeHtml` e passe URLs por
+  `safeUrl`.
 - Proteja campos opcionais com condicionais; não renderize botões vazios,
   imagens quebradas ou blocos sem conteúdo.
-- Não exponha `acquisition_price`, controles administrativos ou ações de escrita
-  a visitantes anônimos.
 - Mantenha links externos com `target="_blank"` e
   `rel="noopener noreferrer"`.
 - Mantenha textos alternativos significativos, navegação por teclado e rótulos
   acessíveis.
-- Reuse os tokens e componentes de `backend/static/css/styles.css`; não recoloque
-  o visual estático antigo.
-- Mudanças no schema exigem atualização coordenada do modelo, formulário,
-  payload JavaScript, templates, testes e da referência da skill de cadastro.
+- Reuse os tokens e componentes de `site/css/styles.css` (CSS próprio, sem
+  Bootstrap, fonte Kumbh Sans).
+- Depois de alterar `site/css/styles.css` ou `site/js/common.js`, atualize o
+  `?v=` correspondente em todas as páginas.
+- Mudanças no formato de `cards.json` exigem atualização coordenada das duas
+  páginas, de `scripts/update_prices.py` e da referência da skill de cadastro.
 
 ## Verificação
 
 Ao concluir uma mudança visual:
 
-1. Execute os testes do backend.
-2. Renderize uma carta completa e uma carta com campos opcionais ausentes.
-3. Verifique galeria e laudo em viewport móvel e desktop.
-4. Confirme que a inclusão de cartas continua sendo feita somente no MongoDB.
+1. Sirva o site com `python3 -m http.server -d site 8000`.
+2. Abra uma carta completa e uma carta com campos opcionais nulos.
+3. Verifique home e laudo em viewport móvel e desktop, sem erros no console.

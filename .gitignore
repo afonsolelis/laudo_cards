@@ -55,7 +55,6 @@ venv/
 .venv/
 env/
 ENV/
-backend/venv/
 venv_playwright/
 
 # Scratch de verificação local / screenshots

@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A portfolio of graded Pokémon TCG cards: a **static site** (`site/`) deployed to **GitHub Pages**. There is no backend or database: the collection lives in `site/data/cards.json` and images are hosted on Cloudinary.
 
-Supabase and the old FastAPI + MongoDB + Railway backend have both been removed. Don't bring them back.
+Earlier versions had a backend and a database; both are gone. Don't bring one back: the site stays static.
 
 ## Architecture
 
