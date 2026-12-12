@@ -26,10 +26,21 @@ Earlier versions had a backend and a database; both are gone. Don't bring one ba
 
 ## Environment values (.env)
 
-`.env` stays out of git. When it is missing on the machine (cloud session, fresh clone), the values live in Afonso's Google Drive: folder `envs`, file `envs.json`. The JSON has an `envs` object where each key is a file path and the value is that file's raw content. Keys for this project and where to write each one, from the repo root:
+`.env` stays out of git. The reference copy lives in Afonso's Google Drive: folder `envs`, file `envs.json`. The JSON has an `envs` object where each key is a file path and the value is that file's raw content. Keys for this project and the matching file, from the repo root:
 
-- `laudo_cards/.env` goes to `.env`
+- `laudo_cards/.env` is `.env`
 
-- Fetch it with `download_file_content` from the Google Drive connector, which returns the exact bytes as base64. `read_file_content` is for looking only: it escapes `_`, `#` and `<` as Markdown and corrupts the `.env` if the text is written as is.
-- The files stay out of git, and the values never go into a commit, log, PR or reply.
-- The connector cannot rewrite the content of a file that already exists in Drive. If a value changes, tell Afonso so he updates `envs.json`.
+### Reading
+
+When the file is missing on the machine (cloud session, fresh clone), find `envs.json` through the folder and fetch it with `download_file_content` from the Google Drive connector, which returns the exact bytes as base64. The file id changes on every update; if the folder holds more than one `envs.json`, the most recently modified one is current. `read_file_content` is for looking only: it escapes `_`, `#` and `<` as Markdown and corrupts the `.env` if the text is written as is.
+
+### Updating
+
+Whenever one of these files changes (a variable added, changed or removed, by you or by Afonso during the session), update Drive in the same session, without waiting to be asked:
+
+1. Download the current `envs.json` and compare this project's content with the local file. If Drive has differences that did not come from this session, bring them into the local file instead of overwriting them.
+2. In code, replace only the values of this project's keys with the new content and update `gerado_em`. Keys of other projects stay untouched. Do not retype values by hand.
+3. Upload the result as a new `envs.json` in the same folder, with `create_file` (`contentMimeType` set to `application/json` and `disableConversionToGoogleType` set to `true`). The connector cannot rewrite the content of an existing file, so an update is a new file.
+4. Download the new file and check three things: it is valid JSON, it has every key the old one had, and this project's content matches the local file exactly. Only then send the old one to the trash with `trash_file`. If the check fails, trash the new one, keep the old one and tell Afonso.
+
+The files stay out of git, and the values never go into a commit, log, PR or reply.
