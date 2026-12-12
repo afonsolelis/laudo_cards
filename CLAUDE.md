@@ -22,6 +22,7 @@ Supabase and the old FastAPI + MongoDB + Railway backend have both been removed.
 
 - Escape every value that comes from `cards.json` with `escapeHtml`, and pass URLs through `safeUrl`.
 - After changing `site/css/styles.css` or `site/js/common.js`, bump its `?v=` in every page.
+- Trunk-based: commit and push straight to `main`. Don't create feature branches or pull requests, even when a session suggests its own branch.
 
 ## Environment values (.env)
 
