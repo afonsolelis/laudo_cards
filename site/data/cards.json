@@ -737,8 +737,8 @@
     "certificate_number": "897825463514",
     "grading_year": 2026,
     "cert_link": "https://ars-grading.com/grading/searchNumber?id=897825463514",
-    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1787535206/a91b4ef1-5d3b-40b3-aafa-d33f361802f5_qzm2hs.png",
-    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1787535206/224abff9-7fd1-4195-a08f-60122f0b0400_v2y6ql.png",
+    "image_front_url": "https://s3.afonsolelis.tech/laudo-cards/ars/897825463514-front.png",
+    "image_back_url": "https://s3.afonsolelis.tech/laudo-cards/ars/897825463514-back.png",
     "grade": {
       "edges": null,
       "final": 10,
@@ -5381,6 +5381,54 @@
       "product_id": 676089,
       "sub_type": "Holofoil",
       "reference": "versão em inglês",
+      "note": null
+    }
+  },
+  {
+    "id": "ars-643020693762",
+    "name": "Rosa's Encouragement",
+    "number": "115/080",
+    "full_name": "2026 Pokémon MEGA Expansion Pack Nihil Zero Rosa's Encouragement (メイのはげまし) 115/080 Special Art Rare Japonês",
+    "set_name": "Nihil Zero (M3)",
+    "year": 2026,
+    "rarity": "SAR — Special Art Rare",
+    "pokemon_type": "Treinador — Apoiador",
+    "language": "Japonês (Japanese)",
+    "illustrator_name": "Iori Suzuki",
+    "acquisition_price": null,
+    "added_date": "2026-12-27",
+    "available_for_trade": false,
+    "grading_company": "ARS",
+    "certificate_number": "643020693762",
+    "grading_year": 2026,
+    "cert_link": "https://ars-grading.com/grading/searchNumber?id=643020693762",
+    "image_front_url": "https://s3.afonsolelis.tech/laudo-cards/ars/643020693762-front.jpg",
+    "image_back_url": "https://s3.afonsolelis.tech/laudo-cards/ars/643020693762-back.jpg",
+    "grade": {
+      "edges": null,
+      "final": 10,
+      "corners": null,
+      "surface": null,
+      "centering": null,
+      "description": "Grade 10"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Rosa%27s+Encouragement+115%2F080+ARS+10+Nihil+Zero&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": "https://www.tcgplayer.com/product/674434/pokemon-japan-m3-nihil-zero-rosas-encouragement-115-080",
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "A placa metálica frontal identifica メイのはげまし, ポケモンカードゲーム, 拡張パック ムニキスゼロ / 2026, 115/080 — Special Art Rare; o verso exibe ARS Grade 10 e o nº 643020693762. A ARS não apresenta subnotas neste slab. **Certificado conferido:** o QR do slab aponta para a consulta oficial da ARS, que em 27/12/2026 retornou o registro desse número como Rosa's Encouragement, Expansion Pack Nihil Zero, 2026, 115/080, Special Art Rare. Na mesma data, a população da ARS para a carta era de 250 exemplares graduados: 175 em Grade 10 e 43 em Grade 10+. A placa não informa a data de graduação; 2026 é o ano de lançamento da coleção e, portanto, o da certificação.",
+    "card_history": "Rosa's Encouragement 115/080 (メイのはげまし) é uma Special Art Rare japonesa secreta da expansão Nihil Zero (ムニキスゼロ, M3), lançada em 23 de janeiro de 2026, ilustrada por Iori Suzuki. Carta de Treinador do tipo Apoiador, com marca de regulamentação J: só pode ser usada se você tiver mais cartas de Prêmio restantes do que o oponente, e liga até 2 Energias Básicas da sua pilha de descarte a 1 dos seus Pokémon de Estágio 2. A arte mostra Rosa (Mei), protagonista de Pokémon Black 2 e White 2, com um sorvete em forma de Pikachu entre balões coloridos.",
+    "created_at": "2026-12-27T00:19:39+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 24600,
+      "product_id": 674434,
+      "sub_type": "Holofoil",
+      "reference": null,
       "note": null
     }
   }
