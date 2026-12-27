@@ -785,8 +785,8 @@
     "certificate_number": "D000168278",
     "grading_year": 2025,
     "cert_link": "https://www.youzheng.link/detailnew/43/489/D000168278?r=sale",
-    "image_front_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1782684468/d8b23844-78bf-4d13-ac0c-ae6f51dd79b9_vqsoos.jpg",
-    "image_back_url": "https://res.cloudinary.com/dyhjjms8y/image/upload/v1782684467/c95ff62c-ddb8-4800-a7fa-36569bfad76e_emt6lp.jpg",
+    "image_front_url": "https://s3.afonsolelis.tech/laudo-cards/bctc/D000168278-front.jpg",
+    "image_back_url": "https://s3.afonsolelis.tech/laudo-cards/bctc/D000168278-back.jpg",
     "grade": {
       "edges": 10,
       "final": 9.5,
