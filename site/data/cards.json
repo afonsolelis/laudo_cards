@@ -5479,5 +5479,46 @@
       "reference": null,
       "note": null
     }
+  },
+  {
+    "id": "rpa-8965641503",
+    "name": "Pikachu",
+    "number": "0706/09",
+    "full_name": "2025 Pokémon Gem Pack 1 Pikachu (皮卡丘) 0706/09 Rara Holo Chinês Simplificado",
+    "set_name": "Gem Pack 1",
+    "year": 2025,
+    "rarity": "Rara Holo (Holo Rare - HR)",
+    "pokemon_type": "Lightning (Elétrico)",
+    "language": "Chinês Simplificado (Simplified Chinese)",
+    "illustrator_name": "Yuu Nishida",
+    "acquisition_price": null,
+    "added_date": "2026-12-27",
+    "available_for_trade": false,
+    "grading_company": "RPA",
+    "certificate_number": "8965641503",
+    "grading_year": null,
+    "cert_link": "https://h5.rpa.vin/",
+    "image_front_url": "https://s3.afonsolelis.tech/laudo-cards/rpa/8965641503-front.jpg",
+    "image_back_url": "https://s3.afonsolelis.tech/laudo-cards/rpa/8965641503-back.jpg",
+    "grade": {
+      "edges": 10,
+      "final": 10,
+      "corners": 10,
+      "surface": 10,
+      "centering": 9.5,
+      "description": "Pristine"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pikachu+0706%2F09+Gem+Pack+1+Chinese&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": null,
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "A etiqueta frontal identifica 2025 POKEMON CHN, 皮卡丘, G CBB1C 0706/09, com nota 10 PRISTINE e o certificado nº 8965641503. Subnotas impressas: Centralização 9.5, Cantos 10, Bordas 10 e Superfície 10. O verso traz o selo holográfico RPA e a inscrição \"The only card\". **Certificado não conferido online:** o QR do slab aponta apenas para a página inicial da RPA (h5.rpa.vin), sem um endereço próprio do certificado, de modo que a consulta do número não pôde ser feita por link direto. A etiqueta não informa a data de graduação.",
+    "card_history": "Pikachu 0706/09 (皮卡丘) é uma carta rara holográfica (★) exclusiva em chinês simplificado de Gem Pack 1 (CBB1C), lançada em 2025 e ilustrada por Yuu Nishida. Pokémon Básico do tipo Elétrico, com 70 PS e marca de regulamentação G. O ataque 叫声 (Rosnado) custa 1 energia incolor e reduz em 20 o dano dos ataques do Pokémon Defensor no turno seguinte do oponente; 皮卡伏特 (Pika Bolt) custa 1 Energia Elétrica e 1 incolor e causa 30 de dano. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 1 energia incolor.",
+    "created_at": "2026-12-27T00:42:18+00:00",
+    "tcgplayer": null
   }
 ]
