@@ -5520,5 +5520,101 @@
     "card_history": "Pikachu 0706/09 (皮卡丘) é uma carta rara holográfica (★) exclusiva em chinês simplificado de Gem Pack 1 (CBB1C), lançada em 2025 e ilustrada por Yuu Nishida. Pokémon Básico do tipo Elétrico, com 70 PS e marca de regulamentação G. O ataque 叫声 (Rosnado) custa 1 energia incolor e reduz em 20 o dano dos ataques do Pokémon Defensor no turno seguinte do oponente; 皮卡伏特 (Pika Bolt) custa 1 Energia Elétrica e 1 incolor e causa 30 de dano. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 1 energia incolor.",
     "created_at": "2026-12-27T00:42:18+00:00",
     "tcgplayer": null
+  },
+  {
+    "id": "rpa-8971537642",
+    "name": "Eevee ex",
+    "number": "126/187",
+    "full_name": "2024 Pokémon Scarlet & Violet High Class Pack Terastal Festival ex Eevee ex (イーブイex) 126/187 Double Rare Japonês",
+    "set_name": "Terastal Festival ex (SV8a)",
+    "year": 2024,
+    "rarity": "RR (Double Rare)",
+    "pokemon_type": "Colorless (Incolor)",
+    "language": "Japonês (Japanese)",
+    "illustrator_name": "aky CG Works",
+    "acquisition_price": null,
+    "added_date": "2026-12-27",
+    "available_for_trade": false,
+    "grading_company": "RPA",
+    "certificate_number": "8971537642",
+    "grading_year": null,
+    "cert_link": "https://h5.rpa.vin/",
+    "image_front_url": "https://s3.afonsolelis.tech/laudo-cards/rpa/8971537642-front.jpg",
+    "image_back_url": "https://s3.afonsolelis.tech/laudo-cards/rpa/8971537642-back.jpg",
+    "grade": {
+      "edges": 10,
+      "final": 10,
+      "corners": 10,
+      "surface": 9.5,
+      "centering": 10,
+      "description": "Pristine"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Eevee+ex+126%2F187+Terastal+Festival&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": "https://www.tcgplayer.com/product/602537/pokemon-japan-sv8a-terastal-fest-ex-eevee-ex-126-187",
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "A etiqueta frontal identifica 2024 POKEMON JPN, イーブイ ex, H SV8a 126/187 RR, com nota 10 PRISTINE e o certificado nº 8971537642. Subnotas impressas: Centralização 10, Cantos 10, Bordas 10 e Superfície 9.5. O verso traz o selo holográfico RPA e a inscrição \"The only card\". **Certificado não conferido online:** o QR do slab aponta apenas para a página inicial da RPA (h5.rpa.vin), sem um endereço próprio do certificado, de modo que a consulta do número não pôde ser feita por link direto. A etiqueta não informa a data de graduação.",
+    "card_history": "Eevee ex 126/187 (イーブイex) é uma Double Rare japonesa do High Class Pack Terastal Festival ex (SV8a), lançado em 6 de dezembro de 2024, ilustrada por aky CG Works. Pokémon Básico, Tera, do tipo Incolor, com 200 PS e marca de regulamentação H. A habilidade Rainbow DNA permite que ele evolua para qualquer Pokémon ex que evolua de Eevee, jogado da mão sobre este Pokémon; o ataque Coruscating Quartz custa 1 Energia de Fogo, 1 de Água e 1 Elétrica e causa 200 de dano. Como Pokémon Tera, não recebe dano de ataques enquanto está no Banco. Fraqueza a Lutador ×2, sem resistência e custo de recuo de 1 energia incolor.",
+    "created_at": "2026-12-27T00:43:32+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23909,
+      "product_id": 602537,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
+  },
+  {
+    "id": "rpa-8971537622",
+    "name": "Vaporeon ex",
+    "number": "031/187",
+    "full_name": "2024 Pokémon Scarlet & Violet High Class Pack Terastal Festival ex Vaporeon ex (シャワーズex) 031/187 Double Rare Japonês",
+    "set_name": "Terastal Festival ex (SV8a)",
+    "year": 2024,
+    "rarity": "RR (Double Rare)",
+    "pokemon_type": "Water (Água)",
+    "language": "Japonês (Japanese)",
+    "illustrator_name": "5ban Graphics",
+    "acquisition_price": null,
+    "added_date": "2026-12-27",
+    "available_for_trade": false,
+    "grading_company": "RPA",
+    "certificate_number": "8971537622",
+    "grading_year": null,
+    "cert_link": "https://h5.rpa.vin/",
+    "image_front_url": "https://s3.afonsolelis.tech/laudo-cards/rpa/8971537622-front.jpg",
+    "image_back_url": "https://s3.afonsolelis.tech/laudo-cards/rpa/8971537622-back.jpg",
+    "grade": {
+      "edges": 10,
+      "final": 10,
+      "corners": 10,
+      "surface": 10,
+      "centering": 9.5,
+      "description": "Pristine"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Vaporeon+ex+031%2F187+Terastal+Festival&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": "https://www.tcgplayer.com/product/602371/pokemon-japan-sv8a-terastal-fest-ex-vaporeon-ex-031-187",
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "A etiqueta frontal identifica 2024 POKEMON JPN, シャワーズ ex, H SV8a 031/187 RR, com nota 10 PRISTINE e o certificado nº 8971537622. Subnotas impressas: Centralização 9.5, Cantos 10, Bordas 10 e Superfície 10. O verso traz o selo holográfico RPA e a inscrição \"The only card\". **Certificado não conferido online:** o QR do slab aponta apenas para a página inicial da RPA (h5.rpa.vin), sem um endereço próprio do certificado, de modo que a consulta do número não pôde ser feita por link direto. A etiqueta não informa a data de graduação.",
+    "card_history": "Vaporeon ex 031/187 (シャワーズex) é uma Double Rare japonesa do High Class Pack Terastal Festival ex (SV8a), lançado em 6 de dezembro de 2024, ilustrada por 5ban Graphics. Pokémon Estágio 1, Tera, do tipo Água, com 280 PS e marca de regulamentação H, que evolui de Eevee. Severe Squall custa 1 Energia de Água e 1 incolor e causa 60 de dano a cada Pokémon ex do oponente, sem aplicar Fraqueza ou Resistência; Aquamarine custa 1 Energia de Fogo, 1 de Água e 1 Elétrica, causa 280 e impede Vaporeon ex de atacar no turno seguinte. Como Pokémon Tera, não recebe dano de ataques enquanto está no Banco. Fraqueza a Elétrico ×2, sem resistência e custo de recuo de 2 energias incolores.",
+    "created_at": "2026-12-27T00:44:01+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 23909,
+      "product_id": 602371,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   }
 ]
