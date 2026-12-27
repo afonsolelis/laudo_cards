@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="css/styles.css?v=17" rel="stylesheet">
+  <link href="css/styles.css?v=18" rel="stylesheet">
 </head>
 
 <body>
@@ -30,6 +30,29 @@
   </header>
 
   <main id="main">
+    <section class="totals" id="totals" aria-labelledby="totalsTitle" hidden>
+      <div class="container">
+        <div class="totals-head">
+          <h2 id="totalsTitle">Valor do acervo</h2>
+          <label class="totals-filter">Graduadora
+            <select id="totalsFilter"></select>
+          </label>
+        </div>
+        <div class="totals-grid">
+          <div class="total">
+            <span class="total-label">Sem graduação (raw)</span>
+            <strong class="total-value" id="totalRaw"></strong>
+            <small id="totalRawNote"></small>
+          </div>
+          <div class="total">
+            <span class="total-label">Referência PSA na mesma nota</span>
+            <strong class="total-value" id="totalPsa"></strong>
+            <small id="totalPsaNote"></small>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="graduadoras" aria-labelledby="graduadorasTitle">
       <div class="container">
         <div class="section-head">
@@ -56,8 +79,8 @@
   <script type="module">
     import {
       loadCards, ACTIVE_GRADERS, graderSlug, escapeHtml as e, safeUrl, gradeLabel, PLACEHOLDER_IMG,
-      loadPricing, cardPrice, gradedPrice, formatPrice, ptaxLabel,
-    } from './js/common.js?v=23';
+      loadPricing, cardPrice, gradedPrice, psaReference, formatPrice, ptaxLabel,
+    } from './js/common.js?v=25';
 
     const graderGrid = document.getElementById('graderGrid');
     const collections = document.getElementById('collections');
@@ -137,6 +160,35 @@
 
       // Painel de graduadoras: #<graduadora> mostra só a coleção dela; sem hash (ou #graduadoras) mostra todas.
       const sections = [...collections.querySelectorAll('.grader-collection')];
+
+      // Soma dos valores do acervo (ou da graduadora filtrada): raw no TCGPlayer e referência PSA.
+      const totalsFilter = document.getElementById('totalsFilter');
+      const shown = ACTIVE_GRADERS.filter((name) => groups.has(name));
+      totalsFilter.innerHTML = '<option value="">Todas</option>'
+        + shown.map((name) => `<option value="${e(graderSlug(name))}">${e(name)}</option>`).join('');
+      let values = null;
+      function renderTotals(slug) {
+        totalsFilter.value = slug;
+        if (!values) return;
+        const list = values.filter((v) => !slug || v.slug === slug);
+        const sum = (key) => {
+          const found = list.filter((v) => v[key]);
+          const usd = found.reduce((acc, v) => acc + v[key].usd, 0);
+          const brl = found.every((v) => v[key].brl != null) ? found.reduce((acc, v) => acc + v[key].brl, 0) : null;
+          return { n: found.length, text: found.length ? formatPrice({ usd, brl }) : 'Sem dados' };
+        };
+        const raw = sum('raw'), psa = sum('psa');
+        const cover = (n) => `${n} de ${list.length} ${list.length === 1 ? 'carta' : 'cartas'} com preço`;
+        document.getElementById('totalRaw').textContent = raw.text;
+        document.getElementById('totalRawNote').textContent = `${cover(raw.n)} no TCGPlayer`;
+        document.getElementById('totalPsa').textContent = psa.text;
+        document.getElementById('totalPsaNote').textContent = `${cover(psa.n)} de venda PSA no eBay`;
+        document.getElementById('totals').hidden = false;
+      }
+      totalsFilter.addEventListener('change', () => {
+        history.replaceState(null, '', totalsFilter.value ? `#${totalsFilter.value}` : location.pathname + location.search);
+        applyFilter(false);
+      });
       function applyFilter(scroll) {
         const slug = decodeURIComponent(location.hash.slice(1));
         const active = sections.find((sec) => sec.id === slug);
@@ -148,6 +200,7 @@
           if (active && link.dataset.slug === slug) link.setAttribute('aria-current', 'true');
           else link.removeAttribute('aria-current');
         }
+        renderTotals(active ? active.id : '');
         if (scroll && active) active.scrollIntoView();
       }
       window.addEventListener('hashchange', () => applyFilter(true));
@@ -167,6 +220,10 @@
         if (sale) el.insertAdjacentHTML('beforeend', `<small class="product-graded">${sale.own ? '' : 'Comparativo '}${e(sale.label)}: ${e(formatPrice(sale))}</small>`);
       }
       if (pricing) {
+        values = cards.filter((card) => ACTIVE_GRADERS.includes(card.grading_company)).map((card) => ({
+          slug: graderSlug(card.grading_company), raw: cardPrice(card, pricing), psa: psaReference(card, pricing),
+        }));
+        applyFilter(false);
         const note = document.getElementById('priceNote');
         note.textContent = `Preços de mercado do TCGPlayer para a carta sem graduação; preços graduados de vendas no eBay (PSA como comparativo quando não há vendas da graduadora). ${ptaxLabel(pricing.ptax)}.`;
         note.hidden = false;

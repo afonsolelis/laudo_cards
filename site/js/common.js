@@ -4,7 +4,7 @@
 export const PLACEHOLDER_IMG = 'img/placeholder.svg';
 
 // Graduadoras já publicadas no site. As demais aparecem como "Em breve".
-export const ACTIVE_GRADERS = ['GRADD', 'GBA Grading', 'AGS', 'CAPY', 'BRA', 'OCD', 'CGC', 'PSA', 'ARS', 'Beckett', 'BCTC', 'ACE', 'RPA', 'Manafix'];
+export const ACTIVE_GRADERS = ['GRADD', 'GBA Grading', 'AGS', 'CAPY', 'BRA', 'OCD', 'CGC', 'PSA', 'ARS', 'Beckett', 'BCTC', 'ACE', 'RPA', 'Manafix', 'PCG'];
 
 let cardsPromise;
 
@@ -136,6 +136,13 @@ export function gradedPrice(card, { graded, ptax }) {
     date: entry.date,
     brl: ptax ? sale.usd * ptax.venda : null,
   };
+}
+
+// Venda da PSA na mesma nota, como referência para qualquer graduadora: { usd, brl, n } ou null.
+export function psaReference(card, { graded, ptax }) {
+  const found = gradedEntry(card, graded);
+  const sale = found?.entry.grades[`psa${found.suffix}`];
+  return sale ? { ...sale, brl: ptax ? sale.usd * ptax.venda : null } : null;
 }
 
 // { usd, brl, date } da carta, ou null quando o TCGPlayer não tem preço para essa versão.

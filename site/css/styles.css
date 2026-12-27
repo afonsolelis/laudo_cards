@@ -419,3 +419,16 @@ a.grader-card:hover .grader-thumb { transform: rotate(4deg) translateY(-4px); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Valor do acervo (home) */
+.totals { background: var(--soft); border-bottom: 1px solid var(--line); padding: 28px 0; }
+.totals-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.totals-head h2 { font-size: 20px; }
+.totals-filter { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--muted); }
+.totals-filter select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 12px; }
+.totals-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.total { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; }
+.total-label { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.total-value { font-size: clamp(20px, 2.4vw, 26px); font-weight: 700; }
+.total small { font-size: 13px; color: var(--muted); }
+@media (max-width: 640px) { .totals-grid { grid-template-columns: 1fr; } }
