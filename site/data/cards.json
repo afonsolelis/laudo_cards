@@ -5431,5 +5431,53 @@
       "reference": null,
       "note": null
     }
+  },
+  {
+    "id": "rpa-8965641499",
+    "name": "Armarouge",
+    "number": "083/081",
+    "full_name": "2026 Pokémon MEGA Expansion Pack Abyss Eye Armarouge (グレンアルマ) 083/081 Art Rare Japonês",
+    "set_name": "Abyss Eye (M5)",
+    "year": 2026,
+    "rarity": "Ilustração Rara (Art Rare - AR)",
+    "pokemon_type": "Fire (Fogo)",
+    "language": "Japonês (Japanese)",
+    "illustrator_name": "Iwamoto05",
+    "acquisition_price": null,
+    "added_date": "2026-12-27",
+    "available_for_trade": false,
+    "grading_company": "RPA",
+    "certificate_number": "8965641499",
+    "grading_year": 2026,
+    "cert_link": "https://h5.rpa.vin/",
+    "image_front_url": "https://s3.afonsolelis.tech/laudo-cards/rpa/8965641499-front.jpg",
+    "image_back_url": "https://s3.afonsolelis.tech/laudo-cards/rpa/8965641499-back.jpg",
+    "grade": {
+      "edges": 10,
+      "final": 10,
+      "corners": 10,
+      "surface": 10,
+      "centering": 9.5,
+      "description": "Pristine"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Armarouge+083%2F081+AR+Abyss+Eye&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": "https://www.tcgplayer.com/product/695063/pokemon-japan-m5-abyss-eye-armarouge-083-081",
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "A etiqueta frontal identifica 2026 POKEMON JPN, グレンアルマ, J M5 083/081 AR, com nota 10 PRISTINE e o certificado nº 8965641499. Subnotas impressas: Centralização 9.5, Cantos 10, Bordas 10 e Superfície 10. O verso traz o selo holográfico RPA e a inscrição \"The only card\". **Certificado não conferido online:** o QR do slab aponta apenas para a página inicial da RPA (h5.rpa.vin), sem um endereço próprio do certificado, de modo que a consulta do número não pôde ser feita por link direto. A etiqueta não informa a data de graduação; 2026 é o ano de lançamento da coleção e, portanto, o da certificação.",
+    "card_history": "Armarouge 083/081 (グレンアルマ) é uma Art Rare japonesa secreta da expansão Abyss Eye (M5), lançada em 22 de maio de 2026, ilustrada por Iwamoto05. Pokémon Estágio 1 do tipo Fogo, com 140 PS e marca de regulamentação J, que evolui de Charcadet. O ataque Flame Legion custa 1 Energia de Fogo e causa 40 de dano mais 40 para cada Pokémon no seu Banco que tenha alguma Energia de Fogo ligada. Fraqueza a Água ×2, sem resistência e custo de recuo de 2 energias incolores.",
+    "created_at": "2026-12-27T00:41:04+00:00",
+    "tcgplayer": {
+      "category_id": 85,
+      "group_id": 24711,
+      "product_id": 695063,
+      "sub_type": "Holofoil",
+      "reference": null,
+      "note": null
+    }
   }
 ]
