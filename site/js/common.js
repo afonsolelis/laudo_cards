@@ -4,7 +4,7 @@
 export const PLACEHOLDER_IMG = 'img/placeholder.svg';
 
 // Graduadoras já publicadas no site. As demais aparecem como "Em breve".
-export const ACTIVE_GRADERS = ['GRADD', 'GBA Grading', 'AGS', 'CAPY', 'BRA', 'OCD', 'CGC', 'PSA', 'ARS', 'Beckett', 'BCTC', 'ACE'];
+export const ACTIVE_GRADERS = ['GRADD', 'GBA Grading', 'AGS', 'CAPY', 'BRA', 'OCD', 'CGC', 'PSA', 'ARS', 'Beckett', 'BCTC', 'ACE', 'RPA'];
 
 let cardsPromise;
 
