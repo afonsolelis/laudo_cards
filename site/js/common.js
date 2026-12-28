@@ -155,14 +155,14 @@ export function cardPrice(card, { prices, ptax }) {
   return { ...price, brl: ptax ? price.usd * ptax.venda : null };
 }
 
-// Preço da Liga Pokémon em reais, consultado manualmente (data/liga.json):
-// { brl, min, max, basis: 'vendas' | 'anuncios', date } ou null.
+// Preço da Liga Pokémon em reais, consultado manualmente (data/liga.json): mediana das últimas
+// vendas na conservação equivalente à nota. { brl, min, max, n, condition, last_sale, date } ou null.
 export function ligaPrice(card, { liga }) {
   return liga?.[card.id] ?? null;
 }
 
-export function ligaBasis({ basis }) {
-  return basis === 'vendas' ? 'média de vendas em 3 meses' : 'média dos anúncios';
+export function ligaBasis({ n, condition }) {
+  return `mediana de ${n} vendas ${condition}`;
 }
 
 export function formatPrice({ usd, brl }) {
