@@ -6438,5 +6438,53 @@
       "reference": null,
       "note": null
     }
+  },
+  {
+    "id": "ags-01275004",
+    "name": "Mew VMAX",
+    "number": "114/264",
+    "full_name": "2026 Pokémon Celebração de 30 Anos Coleção Clássica Mew VMAX 114/264 Full Art Português",
+    "set_name": "Celebração de 30 Anos – Coleção Clássica",
+    "year": 2026,
+    "rarity": "Ultra Rara Arte Completa (Ultra Rare Full Art - FA) – reimpressão da Coleção Clássica",
+    "pokemon_type": "Psychic (Psíquico)",
+    "language": "Português (Portuguese)",
+    "illustrator_name": "5ban Graphics",
+    "acquisition_price": null,
+    "added_date": "2026-12-28",
+    "available_for_trade": false,
+    "grading_company": "AGS",
+    "certificate_number": "01275004",
+    "grading_year": 2026,
+    "cert_link": "https://agscard.com/feed/01275004/view",
+    "image_front_url": "https://s3.afonsolelis.tech/laudo-cards/ags/01275004-front.jpg",
+    "image_back_url": "https://s3.afonsolelis.tech/laudo-cards/ags/01275004-back.jpg",
+    "grade": {
+      "edges": null,
+      "final": 7.5,
+      "corners": null,
+      "surface": null,
+      "centering": null,
+      "description": "NM+"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Mew+VMAX+114%2F264+30th+Celebration+Classic+Collection&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": "https://www.tcgplayer.com/product/716207/pokemon-me-30th-celebration-classic-collection-mew-vmax",
+      "liga_pokemon": null,
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "A etiqueta da AGS identifica 2026 POKEMON PT. MEGA, FA/MEW VMAX, 30 ANOS - COLEÇÃO CLÁSSICA, #114, com nota 7.5 (NM+) e o certificado nº 01275004. A AGS (RoboGrading) não publica notas por componente no relatório público, apenas as digitalizações forenses de centralização, superfície, bordas e cantos.\n\nO relatório da AGS, consultado em 28/12/2026, confirma o certificado: Mew VMAX, Celebração de 30 Anos, 2026, nota 7.5. Pop report da AGS: 8 exemplares graduados (3 com 10, 4 com 9,5 e 1 com 7,5, este).",
+    "card_history": "Mew VMAX 114/264 é uma reimpressão em português, na Coleção Clássica da Celebração de 30 Anos (2026), da carta original de Espada e Escudo — Golpe Fusão, com o logotipo de 30 anos e marca de regulamentação E, ilustrada por 5ban Graphics. Pokémon VMAX Golpe Fusão do tipo Psíquico, com 310 PS, que evolui de Mew V. O ataque Golpe Fusão Cruzado custa 2 energias incolores e usa 1 dos ataques dos seus Pokémon Golpe Fusão no Banco. O ataque Milagre Max custa 2 energias Psíquicas e causa 130 de dano, sem ser afetado por efeitos no Pokémon Ativo do oponente. Fraqueza a Escuridão ×2, resistência a Lutador −30 e sem custo de recuo. Por ser um Pokémon VMAX, o oponente pega 3 cartas de Prêmio quando ele é nocauteado.",
+    "created_at": "2026-12-28T20:33:19+00:00",
+    "tcgplayer": {
+      "category_id": 3,
+      "group_id": 24837,
+      "product_id": 716207,
+      "sub_type": "Holofoil",
+      "reference": "versão em inglês",
+      "note": null
+    }
   }
 ]
