@@ -161,6 +161,11 @@ export function ligaPrice(card, { liga }) {
   return liga?.[card.id] ?? null;
 }
 
+// Data (ISO) da consulta mais recente à Liga, ou null.
+export function ligaDate({ liga }) {
+  return Object.values(liga ?? {}).map((price) => price.date).sort().at(-1) ?? null;
+}
+
 export function ligaBasis({ n, condition }) {
   return `mediana de ${n} vendas ${condition}`;
 }
