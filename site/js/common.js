@@ -167,7 +167,7 @@ export function ligaDate({ liga }) {
 }
 
 export function ligaBasis({ n, condition }) {
-  return `mediana de ${n} vendas ${condition}`;
+  return n === 1 ? `1 venda ${condition}` : `mediana de ${n} vendas ${condition}`;
 }
 
 export function formatPrice({ usd, brl }) {

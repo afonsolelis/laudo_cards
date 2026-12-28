@@ -984,7 +984,7 @@
       "ebay": null,
       "myp_cards": "https://mypcards.com/pokemon/produto/294383/ivysaur",
       "tcg_player": "https://www.tcgplayer.com/product/654473/pokemon-me01-mega-evolution-ivysaur-134-132",
-      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards%2Fcard&card=Ivysaur%28134%2F132%29",
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Ivysaur%20(134/132)",
       "price_charting": "https://www.pricecharting.com/pt/game/pokemon-mega-evolution/ivysaur-134"
     },
     "history_markdown": null,
@@ -1032,7 +1032,7 @@
       "ebay": null,
       "myp_cards": "https://mypcards.com/pokemon/produto/294426/mega-venusaur-ex",
       "tcg_player": "https://www.tcgplayer.com/product/654516/pokemon-me01-mega-evolution-mega-venusaur-ex-177-132",
-      "liga_pokemon": "https://ligapokemon.com.br/?card=Mega+Venusaur+ex+%28177%2F132%29&ed=MEG&num=177&view=cards%2Fcard",
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Mega%20Venusaur%20ex%20(177/132)",
       "price_charting": "https://www.pricecharting.com/pt/game/pokemon-mega-evolution/mega-venusaur-ex-177"
     },
     "history_markdown": null,
@@ -1128,7 +1128,7 @@
       "ebay": null,
       "myp_cards": "https://mypcards.com/pokemon/produto/294382/bulbasaur",
       "tcg_player": "https://www.tcgplayer.com/product/654472",
-      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards%2Fcard&card=Bulbasaur%28133%2F132%29",
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Bulbasaur%20(133/132)",
       "price_charting": "https://www.pricecharting.com/pt/game/pokemon-mega-evolution/bulbasaur-133"
     },
     "history_markdown": null,
@@ -1176,7 +1176,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/589024/pokemon-japan-sv-venusaur-charizard-and-blastoise-special-deck-set-bulbasaur-050-049",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Bulbasaur%20(050/049)",
       "price_charting": "https://www.pricecharting.com/pt/game/pokemon-japanese-svg-special-set/bulbasaur-50"
     },
     "history_markdown": null,
@@ -1224,7 +1224,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/589028/pokemon-japan-sv-venusaur-charizard-and-blastoise-special-deck-set-charmander-051-049",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Charmander%20(051/049)",
       "price_charting": "https://www.pricecharting.com/pt/game/pokemon-japanese-svg-special-set/charmander-51"
     },
     "history_markdown": null,
@@ -1320,7 +1320,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Jolteon+ex+153%2F131+Prismatic+Evolutions+Grade+9&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": "https://mypcards.com/pokemon/produto/260459/jolteon-ex",
       "tcg_player": "https://www.tcgplayer.com/product/610508/pokemon-sv-prismatic-evolutions-jolteon-ex-153-131",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Jolteon%20ex%20(153/131)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/jolteon-ex-153"
     },
     "history_markdown": null,
@@ -1464,7 +1464,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/589059/pokemon-japan-sv-venusaur-charizard-and-blastoise-special-deck-set-squirtle-052-049",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Squirtle%20(052/049)",
       "price_charting": "https://www.pricecharting.com/pt/game/pokemon-japanese-svg-special-set/squirtle-52"
     },
     "history_markdown": null,
@@ -1512,7 +1512,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Sylveon+ex+156%2F131+Prismatic+Evolutions+Grade+9&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": "https://mypcards.com/pokemon/produto/260462/sylveon-ex",
       "tcg_player": "https://www.tcgplayer.com/product/610511/pokemon-sv-prismatic-evolutions-sylveon-ex-156-131",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Sylveon%20ex%20(156/131)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/sylveon-ex-156"
     },
     "history_markdown": null,
@@ -1560,7 +1560,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Vaporeon+ex+149%2F131+Prismatic+Evolutions+Grade+9&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": "https://mypcards.com/pokemon/produto/260455/vaporeon-ex",
       "tcg_player": "https://www.tcgplayer.com/product/610504/pokemon-sv-prismatic-evolutions-vaporeon-ex-149-131",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Vaporeon%20ex%20(149/131)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/vaporeon-ex-149"
     },
     "history_markdown": null,
@@ -1608,7 +1608,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Flareon+ex+146%2F131+Prismatic+Evolutions+Grade+8&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": "https://mypcards.com/pokemon/produto/260452/flareon-ex",
       "tcg_player": "https://www.tcgplayer.com/product/610501/pokemon-sv-prismatic-evolutions-flareon-ex-146-131",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Flareon%20ex%20(146/131)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/flareon-ex-146"
     },
     "history_markdown": null,
@@ -1656,7 +1656,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/695062",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Armarouge%20(011/081)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -1704,7 +1704,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/695063",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Armarouge%20(083/081)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -1800,7 +1800,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/704874",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Morpeko%20ex%20(117/084)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -1848,7 +1848,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/716928",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Sylveon%20ex%20(130/103)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -1896,7 +1896,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/200351",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Charizard%20%26%20Braixen-GX%20(22/236)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -1944,7 +1944,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/285396",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Charizard-VSTAR%20(SWSH262/71)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -1992,7 +1992,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/610590",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Eevee%20(074/131)",
       "price_charting": null
     },
     "history_markdown": "Variante **Poké Ball Foil** em português da coleção *Evoluções Prismáticas*, lançada em 17 de janeiro de 2025.",
@@ -2088,7 +2088,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/665899",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Mega%20Diancie%20ex%20(227/193)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -2225,7 +2225,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/478136",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Snorlax%20(109/159)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -2410,7 +2410,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/285396",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Charizard-VSTAR%20(SWSH262/71)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -2499,7 +2499,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/610691",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Eevee%20(074/131)",
       "price_charting": null
     },
     "history_markdown": "Variante **Master Ball Foil** em português da coleção *Evoluções Prismáticas*, lançada em 17 de janeiro de 2025.",
@@ -2643,7 +2643,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": null,
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Morpeko%20(Illustrated%20Full%20Arts)%20(1407-07/136)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -2684,7 +2684,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Sprigatito+0109%2F09+Gem+Pack+1+Chinese+GRADD+8&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": "https://mypcards.com/pokemon/produto/293643/sprigatito-special-illustration-rare",
       "tcg_player": null,
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Sprigatito%20(Special%20Illustration%20Rare)%20(0109-09/115)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-chinese-gem-pack/sprigatito-horizons-full-art-109"
     },
     "history_markdown": null,
@@ -2725,7 +2725,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/550264",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Perrin%20(220/167)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -2773,7 +2773,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Rosa+236%2F236+Cosmic+Eclipse+Grade+7&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": "https://mypcards.com/pokemon/produto/96030/rose",
       "tcg_player": "https://www.tcgplayer.com/product/201651/pokemon-sm-cosmic-eclipse-rosa-full-art",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Rosa%20(236/236)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-cosmic-eclipse/rosa-236"
     },
     "history_markdown": null,
@@ -2821,7 +2821,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/216699",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Dedenne-GX%20(195a/214)",
       "price_charting": null
     },
     "history_markdown": "Carta em português da coleção **Elos Inquebráveis** (*Unbroken Bonds*), lançada originalmente em 3 de maio de 2019.",
@@ -2869,7 +2869,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/178958",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Ralts%20(139/214)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -3013,7 +3013,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/610499",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Leafeon%20ex%20(144/131)",
       "price_charting": null
     },
     "history_markdown": "Carta **Special Illustration Rare** da coleção *Prismatic Evolutions*, lançada em 2025.",
@@ -3061,7 +3061,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pikachu+Zekrom+GX+33%2F181+Team+Up",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/183804",
-      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Pikachu%20%26%20Zekrom-GX%20(33%2F181)",
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Pikachu%20%26%20Zekrom-GX%20(33/181)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-team-up/pikachu-%26-zekrom-gx-33"
     },
     "history_markdown": null,
@@ -3109,7 +3109,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Reshiram+Charizard+GX+20%2F214+Unbroken+Bonds",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/188409/pokemon-sm-unbroken-bonds-reshiram-and-charizard-gx",
-      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Reshiram%20%26%20Charizard-GX%20(20%2F214)",
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Reshiram%20%26%20Charizard-GX%20(20/214)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-unbroken-bonds/reshiram-%26-charizard-gx-20"
     },
     "history_markdown": null,
@@ -3157,7 +3157,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/451834",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Lugia-V%20(186/195)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-silver-tempest/lugia-v-186"
     },
     "history_markdown": "Carta alternativa **Ultra Rare** da coleção *Silver Tempest*, lançada em 11 de novembro de 2022.",
@@ -3205,7 +3205,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/610758",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Eevee%20(173/%E2%88%9E)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -3294,7 +3294,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/201250/pokemon-sm-cosmic-eclipse-solgaleo-and-lunala-gx-full-art",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Solgaleo%20%26%20Lunala-GX%20(216/236)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-cosmic-eclipse/solgaleo-lunala-gx-216"
     },
     "history_markdown": null,
@@ -3342,7 +3342,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/478090/pokemon-crown-zenith-charizard-v",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Charizard-V%20(018/159)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-crown-zenith/charizard-v-18"
     },
     "history_markdown": null,
@@ -3438,7 +3438,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pikachu+ex+238%2F191+Surging+Sparks+Grade+8&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": "https://mypcards.com/pokemon/produto/253484/pikachu-ex",
       "tcg_player": "https://www.tcgplayer.com/product/590027/pokemon-sv08-surging-sparks-pikachu-ex---238-191",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Pikachu%20ex%20(238/191)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-surging-sparks/pikachu-ex-238"
     },
     "history_markdown": null,
@@ -3486,7 +3486,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Charizard+ex+223%2F197+Obsidian+Flames",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/509980",
-      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Charizard%20ex%20(223%2F197)",
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Charizard%20ex%20(223/197)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-obsidian-flames/charizard-ex-223"
     },
     "history_markdown": null,
@@ -3534,7 +3534,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/108589",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Ancient%20Mew%20(IP/%E2%88%9E)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -3678,7 +3678,7 @@
       "ebay": null,
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/42354/pokemon-base-set-raichu",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Raichu%20(14/102)",
       "price_charting": "https://www.pricecharting.com/game/pokemon-base-set/raichu-14"
     },
     "history_markdown": null,
@@ -3767,7 +3767,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Crobat+G+47%2F127+30th+Celebration&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/716191",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Crobat%20G%20(047/30)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -3815,7 +3815,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pikachu+ex+276%2F217+Ascended+Heroes&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/676088",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Pikachu%20ex%20(276/217)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -3863,7 +3863,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Sylveon+ex+153%2F128+30th+Celebration&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/716231",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Sylveon%20ex%20(153/128)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -3911,7 +3911,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Lapras+131%2F128+30th+Celebration&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/696683",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Lapras%20(131/128)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -3959,7 +3959,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Kangaskhan+204%2F182+Destined+Rivals&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/633004",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Kangaskhan%20(204/182)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -5368,7 +5368,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Armarouge+083%2F081+AR+Abyss+Eye&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/695063/pokemon-japan-m5-abyss-eye-armarouge-083-081",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Armarouge%20(083/081)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -5416,7 +5416,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pikachu+0706%2F09+Gem+Pack+1+Chinese&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": null,
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Pikachu%20(Shiny)%20(0706-09/115)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -5889,7 +5889,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pidgeotto+208%2F197+Obsidian+Flames&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/509956/pokemon-sv03-obsidian-flames-pidgeotto-208-197",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Pidgeotto%20(208/197)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -5937,7 +5937,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Archaludon+ex+241%2F191+Surging+Sparks&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/589869/pokemon-sv08-surging-sparks-archaludon-ex-241-191",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Archaludon%20ex%20(241/191)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -5985,7 +5985,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Eevee+51%2F64+Jungle&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": "https://www.tcgplayer.com/product/45154/pokemon-jungle-eevee",
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Eevee%20(51/64)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -6115,7 +6115,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Mew+ex+185%2F151+151C+Chinese&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": null,
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Mew%20ex%20(185C/151)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -6252,7 +6252,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Fuecoco+Gem+Pack+Vol+1+Chinese&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": null,
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Fuecoco%20(Illustration%20Rare)%20(0308-09/115)",
       "price_charting": null
     },
     "history_markdown": null,
@@ -6382,7 +6382,7 @@
       "ebay": "https://www.ebay.com/sch/i.html?_nkw=Alakazam+ex+189%2F151+151C+Chinese&_sacat=0&LH_Complete=1&LH_Sold=1",
       "myp_cards": null,
       "tcg_player": null,
-      "liga_pokemon": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Alakazam%20ex%20(189C/151)",
       "price_charting": null
     },
     "history_markdown": null,
