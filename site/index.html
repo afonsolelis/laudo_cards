@@ -80,7 +80,8 @@
     import {
       loadCards, ACTIVE_GRADERS, graderSlug, escapeHtml as e, safeUrl, gradeLabel, PLACEHOLDER_IMG,
       loadPricing, cardPrice, gradedPrice, psaReference, formatPrice, ptaxLabel,
-    } from './js/common.js?v=25';
+      ligaPrice, ligaBasis, formatBRL,
+    } from './js/common.js?v=26';
 
     const graderGrid = document.getElementById('graderGrid');
     const collections = document.getElementById('collections');
@@ -211,11 +212,18 @@
       const byId = new Map(cards.map((card) => [card.id, card]));
       for (const el of collections.querySelectorAll('.product-price')) {
         const card = byId.get(el.dataset.card);
-        if (!card.tcgplayer) continue;
+        const liga = pricing && ligaPrice(card, pricing);
+        if (!card.tcgplayer && !liga) continue;
         const price = pricing && cardPrice(card, pricing);
-        el.innerHTML = price
-          ? `${e(formatPrice(price))} <small>TCGPlayer${card.tcgplayer.reference ? ` · ${e(card.tcgplayer.reference)}` : ''}</small>`
-          : '<small>Preço indisponível</small>';
+        const reference = card.tcgplayer?.reference ? ` · ${e(card.tcgplayer.reference)}` : '';
+        if (liga) {
+          el.innerHTML = `R$ ${e(formatBRL(liga.brl))} <small>Liga Pokémon · ${e(ligaBasis(liga))}</small>`
+            + (price ? `<small>TCGPlayer${reference}: ${e(formatPrice(price))}</small>` : '');
+        } else {
+          el.innerHTML = price
+            ? `${e(formatPrice(price))} <small>TCGPlayer${reference}</small>`
+            : '<small>Preço indisponível</small>';
+        }
         const sale = pricing && gradedPrice(card, pricing);
         if (sale) el.insertAdjacentHTML('beforeend', `<small class="product-graded">${sale.own ? '' : 'Comparativo '}${e(sale.label)}: ${e(formatPrice(sale))}</small>`);
       }
@@ -225,7 +233,7 @@
         }));
         applyFilter(false);
         const note = document.getElementById('priceNote');
-        note.textContent = `Preços de mercado do TCGPlayer para a carta sem graduação; preços graduados de vendas no eBay (PSA como comparativo quando não há vendas da graduadora). ${ptaxLabel(pricing.ptax)}.`;
+        note.textContent = `Preços da carta sem graduação: Liga Pokémon quando consultada, com o TCGPlayer como referência; preços graduados de vendas no eBay (PSA como comparativo quando não há vendas da graduadora). ${ptaxLabel(pricing.ptax)}.`;
         note.hidden = false;
       }
     } catch (err) {

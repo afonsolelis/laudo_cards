@@ -84,8 +84,11 @@ export function loadPricing() {
     fetch('data/graded.json', { cache: 'no-cache' })
       .then((res) => (res.ok ? res.json() : {}))
       .catch((err) => { console.warn(err); return {}; }),
-  ]).then(([data, ptax, graded]) => ({
-    prices: data.prices, ptax: ptax ?? data.ptax, graded: graded.products ?? {},
+    fetch('data/liga.json', { cache: 'no-cache' })
+      .then((res) => (res.ok ? res.json() : {}))
+      .catch((err) => { console.warn(err); return {}; }),
+  ]).then(([data, ptax, graded, liga]) => ({
+    prices: data.prices, ptax: ptax ?? data.ptax, graded: graded.products ?? {}, liga: liga.prices ?? {},
   }));
   return pricingPromise;
 }
@@ -150,6 +153,16 @@ export function cardPrice(card, { prices, ptax }) {
   const price = card.tcgplayer ? prices[card.id] : null;
   if (!price) return null;
   return { ...price, brl: ptax ? price.usd * ptax.venda : null };
+}
+
+// Preço da Liga Pokémon em reais, consultado manualmente (data/liga.json):
+// { brl, min, max, basis: 'vendas' | 'anuncios', date } ou null.
+export function ligaPrice(card, { liga }) {
+  return liga?.[card.id] ?? null;
+}
+
+export function ligaBasis({ basis }) {
+  return basis === 'vendas' ? 'média de vendas em 3 meses' : 'média dos anúncios';
 }
 
 export function formatPrice({ usd, brl }) {
