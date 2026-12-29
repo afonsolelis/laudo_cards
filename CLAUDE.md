@@ -13,7 +13,7 @@ Earlier versions had a backend and a database; both are gone. Don't bring one ba
 - **Pages**: `site/index.html` (home: hero, one card per grader, grid of cards) and `site/laudo.html?id=…` (card report). `site/404.html` redirects old `/laudo/<id>` links.
 - **Data**: `site/data/cards.json` (array of cards; `id` is unique and used in the URL).
 - **Prices**: each card's `tcgplayer` (category, group, product, `sub_type`; `null` when TCGplayer has no listing for that version) is priced by `scripts/update_prices.py` into `site/data/prices.json` on every deploy and daily; the browser converts to BRL with the live PTAX.
-- **Liga Pokémon prices**: `site/data/liga.json` (BRL, by card id: median of the latest sales in the `condition` equivalent to the grade, NM for 7+ and SP for 5, in the card's language when there are at least 2) is filled by hand from the browser, because the site blocks bots; when present it is the main price and TCGplayer is the reference.
+- **Liga Pokémon prices**: `site/data/liga.json` (BRL, by card id: median of the latest sales in the `condition` equivalent to the grade, NM for 7+, SP for 5-6, MP for 3-4, HP or D below that, in the card's language when there are at least 2) is filled by hand from the browser, because the site blocks bots; when present it is the main price and TCGplayer is the reference.
 - **Client**: `site/js/common.js` (`loadCards`, `ACTIVE_GRADERS`, escaping and formatting helpers).
 - **Graders**: only graders in `ACTIVE_GRADERS` are published (currently GRADD); the others show as "Em breve".
 - **Design**: light, clean, store-like (Botiga-inspired), Kumbh Sans, plain CSS without Bootstrap.
