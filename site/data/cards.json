@@ -6671,5 +6671,46 @@
       "reference": "versão em inglês",
       "note": null
     }
+  },
+  {
+    "id": "psa-137513894",
+    "name": "Gengar",
+    "number": "0307/07",
+    "full_name": "2025 Pokémon Gem Pack Vol. 3 Gengar (耿鬼) 0307/07 Chinês Simplificado",
+    "set_name": "Gem Pack 3",
+    "year": 2025,
+    "rarity": "Art Rare (AR)",
+    "pokemon_type": "Darkness (Escuridão)",
+    "language": "Chinês Simplificado (Simplified Chinese)",
+    "illustrator_name": "aspara",
+    "acquisition_price": null,
+    "added_date": "2026-12-30",
+    "available_for_trade": false,
+    "grading_company": "PSA",
+    "certificate_number": "137513894",
+    "grading_year": null,
+    "cert_link": "https://www.psacard.com/cert/137513894/psa",
+    "image_front_url": "https://s3.afonsolelis.tech/laudo-cards/psa/137513894-front.jpg",
+    "image_back_url": "https://s3.afonsolelis.tech/laudo-cards/psa/137513894-back.jpg",
+    "grade": {
+      "edges": null,
+      "final": 9,
+      "corners": null,
+      "surface": null,
+      "centering": null,
+      "description": "MINT"
+    },
+    "links": {
+      "ebay": "https://www.ebay.com/sch/i.html?_nkw=Gengar+0307%2F07+Gem+Pack+Vol+3+Chinese+PSA&_sacat=0&LH_Complete=1&LH_Sold=1",
+      "myp_cards": null,
+      "tcg_player": null,
+      "liga_pokemon": "https://www.ligapokemon.com.br/?view=cards/card&card=Gengar%20(Illustrated%20Full%20Arts)(0307-07/136)",
+      "price_charting": null
+    },
+    "history_markdown": null,
+    "grader_notes_markdown": "A etiqueta da PSA identifica 2025 POKEMON CBB3 CS, GENGAR, #07, com nota MINT 9 e o certificado nº 137513894. A PSA não atribui notas por componente. Imagens do slab: digitalizações oficiais da PSA.\n\nA página pública do certificado na PSA não pôde ser consultada automaticamente (o site bloqueia robôs); os dados acima vêm da etiqueta.",
+    "card_history": "Gengar (耿鬼) 0307/07 é uma carta de arte completa do Gem Pack Vol. 3 (CBB3C), coleção em chinês simplificado de 2025, ilustrada por aspara, com Gengar fazendo pratos e doces flutuarem numa sala de chá diante de um Clefairy. Pokémon de Estágio 2 do tipo Escuridão, com 130 HP, que evolui de Haunter. A Habilidade pode ser usada 1 vez por turno e troca o seu Pokémon Ativo por 1 dos seus Pokémon no Banco. O ataque custa 1 energia de Escuridão e 1 incolor, causa 100 de dano e deixa o Pokémon Ativo do oponente Adormecido. Fraqueza a Lutador ×2 e custo de recuo 1.",
+    "created_at": "2026-12-30T18:42:14+00:00",
+    "tcgplayer": null
   }
 ]
